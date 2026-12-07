@@ -1,8 +1,1 @@
-.git/
-.aistudio/
-node_modules/
-dist/
-coverage/
-docs/
-.env*
-*.log
+README.md

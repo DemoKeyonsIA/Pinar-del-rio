@@ -1,0 +1,16 @@
+Fotos de muestra · Pinar del Río (demo) · descargadas el 2 dic 2026 con permiso de la usuaria
+==========================================================================================
+Uso: solo como «Foto de muestra» en el prototipo (acordeón de amenidades y cabecera de la reserva).
+Desde la v67.3 (3 dic 2026) también ilustran la publicación de muestra C-04 (portada can.jpg; galería gim, jar y ran).
+No representan las áreas reales del residencial.
+Licencia de todas: Licencia Unsplash (https://unsplash.com/license): uso gratuito, también comercial; no exige
+atribución. No permite vender las fotos sin modificar ni reunirlas en un servicio de imágenes que compita con Unsplash.
+Formato: JPG, 1600 px de ancho (images.unsplash.com con w=1600&q=80&fm=jpg&fit=max).
+
+pis.jpg  Piscina                       Clay Banks          https://unsplash.com/photos/xvnPgm6lnAs   466 578 bytes
+ran.jpg  Rancho BBQ                    Alef Morais         https://unsplash.com/photos/OsUiWBJ4AXU   814 607 bytes
+cas.jpg  Casa club / salón             Aalo Lens           https://unsplash.com/photos/T66U5HVG81U   489 022 bytes
+can.jpg  Cancha multideportiva         Brian Zajac         https://unsplash.com/photos/2dVsYgcdU2U   908 884 bytes
+gim.jpg  Gimnasio                      Aalo Lens           https://unsplash.com/photos/asVNiNtSSXE   390 041 bytes
+jar.jpg  Jardín de eventos             Kyle Ledyard        https://unsplash.com/photos/WsJ5l6btjvs   492 327 bytes
+jue.jpg  Salón de juegos infantiles    ASR Design Studio   https://unsplash.com/photos/3mtds3PygEw   634 904 bytes
