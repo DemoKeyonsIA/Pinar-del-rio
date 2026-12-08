@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.13</title>
+<title>Pinar del Río · demo v67.13 · Final Review 01</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -2332,7 +2332,7 @@ html[data-vista="resu"] .vista .cifras{margin-top:32px}
 /* Medidor de cobranza (v67.12, 21): relleno Cielo 800 sobre pista Cielo 400; la pista ya no coincide con el Cielo 200 del hover. Una sola serie */
 .medidor{display:block;height:8px;margin:6px 0 2px;border-radius:4px;background:var(--k-cielo-400);overflow:hidden}
 .medidor i{display:block;height:100%;border-radius:4px;background:var(--k-cielo-800)}
-@media (hover:hover){.cif-l:hover .medidor{box-shadow:0 0 0 2px var(--k-blanco)}}
+/* Final Review 14: sin contorno blanco durante hover. */
 /* «Cómo funciona»: columnas que se acomodan a 2, 3 o 4 términos */
 .como .sal-d{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 /* Tarifas: título del grupo con su acción en la misma fila */
@@ -6145,6 +6145,28 @@ html:has(.velo.abierta),html:has(.velo.abierta) body{overflow:hidden}
   .org-t tbody tr > *{padding:0;border:0}.org-t tbody tr > :is(th,.org-acc){grid-row:1/3}.org-t tbody tr > th{grid-column:1}.org-t tbody tr > .org-acc{grid-column:4}.org-t tbody tr > td:nth-child(2){grid-column:2;grid-row:1}.org-t tbody tr > td:nth-child(3){grid-column:3;grid-row:1}.org-t tbody tr > td:nth-child(4){grid-column:2;grid-row:2}.org-t tbody tr > td:nth-child(5){grid-column:3;grid-row:2}
   .org-l{display:inline}.org-l + .org-l::before{content:' '}.org-t td:nth-child(3) .org-l + .org-l::before{content:' · '}.org-acc .accion{display:flex;justify-content:flex-end;width:100%}.org-acc .accion + .accion{margin-left:0}}
 </style>
+
+<style data-origen="final-review-parcial-2026-12-07">
+.ac-f--cod .ac-entrar{width:min(100%,280px);min-height:44px}
+.ac-otra .fr-otra{text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.pt-cv-b{background:var(--k-noche);color:var(--k-blanco);box-shadow:none;transition:background-color .15s ease,color .15s ease,border-radius .15s ease}
+@media (hover:hover){.pt-cv-b:hover{background:var(--k-blanco);color:var(--k-noche);border-radius:0}}
+.iv-ev .iv-enl{margin-top:auto;width:100%;padding:var(--s4) 0 0;border-bottom:0;border-top:1px solid var(--l-fina)}
+.fr-inv-pag{display:flex;align-items:center;justify-content:flex-end;gap:var(--s2);margin-top:var(--s3);font-size:14px;color:var(--t-2)}
+.fr-inv-pag .ico-btn{width:44px;height:44px;border-radius:50%;background:var(--k-blanco);color:var(--k-noche)}
+.fr-inv-pag .ico-btn:disabled{opacity:.45;cursor:default}
+.fr-inv-pag .ico-btn:focus-visible{outline:2px solid var(--k-noche);outline-offset:2px}
+@media (hover:hover){.fr-inv-pag .ico-btn:not(:disabled):hover{border-radius:0}}
+.pt-jd .pt-cuerpo .jd-herr:first-child{margin-top:32px}
+#portal:has(.ac-ctx--rej) .ac--cielo > .ac-inicio{background:var(--k-blanco);color:var(--k-noche);border-radius:50%;transition:background-color .2s,color .2s,border-radius .2s}
+@media (hover:hover){#portal:has(.ac-ctx--rej) .ac--cielo > .ac-inicio:hover{background:var(--k-noche);color:var(--k-blanco);border-radius:0}}
+.ac-ctx--rej > li[data-res="pinar"] .pt-mono{color:var(--k-noche);background:var(--k-cielo-300)}
+.ac-ctx--rej > li[data-res="torres"] .pt-mono{color:var(--k-noche);background:var(--k-atardecer)}
+.org-acc [data-perm-abrir]{font-weight:400;color:var(--t-2)}
+.org-acc [data-org-ges]{font-weight:600;color:var(--k-noche)}
+@media (min-width:1200px){.org-t td.org-acc{width:1%;text-align:right;padding-right:0}}
+@media (prefers-reduced-motion:reduce){.pt-cv-b,.pt-cv-b .ic,#portal:has(.ac-ctx--rej) .ac--cielo > .ac-inicio{transition:none}}
+</style>
 </head>
 <body>
 <svg class="sprite" aria-hidden="true">
@@ -8200,10 +8222,9 @@ const permDir = (u, res) => PERM_P.filter(p => p.u === u && p.alc === 'res' && p
 const capsL = L => L.length ? L.map(c => `${modN(c.split('.')[0])}: ${capT(c).toLowerCase()}`).join(' · ') : 'ninguno';
 function pintarOrg() { const ges = tiene('org.gestionar'), per = tiene('conf.usuarios'), L = juntaVig(CTX.res), H = NOMBRAMIENTOS.filter(n => n.res === CTX.res && n.organo === 'junta' && n.est === 'fin');
   $('#v-org').innerHTML = cabO('Organización', 'Junta Directiva', `Composición vigente · ${plural(L.length, 'integrante', 'integrantes')}`, ges ? '<button type="button" class="btn btn--solido" data-org-inc>Incorporar integrante</button>' : '') + orgTabs('org')
-    + avisoK('Datos de ejemplo', 'Marta Quesada Rojas (Tesorería) y Ricardo Solano Vega (Vocalía) son datos documentados. Los otros seis integrantes, sus nombramientos y permisos, los períodos anteriores y la bitácora inicial son ilustrativos. La cantidad de cargos la configura cada residencial.')
     + `<h2 class="org-h">Integrantes</h2><div class="org-tw"><table class="org-t"><caption class="vh">Integrantes de la Junta Directiva</caption><thead><tr><th scope="col">Integrante</th><th scope="col">Cargo</th><th scope="col">Relación</th><th scope="col">Vigencia</th><th scope="col">Accesos efectivos</th><th scope="col"><span class="vh">Acciones</span></th></tr></thead><tbody>${L.map(n => { const i = IDENTIDADES.find(x => x.id === n.u);
       return `<tr><th scope="row"><span class="org-p"><span class="av" aria-hidden="true" data-av="${esc(i.nom)}">${ini2(i.nom)}</span><span><b>${esc(i.nom)}</b><small>${esc(i.correo)}</small></span></span></th><td class="org-cgo">${esc(cargoN(n))}</td><td>${relCorta(n.u).split(' · ').map(x => `<span class="org-l">${x}</span>`).join('')}</td><td><span class="org-l">${fechaL(n.desde)} –</span><span class="org-l">${fechaL(n.hasta)}</span></td><td>${accesoL(n.u, CTX.res)}</td>
-        <td class="org-acc">${per ? `<button type="button" class="accion" data-perm-abrir="${n.u}" aria-label="Permisos de ${esc(i.nom)}">Permisos${ic('arrow')}</button>` : ''}${ges ? `<button type="button" class="accion" data-org-ges="${n.id}" aria-label="Gestionar el nombramiento de ${esc(i.nom)}">Gestionar</button>` : ''}</td></tr>`; }).join('')}</tbody></table></div>`
+        <td class="org-acc">${per ? `<button type="button" class="accion" data-perm-abrir="${n.u}" aria-label="Permisos de ${esc(i.nom)}">Permisos</button>` : ''}${ges ? `<button type="button" class="accion" data-org-ges="${n.id}" aria-label="Gestionar el nombramiento de ${esc(i.nom)}">Gestionar</button>` : ''}</td></tr>`; }).join('')}</tbody></table></div>`
     + cfgG('Períodos anteriores', 'Los nombramientos que terminaron conservan su historial.', H.length ? `<ul class="cfg-l">${H.map(n => `<li><div><p class="perf-v">${esc(nomU(n.u))} · ${esc(cargoN(n))}</p><p class="inc-v2">${vigN(n)} · ${esc(n.fin || 'Finalizado')}</p></div></li>`).join('')}</ul>` : '<p class="perf-txt">Sin períodos anteriores.</p>', 'org-hist')
     + cfgG('Bitácora de la composición', 'Quién cambió la composición y cuándo.', `<ul class="cfg-l">${ORG_LOG.map(x => `<li><div><p class="perf-v">${esc(x.t)}</p><p class="inc-v2">${esc(x.quien)} · ${fechaL(x.f)}</p></div></li>`).join('')}</ul>`, 'org-log');
   moverSubt(false); }
@@ -8257,11 +8278,11 @@ function admAccion(m, a, id) { const def = ADM_ACC[m].find(x => x[0] === a), x =
     if (m === 'pres') { if (a === 'aprobar') { x.est = 'apr'; x.apr = CTX.u; } else { x.est = 'ej'; x.eje = CTX.u; } } else if (m === 'prov') x.est = a === 'aprobar' ? 'apr' : 'vig'; else { x.est = 'real'; x.firmas = x.firmas || []; }
     permGuardar(); registrar(`${modN(m)} · ${def[1]} · ${x.t}`, true); if (POR.vista === 'junta') pintarJunta(); else pintarVista(); aviso(`${def[1]} · ${x.t}`); }, $(`[data-adm-acc="${m}:${a}:${id}"]`)); }
 function pintarPres() { $('#v-pres').innerHTML = cabV('Presupuestos · totales, sin datos personales', tiene('pres.proponer') ? '<button type="button" class="btn btn--solido" data-adm-nuevo="pres">Proponer presupuesto</button>' : '')
-  + avisoK('Módulo mínimo e ilustrativo', `Aprobar y ejecutar son permisos distintos.${polOn('sod-pres') ? ' En Pinar del Río, quien aprueba un presupuesto no ejecuta sus gastos (política del residencial, configurable).' : ''}`) + admLista('pres'); }
+  + admLista('pres'); }
 function pintarProv() { $('#v-prov').innerHTML = `<div class="vista-cab"><div><p class="ubic">Mantenimiento</p><h1>Contratos y proveedores</h1><p class="fecha">Cotizaciones, contrataciones y contratos vigentes</p></div>${tiene('prov.proponer') ? '<button type="button" class="btn btn--solido" data-adm-nuevo="prov">Proponer proveedor</button>' : ''}</div>`
-  + avisoK('Módulo mínimo e ilustrativo', 'Proponer, aprobar, contratar y firmar se conceden por separado.') + admLista('prov'); }
+  + admLista('prov'); }
 function pintarAsamA() { $('#v-asam').innerHTML = cabO('Organización', 'Asambleas', 'Convocatorias, orden del día y actas', tiene('asam.proponer') ? '<button type="button" class="btn btn--solido" data-adm-nuevo="asam">Proponer un punto</button>' : '') + orgTabs('asam')
-  + avisoK('Módulo mínimo e ilustrativo', 'Las mismas asambleas que ve la Junta Directiva: una sola fuente.') + admLista('asam'); moverSubt(false); }
+  + admLista('asam'); moverSubt(false); }
 const indDatos = () => { const mes = facturas().filter(f => f.periodo === '2026-11'), fac = mes.reduce((t, f) => t + f.total, 0), cob = mes.reduce((t, f) => t + Math.min(f.abonado, f.total), 0), conSaldo = Object.keys(D.unidades).filter(id => U(id).saldo > 0).length, tot = Object.keys(D.unidades).length;
   const IND = [['Cobranza de noviembre', fac ? Math.round(cob / fac * 100) + ' %' : '—', `${fmt(cob)} de ${fmt(fac)}`], ['Filiales con saldo', `${conSaldo} de ${tot}`, `${Math.round(conSaldo / tot * 100)} % del residencial`], ['Pagos por validar', String(pendientes().length), 'comprobantes en cola'], ['Incidencias abiertas', String(INC.filter(i => !['resuelto', 'cerrado'].includes(i.est)).length), 'mantenimiento'], ['Reservas de noviembre', String(RESV.filter(r => r.fecha.startsWith('2026-11') && !['canc', 'rech'].includes(r.est)).length), 'amenidades']];
   return IND; };
@@ -10371,17 +10392,17 @@ const AC = { paso: 'recurrente', err: {}, v: {}, u: null, ver: false, rec: 'U-04
 const mfaM = idn => idn && idn.reforzada ? 'app' : 'correo';
 const correoM = c => { const [u2, d] = (c || '').split('@'); return u2 && d ? `${u2.slice(0, 1)}${'•'.repeat(Math.max(3, Math.min(8, u2.length - 2)))}${u2.slice(-1)}@${d}` : ''; };
 // Seis casillas del código. La primera recibe el código entero si se pega o lo sugiere el sistema; las demás avanzan solas.
-const codigoH = (err) => `<div class="ac-cod f-err${err ? ' con-error' : ''}"><p class="campo-l" id="ac-cod-t">Código de verificación</p><div class="ac-cod-g" role="group" aria-labelledby="ac-cod-t"${err ? ' aria-describedby="ac-cod-e"' : ''}>${[0, 1, 2, 3, 4, 5].map(i => `<span class="campo ac-dig-c"><input class="campo-in ac-dig" id="ac-d${i}" data-ac-dig="${i}" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="${i ? 1 : 6}" autocomplete="${i ? 'off' : 'one-time-code'}" aria-label="Dígito ${i + 1} de 6" value="${esc(((AC.v.cod || '')[i]) || '')}"${err ? ' aria-invalid="true"' : ''}></span>`).join('')}</div><p class="campo-err" id="ac-cod-e">${MK}${err || ''}</p></div>`;
+const codigoH = (err) => `<div class="ac-cod f-err${err ? ' con-error' : ''}"><p class="vh" id="ac-cod-t">Código de verificación</p><div class="ac-cod-g" role="group" aria-labelledby="ac-cod-t"${err ? ' aria-describedby="ac-cod-e"' : ''}>${[0, 1, 2, 3, 4, 5].map(i => `<span class="campo ac-dig-c"><input class="campo-in ac-dig" id="ac-d${i}" data-ac-dig="${i}" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="${i ? 1 : 6}" autocomplete="${i ? 'off' : 'one-time-code'}" aria-label="Dígito ${i + 1} de 6" value="${esc(((AC.v.cod || '')[i]) || '')}"${err ? ' aria-invalid="true"' : ''}></span>`).join('')}</div><p class="campo-err" id="ac-cod-e">${MK}${err || ''}</p></div>`;
 // La pantalla de verificación: la misma para la cuenta recordada y para quien acaba de escribir su correo
 // v67.11 (01, 17) · ini: es la primera pantalla del acceso recurrente con código (sin contraseña): «Inicie sesión» y «Continuar».
 // Una sola acción para el reenvío: «No recibí el código» abre la ayuda, que incluye «Enviar un código nuevo».
 const dosPasosH = (rec, sum, ini) => { const idn = IDENTIDADES.find(i => i.id === (rec ? AC.rec : AC.u)) || {};
   const app = mfaM(idn) === 'app';
-  return `<h1 id="ac-t">${ini ? 'Inicie sesión' : 'Confirme su acceso'}</h1><p class="ac-sub">${app ? 'Escriba el código de 6 dígitos que muestra su aplicación autenticadora.' : 'Escriba el código de 6 dígitos que le enviamos a su correo.'}</p>${idn.correo ? `<p class="ac-cuenta"><span class="av" aria-hidden="true" data-av="${esc(idn.nom)}">${ini2(idn.nom)}</span><span><b>${esc(idn.nom)}</b><small>${correoM(idn.correo)}</small></span></p>` : ''}${sum}
-    <form class="ac-f ac-f--cod" data-ac-form="verificar" novalidate>${codigoH(AC.err.cod)}<button type="submit" class="btn btn--solido ac-entrar">${ini ? 'Continuar' : 'Verificar código'}</button></form>
+  return `<h1 id="ac-t">Verifique su identidad</h1><p class="ac-sub">${app ? 'Ingrese el código de 6 dígitos de su aplicación autenticadora.' : 'Ingrese el código de 6 dígitos que le enviamos a su correo.'}</p>${idn.correo ? `<p class="ac-cuenta"><span class="av" aria-hidden="true" data-av="${esc(idn.nom)}">${ini2(idn.nom)}</span><span><b>${esc(idn.nom)}</b><small>${correoM(idn.correo)}</small></span></p>` : ''}${sum}
+    <form class="ac-f ac-f--cod" data-ac-form="verificar" novalidate>${codigoH(AC.err.cod)}<button type="submit" class="btn btn--solido ac-entrar">Verificar código</button></form>
     <p class="vh" role="status" id="ac-cod-st"></p>
     <details class="ac-ayuda"><summary>${k('deshacer')}${app ? 'No tengo el código' : 'No recibí el código'}</summary><ul>${app ? `<li><button type="button" class="accion" data-ac-app>Abrir la aplicación autenticadora${k('abrir-externo')}</button>: el código cambia cada 30 segundos.</li><li>Revise que la hora de su teléfono sea la correcta.</li>` : '<li><button type="button" class="accion" data-ac-reenviar>Enviar un código nuevo</button>: el anterior deja de servir.</li><li>Revise la carpeta de correo no deseado.</li>'}<li>Si ya no tiene acceso a ${app ? 'la aplicación' : 'ese correo'}, comuníquese con la administración del residencial.</li></ul></details>
-    <p class="ac-otra">${rec ? '<button type="button" class="btn btn--contorno btn--sm" data-ac-otra>Usar otra cuenta</button>' : `<button type="button" class="accion atras" data-ac-volver>${ic('arrow')}Volver</button>`}</p>`; };
+    <p class="ac-otra">${rec ? '<button type="button" class="accion ac-recuperar fr-otra" data-ac-otra>Usar otra cuenta</button>' : `<button type="button" class="accion atras" data-ac-volver>${ic('arrow')}Volver</button>`}</p>`; };
 // La cuenta recordada entra con código salvo que sea reforzada (capacidades administrativas o datos sensibles): esa conserva
 // contraseña + código. El criterio definitivo lo define la evaluación de seguridad con el desarrollador.
 const recConClave = () => !!(IDENTIDADES.find(i => i.id === AC.rec) || {}).reforzada;
@@ -10853,7 +10874,7 @@ const jdIndH = () => `<section class="cd-sec jd-ind" aria-labelledby="jd-ind-t">
 // v67.11 (19) · Confirmaciones previas de asistencia (no es la asistencia registrada en la asamblea): una casilla por
 // integrante vigente de la Junta; las confirmadas llevan las iniciales.
 const jdAsisH = p => { const A = p.asist || [], nJ = Math.max(juntaVig(CTX.res).length, A.length), nA = A.length;
-  return `<div class="jd-asis"><p>${nA} de ${nJ} integrantes de Junta ${nA === 1 ? 'confirmó' : 'confirmaron'} su asistencia${A.includes(CTX.u) ? ', usted entre ellos' : ''}</p><div class="jd-asis-g" aria-hidden="true">${A.map(u => `<span class="av" data-av="${esc(nomU(u))}">${ini2(nomU(u))}</span>`).join('')}${'<span class="jd-asis-v"></span>'.repeat(Math.max(0, nJ - nA))}</div></div>`; };
+  return `<div class="jd-asis"><p>${nA} de ${nJ} integrantes de Junta ${nA === 1 ? 'confirmó' : 'confirmaron'} su asistencia</p><div class="jd-asis-g" aria-hidden="true">${A.map(u => `<span class="av" data-av="${esc(nomU(u))}">${ini2(nomU(u))}</span>`).join('')}${'<span class="jd-asis-v"></span>'.repeat(Math.max(0, nJ - nA))}</div></div>`; };
 const jdInfoH = (inf, cl) => `<h3 class="${cl}">Información complementaria</h3>${inf.nota ? `<p class="jd-info-n">${esc(inf.nota)}</p>` : ''}${inf.docs ? `<ul class="jd-docs" aria-label="Documentos">${inf.docs.map(d => { const [, nom, ext] = /^(.*?)(?:\.([a-z0-9]+))?$/i.exec(d); return `<li>${k('documento')}<span>${esc(nom)}${ext ? `<small>${ext.toUpperCase()}</small>` : ''}</span></li>`; }).join('')}</ul>` : ''}`;
 // Próxima asamblea convocada (la primera desde hoy) y su descomposición «fecha · hora · lugar»
 const jdProx = () => JD.asam.filter(x => x.est === 'conv' && x.f >= HOYC).sort((a, b) => a.f.localeCompare(b.f))[0];
@@ -11353,7 +11374,7 @@ const invEst = r => !titViva(r) ? ['Cancelada', 'pri-borr', ''] : titFin(r) < HO
 const evTok = r => { const h = hashTx('evento ' + r.id), h2 = hashTx(r.id + ' enlace'); return 'EV-' + [0, 5, 10, 15].map(s => PASE_ALF[(h >>> s) % 22]).join('') + [0, 6, 12].map(s => PASE_ALF[(h2 >>> s) % 22]).join(''); };
 const evDe = tok => [...RESV, ...AUTS].find(r => (!esAut(r) || r.ev) && (r.invR || []).length && evTok(r) === tok);
 const evUrl = r => `${location.href.split('#')[0]}#invitado/${evTok(r)}`;
-const enlaceH = (r, n) => `<section class="iv-enl" aria-labelledby="iv-enl-t"><div><h3 class="iv-h" id="iv-enl-t">Un enlace para ${n === 1 ? 'su invitado' : `sus ${n} invitados`}</h3>${r.enl ? `<p class="inc-v2">Compartido hoy a las ${r.enl}</p>` : ''}</div><div class="iv-enl-a"><button type="button" class="btn btn--contorno btn--sm" data-ev-comp="${r.id}">Compartir enlace</button><button type="button" class="accion" data-ev-ver="${r.id}">Ver como invitado</button></div></section>`;
+const enlaceH = (r, n) => `<section class="iv-enl" aria-labelledby="iv-enl-t"><div><h3 class="iv-h" id="iv-enl-t">Un enlace para sus invitados</h3><p class="inc-v2">Propuesta de revisión. El enlace común no está habilitado.</p></div></section>`;
 // Bitácora del enlace (demostración): qué pasó, cuándo y con qué pase; nunca el contacto
 const EV_LOG = []; const evLog = (r, t, g) => EV_LOG.push({ ev: r ? r.id : '', t, cod: g ? g.pase.cod : '', h: segHora() });
 document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('[data-ev-comp],[data-ev-ver]'); if (!t) return; const r = titDe(t.dataset.evComp || t.dataset.evVer); if (!r || r.filial !== CUID) return;
@@ -11405,6 +11426,7 @@ document.addEventListener('click', e => { const t = e.target.closest && e.target
   const id = EVI.de; Object.assign(EVI, { tok: '', i: -1, de: null, ct: '' }); Object.assign(AC, { paso: 'recurrente', err: {}, v: {} }); abrirPortal('cond', POR.tab); abrirInvC(id); });
 const paseCompB = (k3, nom) => `<button type="button" class="ico-btn tip pase-comp" data-inv-comp="${k3}" aria-label="Compartir el pase de ${esc(nom)}" data-tip="Compartir">${k('enviar')}</button>`;
 function abrirInvC(id, desde) { const r = titDe(id); if (!r || r.filial !== CUID) return; const a = esAut(r) ? { invId: r.invId, docs: null } : amn(r.am), L = invDe(r), m = $('#m-conf2'), E = POR.invErr || {};
+  const fp = POR.frInvPag || (POR.frInvPag = {}); if (desde) fp[id] = 0; const pag = fp[id] = Math.max(0, Math.min(fp[id] || 0, Math.ceil(L.length / 4) - 1)), ini = pag * 4, fin = Math.min(ini + 4, L.length);
   const falta = g => invFalta(r, g) && ['vigente', 'pendiente'].includes(paseEst(r, g)), vig = L.filter(g => paseEst(r, g) === 'vigente' && !falta(g)), es = invEst(r), f0 = titIni(r), comun = vig.length ? '' : 'pendiente';
   const fila = (g, i) => { const e = paseEst(r, g), f = falta(g), cod = g.pase.cod, k3 = `${r.id}:${i}`, puede = e === 'vigente' && !f;
     return `<li${e === 'cancelada' ? ' class="es-canc"' : ''}><div><p class="perf-v">${esc(g.nom)}</p><p class="inc-v2">${f ? 'Falta el documento de identidad' : [g.tipo ? idVer(g, false) : '', puede ? `<span class="inv-cod">${cod}</span>` : '', g.abierto ? 'Abrió su pase' : ''].filter(Boolean).join(' · ')}</p>
@@ -11413,15 +11435,18 @@ function abrirInvC(id, desde) { const r = titDe(id); if (!r || r.filial !== CUID
       ${!f && e === comun ? `<span class="vh">${PASE_E[e][0]}</span>` : `<span class="pri ${f ? 'pri-rev' : PASE_E[e][1]}">${f ? 'Por completar' : PASE_E[e][0]}</span>`}</li>`; };
   m.innerHTML = `<div class="iv"><div class="iv-ev"><div class="iv-id"><span class="pri ${es[1]}">${es[0]}</span><p class="iv-lug">${esc(titN(r))}</p></div>
       <p class="iv-f"><b>${+f0.slice(8)}</b><span>${cap(MESL[+f0.slice(5, 7) - 1])} de ${f0.slice(0, 4)}${esAut(r) ? '' : `<br>${r.hora}`}</span></p>
+      ${vig.length ? enlaceH(r, vig.length) : ''}
 </div>
     <div class="iv-c"><div class="v-cab"><h2 id="m-conf2-t" tabindex="-1">Invitados y pases</h2><button type="button" class="ico-btn" data-cerrar aria-label="Cerrar">${kX()}</button></div>
       ${r.lista.est === 'obs' && titViva(r) ? avisoK('Revise la lista', esc(r.lista.nota || 'Consulte a la administración.')) : es[2] ? `<p class="iv-esp">${es[2]}</p>` : ''}
       <dl class="rsp-dat iv-res" style="--ret-n:${esAut(r) ? 2 : 3}">${[['Invitados', L.length], ['Pases vigentes', vig.length], ...(esAut(r) ? [] : [['Aforo', `${a.aforo} personas`]])].map(([t, v]) => `<div><dt>${t}</dt><dd>${v}</dd></div>`).join('')}</dl>
-      ${vig.length ? enlaceH(r, vig.length) : ''}
+
       <h3 class="iv-h iv-lc">Lista de invitados</h3>
-      <ul class="cfg-l inv-pl" aria-label="Invitados">${L.map(fila).join('')}</ul>
+      <ul class="cfg-l inv-pl" aria-label="Invitados">${L.slice(ini, fin).map((g, i) => fila(g, ini + i)).join('')}</ul>${L.length > 4 ? `<nav class="fr-inv-pag" aria-label="Páginas de invitados"><span role="status">${ini + 1}–${fin} de ${L.length}</span><button type="button" class="ico-btn" data-fr-inv-pag="-1" data-fr-id="${r.id}" aria-label="Página anterior"${pag === 0 ? ' disabled' : ''}>${k('flecha-izquierda')}</button><button type="button" class="ico-btn" data-fr-inv-pag="1" data-fr-id="${r.id}" aria-label="Página siguiente"${fin >= L.length ? ' disabled' : ''}>${k('flecha-derecha')}</button></nav>` : ''}
       <div class="v-pie iv-pie"><button type="button" class="btn btn--contorno" data-cerrar-o="Cerrar">Cerrar</button>${vig.length ? `<button type="button" class="btn btn--solido" data-inv-pdf="${r.id}">Descargar pases</button>` : ''}</div></div></div>`;
   if (!m.classList.contains('abierta')) { abrir(m, desde); enfocar($('#m-conf2-t')); m.scrollTop = 0; } }
+
+document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('#m-conf2 [data-fr-inv-pag]'); if (!t || t.disabled) return; const id = t.dataset.frId, dir = t.dataset.frInvPag; if (!POR.frInvPag) return; POR.frInvPag[id] = (POR.frInvPag[id] || 0) + Number(dir); abrirInvC(id); enfocar($(`#m-conf2 [data-fr-inv-pag="${dir}"]:not(:disabled)`) || $('#m-conf2-t')); });
 // ═══ v67.10 (04) · Ventana del pase, plantillas e imagen compartible ═══
 const PASE_DIS = [['ese', 'Base'], ['cum', 'Cumpleaños'], ['nav', 'Navidad'], ['hal', 'Halloween'], ['bab', 'Baby shower', 1], ['amo', 'Amor y Amistad', 1], ['gra', 'Acción de Gracias', 1]]; // los tres últimos, preparados sin habilitar: falta su ilustración
 const disN = d => (PASE_DIS.find(x => x[0] === d) || PASE_DIS[0])[1];
