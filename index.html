@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.13 · Final Review 11</title>
+<title>Pinar del Río · demo v67.13 · Final Review 12</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -6309,6 +6309,29 @@ html.efectos-red #portal.pt-cielo .pt-vid::before{background:var(--p0-solid);bac
 @media(max-width:480px){.fr-qr-break{display:none}.fr-preview-panel{padding:16px}}
 @media(prefers-reduced-motion:reduce){#portal .fr-step-back:hover .k,#portal .fr-qr-copy:hover .k,.pase-vol:hover .k{transform:none!important;scale:1!important}}
 </style>
+<style id="p0-review-12">
+:root{--p0-soft:var(--k-cielo-100);--p0-halo:var(--k-cielo-200)}
+#portal .ac-soc-b:not(:disabled):hover{border-radius:0;background:transparent;color:var(--k-noche);box-shadow:inset 0 0 0 1px var(--k-gris-400)}
+#portal .am-acc .am-acc-r.btn--contorno{background:rgba(244,244,244,.94);color:var(--k-noche);border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(14px);box-shadow:none}
+#portal .am-acc .am-acc-r.btn--contorno:hover{background:var(--k-blanco);color:var(--k-noche);border-radius:0}
+.pi-caja{padding-top:2.4%;justify-content:start}.pi-caja .pase-cod{margin-top:0;line-height:1.2}.pi-caja .qr-sim{width:88%;margin-bottom:0}
+#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-form>.rsp-s:first-child{margin-top:0}
+#portal .fr-preview-layout .fr-preview-side h3,#portal .fr-form-heading,#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-form>.rsp-s:first-child>.rs-paso{margin:0 0 16px;min-height:28px;line-height:28px;font-size:20px;font-weight:400;color:var(--k-noche)}
+.fr-preview-head h4{font-size:18px;font-weight:400;margin:0 0 8px;color:var(--k-noche)}
+.fr-preview-panel,.rsp-calc,.rsp-inv.cd-panel,#vz-nueva{border:1px solid var(--k-cielo-100);box-shadow:0 2px 6px rgba(16,18,42,.035),0 10px 22px -12px rgba(16,18,42,.12)}
+#portal .rsp-inv.cd-panel{max-width:none;padding:24px;margin-top:24px;background:var(--k-blanco)}#portal .rsp-inv .fr-host-field{margin-top:12px}
+#portal .rsp-inv-l .inv-ff--vis{display:grid;flex:1;min-width:0;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#portal .dis-o.es-actual{background:transparent;box-shadow:0 0 0 4px var(--p0-halo);outline:none}#portal .dis-o.es-actual .dis-c{box-shadow:none}
+#portal .dis-ok{background:var(--k-cielo);color:var(--k-noche)}#portal .dis-o.es-actual:focus-visible{outline:2px solid var(--k-noche);outline-offset:6px}
+#portal .pg-medio.es-actual,#portal .pg-medio.es-actual:hover{background:var(--p0-soft);box-shadow:none;transform:none}
+#portal .pg-medio .op-ok{background:var(--k-cielo);color:var(--k-noche)}
+@media(hover:hover){#portal .pg-medio:not(.es-actual):hover{background:var(--p0-soft);border-radius:0;box-shadow:none;transform:none}#portal .pg-medio.es-actual:hover{border-radius:0}
+#portal .rsp-cal .fk-d:not([aria-disabled="true"]):not([aria-pressed="true"]):is(.rs-d--libre,.rs-d--parc):hover{background:var(--p0-soft);border-radius:0}
+#portal .rsp-cal .fk-d[aria-pressed="true"]:hover{border-radius:0}}
+#portal .fr-vis-grid #vz-mias{margin-top:40px;padding-top:28px;border-top:1px solid var(--p0-border)}
+@media(min-width:1024px){#portal .fr-preview-layout[data-preview-type="vz"] .fr-preview-form{display:flex;flex-direction:column}#portal .fr-preview-layout[data-preview-type="vz"] #vz-nueva{flex:1}#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-side{top:88px}}
+@media(max-width:599px){#portal .rsp-inv.cd-panel{padding:16px}#portal .rsp-inv-l .inv-ff--vis{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 <svg class="sprite" aria-hidden="true">
@@ -10546,7 +10569,7 @@ const codigoH = (err) => `<div class="ac-cod f-err${err ? ' con-error' : ''}"><p
 const dosPasosH = (rec, sum, ini) => { const idn = IDENTIDADES.find(i => i.id === (rec ? AC.rec : AC.u)) || {};
   const app = !!AC.invRole || AC.frBack==='configurar' || mfaM(idn) === 'app';
   return `<h1 id="ac-t">Verifique su identidad</h1><p class="ac-sub">${app ? 'Ingrese el código de 6 dígitos de su aplicación autenticadora.' : 'Ingrese el código de 6 dígitos que le enviamos a su correo.'}</p>${sum}
-    <form class="ac-f ac-f--cod" data-ac-form="verificar" novalidate>${codigoH(AC.err.cod)}<p class="fr-demo-code">Código de prueba: <b>123456</b></p><button type="submit" class="btn btn--solido ac-entrar">Verificar código</button></form>
+    <form class="ac-f ac-f--cod" data-ac-form="verificar" novalidate>${codigoH(AC.err.cod)}<button type="submit" class="btn btn--solido ac-entrar">Verificar código</button></form>
     <p class="vh" role="status" id="ac-cod-st"></p>
     `; };
 // La cuenta recordada entra con código salvo que sea reforzada (capacidades administrativas o datos sensibles): esa conserva
@@ -10777,7 +10800,7 @@ function ciGuardarPaso() { const p = CI.paso, v = CI.v, er = {};
   CI.err = er; return !Object.keys(er).length; }
 pintarDemoAdm(); aplicarRol(false);
 (() => { const pf = $('#perfil'); if (pf && !pf.querySelector('[data-ctx-cambiar]') && vinculosDe(CTX.u).filter(v => ['adm', 'junta', 'cont'].includes(v.rol)).length > 1) pf.insertAdjacentHTML('afterbegin', `<li role="menuitem" tabindex="0" data-ctx-cambiar>Cambiar de residencial</li>`); })();
-const DEMO_VER = 'Revisión 11 · 11 dic 2026';
+const DEMO_VER = 'Revisión 12 · 11 dic 2026';
 
 // ── v57 · Bloque 1: componentes globales ──
 // Desplegables: mientras están abiertos se posicionan respecto a su botón (fijos), así nunca los recorta el borde de una ventana; se abren hacia arriba si no caben.
@@ -11614,7 +11637,7 @@ const paseCuando = r => esAut(r) ? (r.tipo === 'periodo' && !r.ev ? `del ${fecha
 // v67.12 (bloque 04) · Lienzo de 1122 × 1402. La tarjeta es la de la entrega (x 229, y 205, 664 × 950, radio 62) y los datos quedan
 // sobre y 900, que es su zona segura. La misma tabla la usan la ventana (en %) y el canvas (en píxeles): un solo origen.
 const IL = { w: 1122, h: 1402, tarj: { x: 229, y: 205, w: 664, h: 950, r: 62, borde: '#D5D8DF' }, pinar: { y: 242, f: 34, p: 600 }, tit: { y: 286, f: 46, p: 600 }, nom: { y: 346, f: 30, p: 400 },
-  caja: { x: 391, y: 380, w: 340, h: 380 }, mod: 9, cod: { f: 28 }, est: { y: 773, h: 46, f: 24 }, div: { y: 835, x1: 300, x2: 822 }, ev: { y: 853, f: 28 }, linea: { y: 895, f: 26 }, host:{y:942,f:25} };
+  caja: { x: 391, y: 380, w: 340, h: 350 }, mod: 9, cod: { f: 28 }, est: { y: 755, h: 46, f: 24 }, div: { y: 826, x1: 300, x2: 822 }, ev: { y: 854, f: 28 }, linea: { y: 896, f: 26 }, host:{y:943,f:25} };
 const IL_ATRAS = 'M155 930 Q155 885 198 840 L510 610 Q561 574 612 610 L924 840 Q967 885 967 930 V1235 H155Z', IL_FRENTE = 'M155 930 L561 1120 L967 930 V1255 Q967 1310 912 1310 H210 Q155 1310 155 1255Z';
 // Interior del sobre y sello. Acento: aproximación visual de la entrega, no token oficial (el de Cumpleaños sí es Azul Cielo).
 // Sellos: regalo y pino de Lucide 0.469 (ISC), calabaza de Tabler 3.26 (MIT). Preparados sin habilitar: baby shower, amor, gracias.
@@ -11749,7 +11772,7 @@ const idError = (t, n) => { const v = idNorm(t, n); if (!t) return 'Elija el tip
   return /^[A-Z0-9-]{4,20}$/.test(v) ? '' : 'El documento lleva de 4 a 20 letras, dígitos o guiones.'; };
 
 /* P0 V3: same pass renderer; no valid authorization in preview. */
-const frPreviewWrap=(type,body)=>`<div class="fr-preview-layout" data-preview-type="${type}"><div class="fr-preview-tabs" aria-label="Vista del formulario"><button type="button" class="btn btn--contorno" data-fr-preview-tab="form" aria-pressed="true">Configuración</button><button type="button" class="btn btn--contorno" data-fr-preview-tab="preview" aria-pressed="false">Vista previa</button></div><div class="fr-preview-form">${body}</div><aside class="fr-preview-side" aria-label="Vista previa del pase"><h3>Vista previa</h3><div class="fr-preview-panel"><header class="fr-preview-head"><p class="ayuda">Seleccione un diseño para ver cómo quedará el pase.</p></header><div class="fr-preview-art"></div></div></aside><button type="button" class="btn btn--contorno fr-preview-mobile" data-fr-preview-open>Ver vista previa</button></div>`;
+const frPreviewWrap=(type,body)=>{if(type==="vz")body=body.replace('<h2 class="cd-h" id="vz-nueva-t">Autorizar una visita</h2>','<h2 class="vh" id="vz-nueva-t">Autorizar una visita</h2>');return `<div class="fr-preview-layout" data-preview-type="${type}"><div class="fr-preview-tabs" aria-label="Vista del formulario"><button type="button" class="btn btn--contorno" data-fr-preview-tab="form" aria-pressed="true">Configuración</button><button type="button" class="btn btn--contorno" data-fr-preview-tab="preview" aria-pressed="false">Vista previa</button></div><div class="fr-preview-form">${type==="vz"?'<h2 class="fr-form-heading">Autorizar una visita</h2>':""}${body}</div><aside class="fr-preview-side" aria-label="Vista previa del pase"><h3>Vista previa</h3><div class="fr-preview-panel"><header class="fr-preview-head"><h4>Diseño del pase</h4><p class="ayuda">Seleccione un diseño para ver cómo quedará el pase.</p></header><div class="fr-preview-art"></div></div></aside><button type="button" class="btn btn--contorno fr-preview-mobile" data-fr-preview-open>Ver vista previa</button></div>`;};
 function frPreviewUpdate(){const w=document.querySelector('.fr-preview-layout');if(!w)return;const rs=w.dataset.previewType==='rs',v=rs?POR.res:((POR.vis||{}).v||{}),event=!rs&&POR.vis.modo==='ev',names=rs?Array.from(w.querySelectorAll('[data-rs-inv-i]')).map(e=>e.value.trim()).filter(Boolean):event?Array.from(w.querySelectorAll('input[id^="vz-inv-"],input[data-vz-inv-i]')).map(e=>e.value.trim()).filter(Boolean):[document.getElementById('vz-nom')?.value.trim()].filter(Boolean),host=(w.querySelector(rs?'#rs-anfitrion':'#vz-anfitrion')?.value||'').trim()||yoCond().nom,dis=v.dis||'ese';
 const a=rs?amn(v.am):event&&v.lug==='amenidad'?(vzAms().find(a=>a.id===v.am)||vzAms()[0]):null,fecha=rs?v.fecha:event?(w.querySelector('#vz-efecha')?.value||v.efecha):(w.querySelector('#vz-fecha')?.value||v.fecha),hasta=w.querySelector('#vz-hasta')?.value||v.hasta,isRes=rs||!!a,r=isRes?{id:'RES-PREVIEW',am:a?.n||'Amenidad',filial:CUID,fecha:fecha||'',hora:v.turno||'Horario por definir',anfitrion:host,dis}:{id:'AUT-PREVIEW',ev:event,tipo:POR.vis.tipo,filial:CUID,desde:fecha||'',hasta:hasta||fecha||'',anfitrion:host,dis};
 const dest=w.querySelector('.fr-preview-art'),old=dest.querySelector('select')?.value||'0',idx=Math.min(Number(old),Math.max(0,names.length-1)),g={nom:names[idx]||'Nombre del invitado',pase:{cod:'VISTA-PREVIA'},dis};const art=ilusH(r,g,'pendiente').replace(/<button[^>]*data-copiar[^>]*>[\s\S]*?<\/button>/g,'').replace(/Código QR simulado del pase VISTA-PREVIA/g,'QR ilustrativo sin validez');dest.innerHTML=(names.length>1?'<label class="campo-l">Invitado <select class="fr-preview-guest">'+names.map((n,i)=>'<option value="'+i+'"'+(i===idx?' selected':'')+'>'+esc(n)+'</option>').join('')+'</select></label>':'')+'<div class="fr-preview-render">'+art+'</div>';
@@ -12045,7 +12068,7 @@ function resPagina(a) {
       <div class="f-err rsp-pers${er.pers ? ' con-error' : ''}"><label class="campo-l" for="rs-pers">Total de asistentes <i aria-hidden="true">*</i></label>
         <div class="rs-step"><button type="button" class="rs-step-b rs-step-b--menos" data-rs-paso="-1" aria-controls="rs-pers" aria-label="Una persona menos"${nP <= 1 ? ' aria-disabled="true"' : ''}><svg class="k" viewBox="0 0 32 32" aria-hidden="true"><path d="M9.28 16h13.43" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></button><span class="rs-step-v"><span class="campo rs-step-c"><input class="campo-in" id="rs-pers" inputmode="numeric" autocomplete="off" value="${esc(R2.pers)}" aria-describedby="rs-pers-a rs-pers-e"${er.pers ? ' aria-invalid="true"' : ''}></span></span><button type="button" class="rs-step-b" data-rs-paso="1" aria-controls="rs-pers" aria-label="Una persona más"${nP >= a.aforo ? ' aria-disabled="true"' : ''}>${k('mas')}</button></div>
         <p class="rsp-ayuda" id="rs-pers-a">Incluye a sus invitados · máximo ${a.aforo}.</p><p class="campo-err" id="rs-pers-e">${MK}${er.pers || ''}</p></div>
-      ${a.inv ? `<div class="rsp-inv"><p class="campo-l" id="rs-inv-t">Invitados externos</p><div class="fr-host-field"><label class="campo-l" for="rs-anfitrion">Nombre de quien invita (opcional)</label><span class="campo"><input class="campo-in" id="rs-anfitrion" maxlength="100" value="${esc(R2.anfitrion||'')}" placeholder="${esc(yoCond().nom)}"></span><p class="ayuda">Se muestra en el pase; la responsabilidad de la reserva permanece en su cuenta.</p></div>
+      ${a.inv ? `<div class="rsp-inv cd-panel"><p class="campo-l" id="rs-inv-t">Invitados externos</p><div class="fr-host-field"><label class="campo-l" for="rs-anfitrion">Nombre de quien invita (opcional)</label><span class="campo"><input class="campo-in" id="rs-anfitrion" maxlength="100" value="${esc(R2.anfitrion||'')}" placeholder="${esc(yoCond().nom)}"></span><p class="ayuda">Se muestra en el pase; la responsabilidad de la reserva permanece en su cuenta.</p></div>
         <div class="rsp-inv-acc"><button type="button" class="btn btn--contorno rsp-inv-add" data-rs-inv-add${lleno ? ' aria-disabled="true" aria-describedby="rs-inv-a"' : ''}>${k('mas')}${invL.length ? 'Agregar otro invitado' : 'Agregar invitado'}</button>${a.inv > 0 ? `<button type="button" class="btn btn--contorno rsp-inv-add rsp-inv-lista" data-rs-lista="${a.id}"${lleno ? ' aria-disabled="true" aria-describedby="rs-inv-a"' : ''}>${k('documento')}Subir lista para evento</button>` : ''}</div>
         ${lleno ? `<p class="rsp-ayuda rsp-inv-lim" id="rs-inv-a">${capI < a.inv ? `Llegó al aforo del área: ${a.aforo} personas, con usted.` : `Llegó al límite de ${a.inv} invitados que admite esta área.`}</p>` : ''}
         ${rsLiOk(a, R2)}${invL.length ? `<ol class="rsp-inv-l" aria-labelledby="rs-inv-t">${invL.map((v, i) => `<li><span class="rsp-inv-n" aria-hidden="true">${i + 1}</span>${invCamposH(a, { nom: 'rs-inv-' + i, tipo: 'rs-inv-tipo-' + i, num: 'rs-inv-id-' + i, placa: 'rs-inv-pl-' + i }, { nom: v, tipo: R2.invTipoL[i], num: R2.invIdL[i], placa: R2.invPlL[i] }, invF.i === i ? { [invF.k]: invF.t } : {}, { nom: `data-rs-inv-i="${i}"`, num: `data-rs-inv-id="${i}"`, placa: `data-rs-inv-pl="${i}"` }, `del invitado ${i + 1}`,true)}<button type="button" class="ico-btn rsp-inv-q tip tip--izq" data-rs-inv-quitar="${i}" aria-label="Quitar al invitado ${i + 1}" data-tip="Quitar">${kX()}</button></li>`).join('')}</ol>` : ''}
