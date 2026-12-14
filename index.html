@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.14 · Final Review 14</title>
+<title>Pinar del Río · demo v67.15 · Final Review 15</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -6354,7 +6354,7 @@ html.efectos-red #portal.pt-cielo .pt-vid::before{background:var(--p0-solid);bac
 .r14-auth{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin:20px 0;color:#10122A;text-align:left}
 .r14-index{border-right:1px solid #d2d2d5;padding-right:24px}.r14-index h3,.r14-config h3{margin:4px 0 20px;font-size:21px;line-height:1.35}.r14-route{display:flex;width:100%;gap:12px;text-align:left;align-items:flex-start;padding:12px;border:0;background:transparent;border-radius:12px;font:inherit;color:inherit;cursor:pointer;margin:4px 0}.r14-route>span:first-child{font-size:13px;color:inherit;opacity:.8;padding-top:2px}.r14-route b{display:block;font-size:15px;line-height:1.45}.r14-route small{display:block;font-size:13px;line-height:1.45;margin-top:4px;color:inherit;opacity:.82}.r14-route[aria-pressed=true]{background:#10122A;color:#F4F4F4}.r14-route:not([aria-pressed=true]):hover{background:#eaeaeb;border-radius:0}.r14-route:focus-visible,.r14-config select:focus-visible{outline:2px solid #10122A;outline-offset:3px}.r14-config{min-width:0}.r14-config label{display:block;font-size:14px;font-weight:600;margin:18px 0 6px}.r14-config select{font:inherit;color:#10122A;background:#F4F4F4;width:100%;padding:12px;border:1px solid #d2d2d5;border-radius:8px}.r14-path,.r14-note{font-size:14px;line-height:1.6;color:#595a61}.r14-note{margin:20px 0}.r14-start{width:100%}.r14-profiles{border-top:1px solid #d2d2d5;padding-top:16px}.r14-profiles summary{cursor:pointer;font-size:14px;color:#10122A;font-weight:600}.r14-profiles[open] summary{margin-bottom:16px}
 @media(max-width:680px){#m-login:has(.r14-auth){width:100%;max-height:92dvh}.r14-auth{grid-template-columns:1fr;gap:18px}.r14-index{border-right:0;border-bottom:1px solid #d2d2d5;padding:0 0 16px}.r14-route{padding:10px}.r14-config h3{margin-bottom:10px}}
-</style></head>
+</style><style id="p0-review-15">#m-login:has([data-r15-auth]){max-height:90dvh;overflow:auto}.r15-back{display:inline-flex;align-items:center;gap:8px;margin:12px 0 0;min-height:44px;color:#595a61}.r15-back .k{width:16px;height:16px}.r15-back:hover{color:#10122A;text-decoration:underline}#m-login .r15-back:focus-visible{outline:2px solid #10122A;outline-offset:3px}</style></head>
 <body>
 <svg class="sprite" aria-hidden="true">
   <symbol id="i-check" viewBox="0 0 32 32"><g fill="currentColor" stroke="none"><g><path transform="matrix(1,0,0,-1,8.8129,16.8326)" stroke-width="2.5" pathLength="1" stroke-linecap="square" stroke-linejoin="round" fill="none" stroke="currentColor" d="M0 0L4.637 -4.637L13.714 5.796"/></g></g></symbol>
@@ -10783,9 +10783,18 @@ function r14Start(){
 document.addEventListener('click',e=>{const b=e.target.closest('[data-r14-route]');if(b){R14_REVIEW.route=b.dataset.r14Route;r14Panel();const n=$('#m-login [data-r14-route="'+R14_REVIEW.route+'"]');if(n)n.focus();return;}if(e.target.closest('[data-r14-start]'))r14Start();});
 document.addEventListener('change',e=>{const x=e.target;if(x.id==='r14-role'){R14_REVIEW.role=x.value;if(x.value==='adm'&&R14_REVIEW.mfa==='none')R14_REVIEW.mfa='new';r14Panel();$('#r14-role').focus();}else if(x.id==='r14-mfa'){R14_REVIEW.mfa=x.value;}else if(x.id==='r14-error'){R14_REVIEW.error=x.value;}});
 function abrirDemo(desde) { const m = $('#m-login');
- m.innerHTML=cab('m-login-t','Autenticación · revisión de recorridos','Keyons · Sistema de Diseño · P0')+'<div class="r14-auth"></div><details class="r14-profiles"><summary>Explorar por persona ficticia</summary><p class="v-txt">Acceso directo para revisar los portales del demo. No forma parte del inicio de sesión.</p>'+ `${DEMO_G.map(([g2, L]) => `<p class="form-sub dm-g">${g2}</p><ul class="ac-ctx dm-l">${L.map(([id, n2, d]) => `<li><button type="button" class="ac-ctx-b" data-demo-ent="${id}"><span class="pt-mono" aria-hidden="true">${ini2(n2)}</span><span class="ac-ctx-t"><b>${esc(n2)}</b><small>${d}</small></span>${ic('arrow')}</button></li>`).join('')}${g2 === 'Condómino' ? dmMarta() : ''}</ul>`).join('')}`+'</details>';
+ m.innerHTML=cab('m-login-t','Explorar la demostración','Personas ficticias')+
+ '<p class="v-txt">Accesos directos para revisar todos los portales y funcionalidades. Demo '+DEMO_VER+'.</p>'+
+ '<p class="form-sub dm-g">Autenticación</p><ul class="ac-ctx dm-l"><li><button type="button" class="ac-ctx-b" data-r15-auth><span class="ac-ctx-t"><b>Revisar recorridos de autenticación</b><small>Índice de los cinco recorridos y sus variantes</small></span>'+ic('arrow')+'</button></li></ul>'+
+ `${DEMO_G.map(([g2, L]) => `<p class="form-sub dm-g">${g2}</p><ul class="ac-ctx dm-l">${L.map(([id, n2, d]) => `<li><button type="button" class="ac-ctx-b" data-demo-ent="${id}"><span class="pt-mono" aria-hidden="true">${ini2(n2)}</span><span class="ac-ctx-t"><b>${esc(n2)}</b><small>${d}</small></span>${ic('arrow')}</button></li>`).join('')}${g2 === 'Condómino' ? dmMarta() : ''}</ul>`).join('')}`+
+ '<p class="form-sub dm-g">Accesos rápidos de autenticación</p><ul class="ac-ctx dm-l"><li><button type="button" class="ac-ctx-b" data-ac-recordar><span class="pt-mono" aria-hidden="true">CV</span><span class="ac-ctx-t"><b>Cuenta recordada · acceso con código</b><small>Carlos Vargas Murillo</small></span>'+ic('arrow')+'</button></li><li><button type="button" class="ac-ctx-b" data-ac-invitacion><span class="pt-mono" aria-hidden="true">CV</span><span class="ac-ctx-t"><b>Invitación · Condómino</b><small>Desde la invitación hasta su portal</small></span>'+ic('arrow')+'</button></li><li><button type="button" class="ac-ctx-b" data-fr-invite-role="adm"><span class="pt-mono" aria-hidden="true">SM</span><span class="ac-ctx-t"><b>Invitación · Administradora</b><small>Desde la invitación hasta Administración</small></span>'+ic('arrow')+'</button></li></ul>';
+ abrir(m,desde);
+}
+function abrirRevisionAuth(desde) { const m=$('#m-login');
+ m.innerHTML=cab('m-login-t','Autenticación · revisión de recorridos','Keyons · Sistema de Diseño · P0')+'<button type="button" class="accion r15-back" data-r15-general>'+k('flecha-izquierda')+'Volver a todos los accesos del demo</button><div class="r14-auth"></div>';
  r14Panel();abrir(m,desde);
 }
+document.addEventListener('click',e=>{const auth=e.target.closest('[data-r15-auth]'),all=e.target.closest('[data-r15-general]');if(auth){const d=disparador;abrirRevisionAuth(d);$('#m-login [data-r14-route="'+R14_REVIEW.route+'"]')?.focus();}else if(all){const d=disparador;abrirDemo(d);$('#m-login [data-r15-auth]')?.focus();}});
 
 document.addEventListener('click',e=>{const b=e.target.closest('[data-r13-auth]');if(!b)return;const t=b.dataset.r13Auth;cerrar($('#m-login'));sesBorrar();Object.assign(AC,{paso:'recurrente',rec:'U-04',u:'U-04',invRole:null,err:{},v:{},frBack:'recurrente',mfaScenario:'enrolled',expireOnce:false,authVerified:false,provider:'Google'});if(t==='active'){const v=inicioDe(entradas('U-04'));if(v)entrarCtx('U-04',v);return;}if(t==='fresh'){AC.paso='form';AC.rec=null;try{localStorage.removeItem('pdr-demo-remembered')}catch{}}if(t.startsWith('enrolled-')||t==='none'){AC.paso='invitacion';AC.invRole=t.endsWith('adm')?'adm':'cond';AC.u=AC.invRole==='adm'?'U-01':'U-04';AC.mfaScenario=t==='none'?'none':'enrolled';AC.frBack='invitacion';}if(t==='expired'){AC.paso='verificar';AC.expireOnce=true;}abrirPortal('acceso');enfocar($('#ac-t'));});
 function demoEntrar(id) { cerrar($('#m-login'));
@@ -10855,7 +10864,7 @@ function ciGuardarPaso() { const p = CI.paso, v = CI.v, er = {};
   CI.err = er; return !Object.keys(er).length; }
 pintarDemoAdm(); aplicarRol(false);
 (() => { const pf = $('#perfil'); if (pf && !pf.querySelector('[data-ctx-cambiar]') && vinculosDe(CTX.u).filter(v => ['adm', 'junta', 'cont'].includes(v.rol)).length > 1) pf.insertAdjacentHTML('afterbegin', `<li role="menuitem" tabindex="0" data-ctx-cambiar>Cambiar de residencial</li>`); })();
-const DEMO_VER = 'Revisión 14 · 14 dic 2026';
+const DEMO_VER = 'Revisión 15 · 14 dic 2026';
 
 // ── v57 · Bloque 1: componentes globales ──
 // Desplegables: mientras están abiertos se posicionan respecto a su botón (fijos), así nunca los recorta el borde de una ventana; se abren hacia arriba si no caben.
@@ -13517,5 +13526,5 @@ const PASE_CAPAS = {
 
 </script>
 
-<script>if(new URLSearchParams(location.search).get('revision')==='auth'){setTimeout(()=>abrirDemo(),0);}</script></body>
+<script>{const review=new URLSearchParams(location.search).get('revision');if(review==='auth')setTimeout(()=>abrirRevisionAuth(),0);else if(review==='demo')setTimeout(()=>abrirDemo(),0);}</script></body>
 </html>
