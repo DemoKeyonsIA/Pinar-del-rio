@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.15 · Final Review 15</title>
+<title>Pinar del Río · demo v67.16 · Final Review 16</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -6343,7 +6343,7 @@ html.efectos-red #portal.pt-cielo .pt-vid::before{background:var(--p0-solid);bac
 #portal .rsp-inv-l .inv-ff--vis{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#portal .rsp-inv-l>li{align-items:start;padding:20px 0;border-top:1px solid var(--l-fina)}#portal .rsp-inv-l .rsp-inv-q{align-self:start}
 #portal .dis-o.es-actual{box-shadow:0 0 0 3px var(--k-cielo-200);outline:none}#portal .dis-o.es-actual .dis-c{border:0;box-shadow:none;display:grid;place-items:center}#portal .dis-c{display:grid;place-items:center}#portal .dis-o:focus-visible{outline:2px solid var(--k-noche);outline-offset:5px}
 .pag-f[aria-disabled="true"],.pag-f[aria-disabled="true"] .ic,#portal .ico-btn[aria-disabled="true"],.fr-inv-pag .ico-btn:disabled{color:var(--k-gris-600)!important;opacity:.6;cursor:default;transform:none!important}
-.fr-auth-link{color:var(--k-noche);text-decoration:underline;text-underline-offset:3px}.fr-auth-link:hover{color:var(--k-noche)}
+.fr-auth-link{color:var(--t-2);text-decoration:none;text-underline-offset:4px;transition:color .15s}.fr-auth-link:hover{color:var(--k-noche-500,var(--k-noche));text-decoration:underline}.fr-auth-link:focus-visible{color:var(--k-noche);outline:2px solid var(--k-noche);outline-offset:4px;text-decoration:underline}
 .fr-preview-dialog{width:min(calc(100vw - 24px),560px);max-width:calc(100vw - 24px);padding:20px;max-height:92dvh;box-sizing:border-box}.fr-preview-dialog .fr-preview-render{width:100%;max-width:460px;margin:16px auto 0}.fr-preview-dialog header h2{font-size:22px;font-weight:400;margin:0}.fr-preview-dialog header .ico-btn{flex:none;width:44px;height:44px}
 #portal .pg-medio-b small{line-height:1.4}.fr-inv-pag{min-height:44px}
 @media(max-width:767px){#portal .pt-ini .pt-cv{grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}#portal .pt-cv>.at-ic{display:none}#portal .pt-cv-tx{grid-column:1/-1}#portal .pt-cv-b{grid-column:2;justify-self:end}#portal .pt-cv-tx p{font-size:14px}#portal .pt-pie{justify-content:center;text-align:center;flex-direction:column;align-items:center}#portal .pt-pie .firma-k{justify-content:center}#portal .rsp-inv-l .inv-ff--vis{grid-template-columns:minmax(0,1fr)}#portal .rsp-cal{grid-template-rows:auto repeat(6,minmax(32px,auto))}#portal .cv-g>li:first-child .cv-c{border-radius:0 0 var(--r-card) var(--r-card)!important}#portal .cv-g>li:last-child .cv-c{border-radius:var(--r-card) var(--r-card) 0 0!important}#portal .cv-g>li:only-child .cv-c{border-radius:0!important}#portal .cv-g>li:not(:first-child):not(:last-child) .cv-c{border-radius:var(--r-card)!important}}
@@ -10756,7 +10756,7 @@ const dmMarta = () => `<li class="dm-id"><div class="dm-id-c"><span class="pt-mo
 
 const R14_ROUTES=[
  ['01','Primera entrada mediante invitación','Condómino / administradora','Invitación → proveedor → configuración si corresponde → verificación → acceso activo'],
- ['02','Usuario con sesión activa','Entrada directa al producto','Sesión activa → producto, sin pantallas de acceso'],
+ ['02','Usuario con sesión activa','Entrada directa al producto','Resultado esperado: abre directamente el producto de la identidad seleccionada. No se muestra ninguna pantalla de autenticación.'],
  ['03','Cuenta recordada y sesión vencida','Continuar / usar otra cuenta','Cuenta recordada → continuar o elegir otro proveedor → verificación → producto'],
  ['04','Sin cuenta recordada','Elegir proveedor','Proveedor → verificación → producto'],
  ['05','Errores de verificación','Código incorrecto / vencido / incompleto','Verificación → error → corrección → producto']
@@ -10768,7 +10768,7 @@ function r14Panel(){
  p.innerHTML='<nav class="r14-index" aria-label="Recorridos de autenticación"><p class="v-paso">Índice de revisión</p><h3>Recorridos</h3>'+R14_ROUTES.map(x=>'<button type="button" class="r14-route" data-r14-route="'+x[0]+'" aria-pressed="'+(x[0]===z[0])+'"><span>'+x[0]+'</span><span><b>'+x[1]+'</b><small>'+x[2]+'</small></span></button>').join('')+'</nav><div class="r14-config"><p class="v-paso">Recorrido '+z[0]+'</p><h3>'+z[1]+'</h3><p class="r14-path">'+z[3]+'</p><label for="r14-role">Identidad</label><select id="r14-role"><option value="cond"'+(R14_REVIEW.role==='cond'?' selected':'')+'>Condómino</option><option value="adm"'+(R14_REVIEW.role==='adm'?' selected':'')+'>Administradora</option></select>'+
  (z[0]==='01'?'<label for="r14-mfa">Configuración del autenticador</label><select id="r14-mfa"><option value="new"'+(R14_REVIEW.mfa==='new'?' selected':'')+'>Primera configuración · mostrar QR</option><option value="enrolled"'+(R14_REVIEW.mfa==='enrolled'?' selected':'')+'>Ya configurado · omitir QR</option>'+(R14_REVIEW.role==='cond'?'<option value="none"'+(R14_REVIEW.mfa==='none'?' selected':'')+'>No requerido · escenario de prueba</option>':'')+'</select>':'')+
  (z[0]==='05'?'<label for="r14-error">Estado de error</label><select id="r14-error">'+[['incorrect','Código incorrecto'],['expired','Código vencido'],['incomplete','Código incompleto']].map(x=>'<option value="'+x[0]+'"'+(R14_REVIEW.error===x[0]?' selected':'')+'>'+x[1]+'</option>').join('')+'</select>':'')+
- '<p class="r14-note">Código del prototipo: <b>123456</b>.<br>Estos controles no forman parte de las pantallas del producto.</p><button type="button" class="btn btn--solido r14-start" data-r14-start>Comenzar recorrido</button></div>';
+ '<p class="r14-note">'+(z[0]==='02'?'No se solicita código ni se muestra una pantalla intermedia.':'Código del prototipo: <b>123456</b>.')+'<br>Estos controles no forman parte de las pantallas del producto.</p><button type="button" class="btn btn--solido r14-start" data-r14-start>'+(z[0]==='02'?'Entrar al producto':'Comenzar recorrido')+'</button></div>';
 }
 function r14Start(){
  const t=R14_REVIEW.route, role=R14_REVIEW.role, u=role==='adm'?'U-01':'U-04';
@@ -10864,7 +10864,7 @@ function ciGuardarPaso() { const p = CI.paso, v = CI.v, er = {};
   CI.err = er; return !Object.keys(er).length; }
 pintarDemoAdm(); aplicarRol(false);
 (() => { const pf = $('#perfil'); if (pf && !pf.querySelector('[data-ctx-cambiar]') && vinculosDe(CTX.u).filter(v => ['adm', 'junta', 'cont'].includes(v.rol)).length > 1) pf.insertAdjacentHTML('afterbegin', `<li role="menuitem" tabindex="0" data-ctx-cambiar>Cambiar de residencial</li>`); })();
-const DEMO_VER = 'Revisión 15 · 14 dic 2026';
+const DEMO_VER = 'Revisión 16 · 14 dic 2026';
 
 // ── v57 · Bloque 1: componentes globales ──
 // Desplegables: mientras están abiertos se posicionan respecto a su botón (fijos), así nunca los recorta el borde de una ventana; se abren hacia arriba si no caben.
