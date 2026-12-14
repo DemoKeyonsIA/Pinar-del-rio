@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.18 · Final Review 18</title>
+<title>Pinar del Río · demo v67.19 · Final Review 19</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -6374,7 +6374,7 @@ html.efectos-red #portal.pt-cielo .pt-vid::before{background:var(--p0-solid);bac
 #portal .rsp-inv.cd-panel>:last-child,#portal .fr-preview-panel>:last-child,#portal .fr-preview-art>:last-child{margin-bottom:0}
 #portal .rsp-inv-l>li:last-child{padding-bottom:0}
 #portal .fr-host-note>.k{width:18px;height:18px;flex:0 0 18px;color:var(--k-noche);margin-top:1px}
-#portal .sl2-tipo.es-off{position:relative;background:var(--k-blanco);border-radius:var(--r-card,16px)!important;box-shadow:inset 0 0 0 1px var(--l-fina),0 2px 6px rgba(16,18,42,.04);color:var(--t-2);transform:none;cursor:default}
+#portal .sl2-tipo.es-off{position:relative;background:var(--k-blanco);box-shadow:inset 0 0 0 1px var(--l-fina),0 2px 6px rgba(16,18,42,.04);color:var(--t-2);transform:none;cursor:default}
 #portal .sl2-tipo.es-off .sl2-tipo-n{color:var(--k-noche);padding-right:32px}
 .sl2-lock{position:absolute;right:16px;top:16px;color:var(--t-2)}.sl2-lock .k{width:20px;height:20px}
 #portal:not(.pt-cielo) :is(.jd-lupa,.jd-fb,.jd-busca){background:transparent;border:1px solid var(--k-gris-600);box-shadow:none;color:#595a61}
@@ -6383,6 +6383,80 @@ html.efectos-red #portal.pt-cielo .pt-vid::before{background:var(--p0-solid);bac
 @media(hover:hover){#portal:not(.pt-cielo) :is(.jd-lupa,.jd-fb,.jd-busca):hover{border-color:var(--k-noche);color:var(--k-noche);border-radius:0;box-shadow:none}}
 #portal .jd-busca:focus-within{border-color:var(--k-noche)}
 .jd-list-heading{font-size:20px;font-weight:500;line-height:1.4;margin:24px 0 12px;color:var(--k-noche)}
+</style><style id="p0-review-19">
+/* Stable calendar: six equal week tracks, irrespective of month. */
+#portal .rsp-cal{grid-template-rows:24px repeat(6,56px)!important;grid-auto-rows:56px;align-content:start}
+#portal .rsp-cal .rs-empty{display:block;visibility:hidden}
+@media(max-width:767px){#portal .rsp-cal{grid-template-rows:24px repeat(6,40px)!important;grid-auto-rows:40px}#portal .rsp-cal .fk-d{height:40px;width:40px;max-width:100%}}
+/* Preview: same breathing room above and below the artwork. */
+#portal .fr-preview-panel{display:flex;flex-direction:column}
+#portal .fr-preview-head{flex:none;margin-bottom:0}
+#portal .fr-preview-art{display:flex;flex:1;flex-direction:column;justify-content:center;align-items:center;gap:12px;padding-block:var(--fr-panel-pad);min-width:0}
+#portal .fr-preview-panel{padding-bottom:0!important}
+#portal .fr-preview-art .fr-preview-render{max-width:460px;margin:0 auto}
+@media(min-width:1024px){#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-panel{min-height:740px}#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-render{max-width:520px}}
+#portal .sl2-lock{color:var(--k-gris-650,var(--k-gris-700));right:16px;top:16px}#portal .sl2-lock .k{width:16px;height:16px;stroke-width:1.5}
+.fr-jd-local .accion:hover,.fr-jd-local .accion[aria-current],.fr-jd-local button:hover{text-decoration:none!important}
+.fr-jd-local .accion,.fr-jd-local button{border-bottom:2px solid transparent}
+.fr-jd-local [aria-current]{border-bottom-color:var(--k-noche);box-shadow:none}
+.fr-jd-local.nav-t{gap:var(--s6);margin:16px 0 32px}
+.fr-jd-local.nav-t button{padding:0 2px;min-height:44px;align-items:center;font-size:14px}
+.fr-jd-local.nav-t button[aria-current]{box-shadow:none;border-bottom-color:var(--k-noche);font-weight:600}
+:root{--p0-tool-stroke:#8B8C92;--p0-tool-ink:#595A61}
+html:not(.cielo) :is(.busca,.filtros-b),#portal:not(.pt-cielo) :is(.busca,.filtros-b,.jd-lupa,.jd-fb,.jd-busca){background:transparent;border:1px solid var(--p0-tool-stroke);box-shadow:none;color:var(--p0-tool-ink)}
+html:not(.cielo) :is(.busca,.filtros-b) .ic,#portal:not(.pt-cielo) :is(.busca,.filtros-b,.jd-lupa,.jd-fb) :is(.ic,.k){color:inherit;opacity:1}
+html:not(.cielo) :is(.busca,.filtros-b),#portal:not(.pt-cielo) :is(.busca,.filtros-b,.jd-fb){border-radius:22px!important}
+#portal:not(.pt-cielo) .jd-lupa{border-radius:50%}
+html:not(.cielo) .filtros-b[aria-expanded=true],#portal:not(.pt-cielo) .filtros-b:is(.es-filtrado,[aria-expanded=true]){background:var(--k-cielo-100);color:var(--k-noche);border-color:var(--k-cielo-600)}
+@media(hover:hover){html:not(.cielo) :is(.busca,.filtros-b):hover,#portal:not(.pt-cielo) :is(.busca,.filtros-b,.jd-lupa,.jd-fb):hover{border-radius:0!important;border-color:var(--k-noche);color:var(--k-noche)}}
+.btn.btn--contorno:not(.am-acc-r){border:0!important;box-shadow:inset 0 0 0 1.5px currentColor!important}
+@media(hover:hover){.btn.btn--contorno:not(.am-acc-r):not(:disabled):not([aria-disabled=true]):hover,#portal .btn.btn--contorno:not(.am-acc-r):not(:disabled):not([aria-disabled=true]):hover{border:0!important;box-shadow:inset 0 0 0 1.5px currentColor!important;border-radius:0!important}}
+/* Sky selector: individual tiles instead of a second decorative frame. */
+#portal .ac-sel{padding:0;margin-top:40px}#portal .ac-sel::before{display:none}
+#portal .ac-ctx--rej{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;max-width:1200px}
+#portal .ac-ctx--rej .ac-ctx-b{background:rgba(244,244,244,.94);box-shadow:0 3px 12px rgba(16,18,42,.08);padding:24px;min-height:148px;transition:background .16s,border-radius .18s,transform .18s}
+#portal .ac-busca{transition:width .22s cubic-bezier(.22,.61,.36,1),border-radius .22s ease}
+#portal .ac-busca-b::after,#portal .ac-busca-x::after{display:none!important}
+#portal .ac-busca input{min-width:0}
+@media(hover:hover){#portal .ac-ctx--rej button.ac-ctx-b:hover{border-radius:0!important;transform:translateY(-2px);background:var(--k-blanco)}}
+@media(min-width:768px){html.cielo:is([data-vista="resu"],[data-mod="teso"]) .resu-p,html.cielo[data-vista="pagos"] :is(.rev,.cola,.reg){background:var(--p0-content);box-shadow:0 2px 8px rgba(16,18,42,.07);border:0;--t-2:var(--p0-sky-ink);--t-3:var(--p0-sky-ink);--t-icono:var(--p0-sky-ink)}html.cielo[data-mod="teso"]:not([data-vista="pagos"]) .hoja{background:linear-gradient(165deg,var(--k-cielo-300),var(--k-cielo-100))}html.cielo[data-mod="teso"]:not([data-vista="pagos"]) .vista:not([hidden]){background:var(--p0-content);--t-2:var(--p0-sky-ink);--t-3:var(--p0-sky-ink)}}
+.jd-pts+button,.jd-pts+div>.btn{margin-top:24px}.jd-pts li::marker{color:var(--t-1)}
+[data-fr-asam-lista]{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:20px 0 24px}
+.org-perm{margin-top:24px}.org-perm h3{font-size:16px;font-weight:600;margin-bottom:8px}.org-perm-details{background:var(--k-gris-150);padding:12px 16px}.org-perm-details summary{cursor:pointer;font-weight:500;min-height:28px}.org-perm-g{display:grid;gap:16px;margin-top:16px}.org-perm-g h4{font-size:14px;font-weight:600;margin-bottom:6px}.org-perm-g ul{padding-left:18px;list-style:disc;font-size:13px;line-height:1.6;color:var(--t-2)}
+.org-cg:has(#org-ncargo){grid-template-columns:minmax(0,1fr);gap:12px;margin-top:24px}.org-cg:has(#org-ncargo)>.btn{justify-self:end;min-height:44px}
+.org-r input[type=radio]{appearance:none;width:20px;height:20px;flex:0 0 20px;border-radius:50%;border:1.5px solid var(--k-gris-700);background:transparent;margin:0;display:grid;place-items:center}
+.org-r input[type=radio]:checked{border-color:var(--k-noche);background:radial-gradient(circle,var(--k-noche) 0 5px,transparent 5.5px)}
+.org-r:has(input:checked){background:var(--k-cielo-100)}
+.ventana h2[tabindex="-1"]:focus{outline:none}
+html:not(.con-puntero) .btn:focus-visible{outline:2px solid var(--k-cielo-700)!important;outline-offset:3px!important}
+html:not(.con-puntero) .btn--solido:focus-visible{outline:2px solid var(--k-cielo-700)!important;outline-offset:3px!important;box-shadow:none}
+html.con-puntero .btn:focus-visible{outline:none!important}
+#cajon .cj-ed{background:transparent!important;box-shadow:none!important;border:0}
+@media(hover:hover){#cajon .cj-ed:hover{background:transparent!important;color:var(--k-noche)}#cajon .cj-ed:hover :is(.ic,.k){transform:scale(1.12)}}
+#cajon .cj-ed :is(.ic,.k){transition:transform .15s ease}
+.em-n:hover{color:var(--k-noche);text-decoration:underline;text-decoration-thickness:2px}
+.em-ficticio{text-decoration:none;cursor:default}.em-ficticio small{display:block;font-size:11px;color:var(--t-2);text-align:right}
+@media(min-width:1280px){html[data-mod="orga"] :is(#v-org,#v-asam,#v-ind)>.vista-cab{display:flex!important;min-height:44px;margin:0!important;align-items:center}html[data-mod="orga"] :is(#v-org,#v-asam,#v-ind)>.subt-w{margin-top:12px!important}}
+/* Coverage overview: compact proportional timeline, separate readable roster and action inspector. */
+#cg-cob .tl-caja{padding:28px 32px;box-shadow:0 4px 20px rgba(16,18,42,.06);background:var(--k-blanco)}
+#cg-cob .tl-fila{margin-top:18px;align-items:center}#cg-cob .tl-pista{height:38px;background:var(--k-gris-150);border-radius:0}
+#cg-cob .tl-t{height:100%;border:2px solid var(--k-blanco);border-radius:5px;display:grid;place-items:center;padding:0;min-width:0}
+#cg-cob .tl-t.es-actual{outline:2px solid var(--k-noche);outline-offset:1px;z-index:2}
+.tl-segment-number{font-size:12px;font-weight:600;color:var(--k-noche)}
+.tl-workspace{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;margin-top:32px;align-items:start}
+.tl-roster h3,.tl-inspector h3{font-size:20px;font-weight:500;margin:0 0 20px}
+.tl-roster-group{margin-bottom:20px}.tl-roster-group h4{font-size:15px;font-weight:600;margin-bottom:10px}
+.tl-row{width:100%;display:grid;grid-template-columns:28px 104px minmax(0,1fr) 16px;gap:12px;align-items:center;text-align:left;padding:12px 8px;border-bottom:1px solid var(--l-fina);min-height:52px}
+.tl-row b{font-size:14px;font-weight:500;display:block}.tl-row small{font-size:12px;color:var(--t-2);display:block;margin-top:4px}.tl-row-time{font-size:13px;font-variant-numeric:tabular-nums}
+.tl-num{display:grid;place-items:center;width:24px;height:24px;background:var(--k-gris-200);border-radius:50%;font-size:12px}
+.tl-row.es-actual{background:var(--k-cielo-100)}.tl-row:hover{background:var(--k-gris-150)}.tl-row.es-actual:hover{background:var(--k-cielo-100)}
+.tl-inspector{background:var(--k-blanco);border:1px solid var(--l-fina);padding:24px;box-shadow:0 3px 14px rgba(16,18,42,.045)}
+#cg-cob .tl-det{display:flex;flex-direction:column;align-items:stretch;gap:24px;margin:0;padding:0;border:0}
+#cg-cob .tl-ficha{display:grid;grid-template-columns:1fr 1fr;gap:20px}#cg-cob .tl-ficha>div:first-child,#cg-cob .tl-ficha-q{grid-column:1/-1;max-width:none}#cg-cob .tl-det-acc{display:flex;flex-wrap:wrap;gap:12px;border-top:1px solid var(--l-fina);padding-top:20px}
+#cg-cob .tl-nota{margin-top:24px;max-width:85ch}
+@media(max-width:900px){.tl-workspace{grid-template-columns:1fr;gap:20px}#cg-cob .tl-caja{padding:16px}.tl-row{grid-template-columns:24px 86px minmax(0,1fr) 16px;gap:8px}}
+@media(prefers-reduced-motion:reduce){#portal .ac-busca,#cajon .cj-ed :is(.ic,.k){transition:none!important}}
+@media(prefers-reduced-transparency:reduce){html.cielo :is(.resu-p,.rev,.cola,.reg){background:var(--k-blanco)!important;backdrop-filter:none!important}#portal .ac-ctx--rej .ac-ctx-b{background:var(--k-blanco)}}
 </style></head>
 <body>
 <svg class="sprite" aria-hidden="true">
@@ -7167,7 +7241,7 @@ function abrir(m, desde) {
   if (!$('#cajon.abierta')) disparador = desde || document.activeElement; else { m.dataset.vuelta = '1'; $('#cajon').classList.add('atras'); } cerrarFlotantes();
   velo.classList.add('abierta'); m.classList.add('abierta');
   const f = m.querySelector('textarea,input,select') || m.querySelector('[data-cerrar-o]') || m.querySelector('button');
-  if (f) f.focus();
+  if (f && f.matches('textarea,input,select')) f.focus({preventScroll:true}); else {const h=m.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}else if(f)f.focus();}
 }
 // v67.13 · Ventana larga que se vuelve a pintar: conserva el punto del desplazamiento
 function pintaV(m, html) { const c = m.querySelector('.v-cuerpo'), y = c ? c.scrollTop : 0; m.innerHTML = html; const d = m.querySelector('.v-cuerpo'); if (d && y) d.scrollTop = y; }
@@ -7868,7 +7942,7 @@ function eliminarEmp() { const e = EMP.find(x => x.id === ELIME); EMP.splice(EMP
 // Turnos
 // v67.13 (B07, B08) · Tres subniveles con navegación local de texto: lo que pasa hoy, lo que está planificado y lo que se configura.
 const TUR_SEC = [['cob', 'Cobertura'], ['prog', 'Turnos programados'], ['eq', 'Equipos y plantillas']];
-const navT = (lbl, L, act, attr) => `<nav class="nav-t" aria-label="${lbl}">${L.map(([v, t]) => `<button type="button" ${attr}="${v}"${v === act ? ' aria-current="page"' : ''}>${t}</button>`).join('')}</nav>`;
+const navT = (lbl, L, act, attr) => `<nav class="fr-jd-local nav-t" aria-label="${lbl}">${L.map(([v, t]) => `<button type="button" ${attr}="${v}"${v === act ? ' aria-current="page"' : ''}>${t}</button>`).join('')}</nav>`;
 function pintarTur() { const s = V.tur.sec || 'cob';
   $('#v-tur').innerHTML = cabV('Turnos') + navT('Secciones de Turnos', TUR_SEC, s, 'data-tur-sec') + (s === 'prog' ? turProgH() : s === 'eq' ? turEqH() : coberturaH());
   try { pintarPla(); } catch (e) { /* la Planilla todavía no está lista en el primer pintado */ } }
@@ -8435,6 +8509,7 @@ const orgTabs = v => { const T = [['org', 'Junta Directiva'], ['asam', 'Asamblea
 const vigN = n => `${fechaL(n.desde)} – ${fechaL(n.hasta)}`;
 const permDep = n => PERM_P.filter(p => p.u === n.u && p.res === n.res && p.dep === n.id).flatMap(p => p.caps);
 const permDir = (u, res) => PERM_P.filter(p => p.u === u && p.alc === 'res' && p.res === res && (!p.dep || p.dep === 'directo')).flatMap(p => p.caps);
+const orgPermH = L => {const a=[...new Set(L)];if(!a.length)return "<p class=\"inc-v2\">Ningún permiso.</p>";const groups=[...new Set(a.map(c=>c.split(".")[0]))];return `<details class="org-perm-details"><summary>${plural(a.length,"permiso","permisos")} · Ver detalle</summary><div class="org-perm-g">${groups.map(g=>`<section><h4>${esc(modN(g))}</h4><ul>${a.filter(c=>c.split(".")[0]===g).map(c=>`<li>${esc(capT(c))}</li>`).join("")}</ul></section>`).join("")}</div></details>`;};
 const capsL = L => L.length ? L.map(c => `${modN(c.split('.')[0])}: ${capT(c).toLowerCase()}`).join(' · ') : 'ninguno';
 function pintarOrg() { const ges = tiene('org.gestionar'), per = tiene('conf.usuarios'), L = juntaVig(CTX.res), H = NOMBRAMIENTOS.filter(n => n.res === CTX.res && n.organo === 'junta' && n.est === 'fin');
   $('#v-org').innerHTML = cabO('Organización', 'Junta Directiva', `Composición vigente · ${plural(L.length, 'integrante', 'integrantes')}`, ges ? '<button type="button" class="btn btn--solido" data-org-inc>Incorporar integrante</button>' : '') + orgTabs('org')
@@ -8459,7 +8534,7 @@ function orgIncOk() { if (!tiene('org.gestionar')) { avisoNo(); return; } const 
     ORG_LOG.unshift({ t: `${nomU(u)} se incorpora: ${cargo}`, quien: yoNom(), f: HOYC }); syncJunta(); permGuardar(); cerrar($('#m-conf2')); registrar(`Junta Directiva · ${nomU(u)} se incorpora (${cargo})`, true); pintarOrg(); aviso(`${nomU(u)} se incorpora a la Junta · sin permisos hasta que se los concedan`); };
   if (n0) orgConfFin(n0, `Sustituir a ${nomU(n0.u)}`, fin); else fin(); }
 function orgGestionar(id, desde) { if (!tiene('org.gestionar')) { avisoNo(); return; } const n = NOMBRAMIENTOS.find(x => x.id === id), m = $('#m-conf2');
-  m.innerHTML = cab('m-conf2-t', esc(nomU(n.u)), 'Nombramiento') + `<dl class="pu-dl"><div><dt>Cargo</dt><dd>${esc(cargoN(n))}</dd></div><div><dt>Vigencia</dt><dd>${vigN(n)}</dd></div><div><dt>Designación</dt><dd>${esc(n.por || '—')}</dd></div><div><dt>Permisos que dependen del cargo</dt><dd>${capsL(permDep(n))}</dd></div></dl>
+  m.innerHTML = cab('m-conf2-t', esc(nomU(n.u)), 'Nombramiento') + `<dl class="pu-dl"><div><dt>Cargo</dt><dd>${esc(cargoN(n))}</dd></div><div><dt>Vigencia</dt><dd>${vigN(n)}</dd></div><div><dt>Designación</dt><dd>${esc(n.por || '—')}</dd></div></dl><section class="org-perm"><h3>Permisos que dependen del cargo</h3>${orgPermH(permDep(n))}</section>
     <div class="org-cg"><span class="campo-l" id="org-ncargo-t">Cambiar de cargo</span>${selK('org-ncargo', CARGOS_ORG[CTX.res].map(c => [c, c]), n.cargo)}<button type="button" class="btn btn--contorno btn--sm" data-org-cargo="${n.id}">Cambiar</button></div>
     <ul class="cfg-l org-ops"><li><div><p class="perf-v">Sustituir</p><p class="inc-v2">Otra persona asume el cargo por el resto del período.</p></div><button type="button" class="accion" data-org-sust="${n.id}">Sustituir${ic('arrow')}</button></li><li><div><p class="perf-v">Finalizar el nombramiento</p><p class="inc-v2">Revisa qué permisos dependen del cargo antes de confirmar.</p></div><button type="button" class="accion" data-org-fin="${n.id}">Finalizar${ic('arrow')}</button></li></ul>` + pie('Cerrar', '', 'data-cerrar-o="Cerrar"');
   abrir(m, desde); }
@@ -8468,7 +8543,7 @@ function orgFinalizar(n, motivo) { const i = IDENTIDADES.find(x => x.id === n.u)
   if (dep.length) PERM_LOG.unshift({ u: n.u, t: `Fin del nombramiento (${n.cargo}): se revocan ${plural(dep.length, 'permiso', 'permisos')} que dependían de él`, quien: yoNom(), f: HOYC });
   ORG_LOG.unshift({ t: `${i.nom} deja ${n.cargo} · ${motivo}`, quien: yoNom(), f: HOYC }); syncJunta(); }
 function orgConfFin(n, titulo, fn) { const dep = permDep(n), dir = permDir(n.u, n.res), portal = vinculosDe(n.u).some(v => v.res === n.res && v.rol === 'cond');
-  confirmarK(titulo, `<p class="v-res">${esc(nomU(n.u))} · ${esc(cargoN(n))}</p><dl class="pu-dl"><div><dt>Se revocan</dt><dd>${dep.length ? capsL(dep) : 'Ningún permiso dependía del cargo.'}</dd></div><div><dt>Se conservan</dt><dd>${[portal ? 'Portal del condómino (por su propiedad)' : '', dir.length ? 'Permisos directos: ' + capsL(dir) : ''].filter(Boolean).join(' · ') || 'Nada más: no es propietario/a ni tiene permisos directos.'}</dd></div></dl><p class="v-txt">La cuenta, su historial y la bitácora se conservan.</p>`, titulo, fn); }
+  confirmarK(titulo, `<p class="v-res">${esc(nomU(n.u))} · ${esc(cargoN(n))}</p><dl class="pu-dl"></dl><section class="org-perm"><h3>Se revocan</h3>${orgPermH(dep)}</section><section class="org-perm"><h3>Se conservan</h3>${portal?'<p>Portal del condómino (por su propiedad)</p>':''}${dir.length?orgPermH(dir):!portal?'<p class="inc-v2">No hay otros accesos directos.</p>':''}</section><p class="v-txt">La cuenta, su historial y la bitácora se conservan.</p>`, titulo, fn); }
 function orgCambiarCargo(id) { if (!tiene('org.gestionar')) { avisoNo(); return; } const n = NOMBRAMIENTOS.find(x => x.id === id), c = $('#org-ncargo').dataset.valor; if (c === n.cargo) { cerrar($('#m-conf2')); return; }
   const nu = { id: 'N-' + (10 + NOMBRAMIENTOS.length), u: n.u, res: n.res, organo: 'junta', cargo: c, desde: HOYC, hasta: n.hasta, est: 'vig', por: yoNom(), ilus: n.ilus };
   n.est = 'fin'; n.hasta = HOYC; n.fin = 'Cambio de cargo'; NOMBRAMIENTOS.push(nu); PERM_P.forEach(p => { if (p.dep === n.id) p.dep = nu.id; });
@@ -8797,7 +8872,7 @@ document.addEventListener('keydown', e => { if (!FK) return; if (e.key === 'Esca
 addEventListener('resize', () => fkPos()); document.addEventListener('scroll', () => fkCerrar(false), true);
 const icEd = () => '<svg class="ic ic-ed" aria-hidden="true"><use href="#i-lapiz"/></svg>';
 // v63: acciones de la cabecera de un cajón: editar (lápiz, solo con permiso) y cerrar, en una posición estable
-const cjAcc = (puedeEd, nom, attr, cerrar) => `<span class="cj-acc">${puedeEd ? `<button type="button" class="ico-btn cj-ed tip tip--izq" ${attr} aria-label="Editar ${nom}" data-tip="Editar">${icEd()}</button>` : ''}<button type="button" class="ico-btn" data-cerrar-ficha aria-label="${cerrar}">${kX()}</button></span>`;
+const cjAcc = (puedeEd, nom, attr, cerrar) => `<span class="cj-acc">${puedeEd ? `<button type="button" class="ico-btn cj-ed" ${attr} aria-label="Editar ${nom}">${icEd()}</button>` : ''}<button type="button" class="ico-btn" data-cerrar-ficha aria-label="${cerrar}">${kX()}</button></span>`;
 const histL = nom => `<button type="button" class="accion ver cj-hist" data-historial="${esc(nom)}">Historial en Actividad${ic('arrow')}</button>`;
 // Esquinas por grupo (regla 3.1): en un grupo de paneles se curvan las esquinas de los lados que miran a otro panel;
 // las del borde exterior del grupo quedan rectas. Radio por lado corto (3.2): <64 control · 64–200 componente · >200 tarjeta.
@@ -8844,7 +8919,7 @@ const chkK = (id, on, attr, lbl, dis) => `<input type="checkbox" class="chk-k" i
 let CONF_PEND = null;
 function confirmarK(titulo, cuerpo, boton, fn, desde, ant = 'Confirmar') { const m = $('#m-conf2'); CONF_PEND = fn;
   m.innerHTML = cab('m-conf2-t', titulo, ant) + cuerpo + pie(boton, 'Cancelar', 'data-conf-si');
-  if (m.classList.contains('abierta')) $('#m-conf2 [data-conf-si]').focus(); else abrir(m, desde); }
+  if (m.classList.contains('abierta')) {const h=m.querySelector('h2');h.tabIndex=-1;h.focus({preventScroll:true});} else abrir(m, desde); }
 
 // Desplegables de estas pantallas
 function alSelK(b) {
@@ -9264,7 +9339,7 @@ function condConvenios() { const C = POR.conv = POR.conv || { f: 'todas' }, x = 
     return `<header class="sl2-cab cv-cab"><p class="sl2-id">${esc(x.catN)}</p><div class="cv-id">${convAv(x, 0)}<h2 class="sl-h sl2-h" id="cv-det-h" tabindex="-1">${esc(x.prov)}</h2></div>
         <p class="cv-ben cv-ben--det">${esc(x.ben)}</p>
         <dl class="sl2-ed" style="--ret-n:3">${dd('Vigencia', esc(x.vig))}${dd('Elegibilidad', esc(x.eleg))}${dd('Categoría', esc(x.catN))}</dl></header>
-      <section class="sl2-orig" aria-labelledby="cv-cond-t"><h3 class="sl2-t" id="cv-cond-t">Condiciones</h3><p class="sl2-desc">${esc(x.cond)}</p></section>
+      <section class="sl2-orig" aria-labelledby="cv-cond-t"><h3 class="sl2-t" id="cv-cond-t">Condiciones</h3><p class="inc-v2">Datos ilustrativos del demo; no constituyen un convenio vigente.</p><p class="sl2-desc">${esc(x.cond)}</p></section>
       <section class="sl2-orig" aria-labelledby="cv-con-t"><h3 class="sl2-t" id="cv-con-t">Contacto</h3><dl class="sl2-dl">${dd('Teléfono', `<button type="button" class="accion cv-tel" data-em-demo="${esc(x.prov)}" aria-label="${esc(x.tel)}, número de demostración de ${esc(x.prov)}: no realiza una llamada">${esc(x.tel)}</button><small class="em-demo">Número de demostración</small>`)}${x.correo ? dd('Correo', esc(x.correo)) : ''}</dl>
         ${x.emerg ? `<p class="cv-emerg">También aparece en <button type="button" class="accion" data-emerg>Contactos de emergencia</button>.</p>` : ''}</section>`; }
   const cats = [['todas', 'Todos'], ...[...new Map(CONV.map(c => [c.cat, c.catN])).entries()]], L = CONV.filter(c => C.f === 'todas' || c.cat === C.f);
@@ -9784,11 +9859,12 @@ const CONV = [
     ['electro', 'Electro Hogar Técnicos', 'hogar', 'Hogar', 'Reparación de electrodomésticos a domicilio'], ['yoga', 'Estudio de Yoga Raíz', 'formacion', 'Talleres', 'Clases de yoga para residentes'],
     ['idiomas', 'Academia de Idiomas Puente', 'formacion', 'Talleres', 'Cursos de idiomas para residentes'], ['espiga', 'Panadería La Espiga', 'restaurantes', 'Restaurantes', 'Beneficio para residentes en pedidos del local']]
     .map(([id, prov, cat, catN, ben], i) => ({ id, prov, cat, catN, ben, cond: 'Condiciones por definir con el proveedor y la administración.', vig: 'Por definir', tel: '0000-00' + String(i + 4).padStart(2, '0'), telDemo: 1, correo: '', web: '', eleg: 'Por definir por la administración', demo: 1 }))];
+const convEj={transmedic:"Ejemplo: orientación telefónica y coordinación de traslado según disponibilidad. No sustituye el 911 ni garantiza cobertura.",jardines:"Ejemplo: 10 % de descuento en mantenimiento mensual; cotización previa de servicios adicionales.",taller:"Ejemplo: 15 % en la mensualidad de talleres de arte o música; inscripción previa, materiales no incluidos.",cafe:"Ejemplo: 10 % en consumo en el local de lunes a viernes; no acumulable.",dental:"Ejemplo: valoración inicial con 15 % de descuento; tratamientos según presupuesto.",fisio:"Ejemplo: 10 % en sesiones individuales con cita previa.",cerraj:"Ejemplo: 10 % en mano de obra; repuestos y desplazamiento por separado.",limp:"Ejemplo: 15 % en la primera limpieza con reserva previa.",electro:"Ejemplo: 10 % en diagnóstico a domicilio; piezas por separado.",yoga:"Ejemplo: 15 % en mensualidad de clases grupales con cupo disponible.",idiomas:"Ejemplo: exoneración de matrícula en cursos grupales seleccionados.",espiga:"Ejemplo: 10 % en pedidos superiores a ₡10 000; no acumulable."};CONV.forEach(c=>{c.cond=convEj[c.id]||c.cond;c.vig="1 ene – 31 dic 2027 · ejemplo";c.eleg="Residentes acreditados · ejemplo";if(!c.correo)c.correo=c.id+"@convenios.example";});
 const convDe = id => CONV.find(c => c.id === id);
 function abrirEmerg(desde) { const m = $('#m-conf2'), tel = t => (t || '').replace(/[^\d+]/g, ''), fijos = CASETAS.filter(c => CASETA_CFG[c.id] && CASETA_CFG[c.id].fijo);
   const g = (id, t, d, filas, ic2) => `<section class="em-g" aria-labelledby="em-${id}"><div class="em-gc">${ic2 ? `<span class="em-ic" aria-hidden="true">${k(ic2)}</span>` : ''}<h3 class="em-t" id="em-${id}">${t}</h3>${d ? `<p class="em-d">${d}</p>` : ''}</div><ul class="em-l2">${filas}</ul></section>`;
   const priv = CONV.filter(c => c.emerg).map(c => `<li class="em-f"><span>Ambulancia privada · ${esc(c.prov)}</span><button type="button" class="em-n em-n--demo" data-em-demo="${esc(c.prov)}" aria-label="${esc(c.tel)}, número de demostración de ${esc(c.prov)}: no realiza una llamada">${esc(c.tel)}</button></li>`).join('');
-  const fila = (n2, num, cls = '') => `<li class="em-f${cls}"><span>${n2}</span><a class="em-n" data-tel-demo>${esc(num)}</a></li>`;
+  const fila = (n2, num, cls = '') => `<li class="em-f${cls}"><span>${n2}</span><span class="em-n em-ficticio">${esc(num)}<small>Número de demostración</small></span></li>`;
   m.innerHTML = cab('m-conf2-t', 'Contactos de emergencia', esc(confV('nombre'))) + `<div class="em">
     ${g('pub', 'Emergencias públicas', 'Ante una emergencia, llame primero aquí.', `<li class="em-f em-f--911"><span>Policía, bomberos y ambulancias</span><a class="em-n" href="tel:911">911</a></li>`, 'sirena')}
     ${priv ? g('priv', 'Servicios privados', 'Convenios del residencial.', priv) : ''}
@@ -10386,10 +10462,10 @@ function coberturaH() { const f = V.tur.dia || HOYC; TL = tlTodos(f); const cuen
       ${alertas ? `<ul class="tl-ley tl-ley--al" aria-label="Por atender">${alertas}</ul>` : '<p class="tl-ok">Todas las horas tienen quien las cubra.</p>'}
       <div class="tl tl-caja" role="group" aria-label="Línea de tiempo de ${diaL(f).toLowerCase()}, de 00:00 a 24:00">
         <div class="tl-escala" aria-hidden="true">${[0, 3, 6, 9, 12, 15, 18, 21, 24].map(h => `<span${h % 6 ? ' class="tl-esc-m"' : ''} style="left:${h / 24 * 100}%">${String(h).padStart(2, '0')}:00</span>`).join('')}</div>
-        ${casetas.map(cs => `<div class="tl-fila"><p class="tl-cs">${CASETAS.find(c => c.id === cs).nom.replace(' · ', '<small>').replace(/<small>(.*)/, (m, x) => `<small>${cap(x)}</small>`)}</p><div class="tl-pista">${TL.map((x, i) => x.cs !== cs ? '' : `<button type="button" class="tl-t tl-t--${x.tipo}${V.tur.tl === i ? ' es-actual' : ''}" style="left:${x.s0 / 14.4}%;width:${(x.e0 - x.s0) / 14.4}%" data-tl="${i}" aria-pressed="${V.tur.tl === i}" aria-controls="tl-det" aria-label="${esc(tlAria(x))}"><span class="tl-tx" aria-hidden="true"><b>${esc(tlEtiqueta(x)).replace(/^(\S+) (.*)$/, x.quien ? '$1<span class="tl-ap"> $2</span>' : '$&')}</b><small>${hhmm(x.s0)}–${hhmm(x.e0)}</small></span><i class="tl-mini" aria-hidden="true"></i></button>`).join('')}</div></div>`).join('')}
+        ${casetas.map(cs => `<div class="tl-fila"><p class="tl-cs">${CASETAS.find(c => c.id === cs).nom.replace(' · ', '<small>').replace(/<small>(.*)/, (m, x) => `<small>${cap(x)}</small>`)}</p><div class="tl-pista">${TL.map((x, i) => x.cs !== cs ? '' : `<button type="button" class="tl-t tl-t--${x.tipo}${V.tur.tl === i ? ' es-actual' : ''}" style="left:${x.s0 / 14.4}%;width:${(x.e0 - x.s0) / 14.4}%" data-tl="${i}" aria-pressed="${V.tur.tl === i}" aria-controls="tl-det" aria-label="${esc(tlAria(x))}"><span class="tl-segment-number" aria-hidden="true">${i+1}</span></button>`).join('')}</div></div>`).join('')}
       </div>
       <ul class="tl-ley" aria-label="Estados de los tramos">${['titular', 'sust', 'pend', 'hueco', 'vacio'].map(t => ref(t, TL_TIPO[t])).join('')}</ul>
-      <div class="tl-det" id="tl-det" aria-live="polite">${tlDetH(f)}</div>
+      <div class="tl-workspace"><section class="tl-roster" aria-label="Tramos por caseta"><h3>Turnos del día</h3>${casetas.map(cs=>`<div class="tl-roster-group"><h4>${esc(casetaN(cs))}</h4>${TL.map((x,i)=>x.cs!==cs?"":`<button type="button" class="tl-row${V.tur.tl===i?" es-actual":""}" data-tl="${i}" aria-pressed="${V.tur.tl===i}" aria-controls="tl-det"><span class="tl-num">${i+1}</span><span class="tl-row-time">${hhmm(x.s0)}–${hhmm(x.e0)}</span><span><b>${esc(x.quien?opN(x.quien):TL_TIPO[x.tipo])}</b><small>${esc(TL_TIPO[x.tipo])}</small></span><span class="tl-mk tl-mk--${x.tipo}" aria-hidden="true"></span></button>`).join("")}</div>`).join("")}</section><section class="tl-inspector"><h3>Detalle del tramo</h3><div class="tl-det" id="tl-det" aria-live="polite">${tlDetH(f)}</div></section></div>
       <p class="tl-nota">El registro operativo del portal no prueba asistencia ni cobertura, y si falta no demuestra una ausencia. Las horas trabajadas necesitan un mecanismo verificable: aquí no hay y nada genera pagos.</p></section>
     <div class="tl-sec2">` + secT('cg-serv', 'Servicio contratado', 'Vigilancia Escazú S. A. Su cobertura no pasa a Planilla.',
       `<p class="tl-cnt">${plural(nConf, 'cobertura confirmada', 'coberturas confirmadas')} · ${nPend} por confirmar${nPend ? ' (se confirman desde su tramo)' : ''}</p>
@@ -10670,7 +10746,7 @@ function pintarAcceso() { if(AC.paso==='recurrente'&&!AC.rec){AC.paso='form';} i
   else if (a.paso === 'verificar') c = dosPasosH(false, sum);
   else if (a.paso === 'contexto') { const L = entradas(a.u);
     c = `<header class="ac-sel-cab"><div class="ac-sel-tx">${estelaH()}<p class="ubic">Hola, ${esc(idn.nom.split(' ')[0])}</p><h1 id="ac-t">¿Dónde quiere trabajar hoy?</h1></div>
-      ${L.length >= 6 ? `<div class="ac-sel-herr"><div class="ac-busca" id="ac-busca"><button type="button" class="ac-busca-b tip" data-ac-busca aria-expanded="false" aria-controls="ac-q" aria-label="Buscar residencial" data-tip="Buscar">${ic('search')}</button><input type="search" id="ac-q" placeholder="Buscar por nombre o lugar" aria-label="Buscar residencial" aria-controls="ac-ctx" autocomplete="off"><button type="button" class="ac-busca-x tip" data-ac-busca-x aria-label="Cerrar la búsqueda" data-tip="Cerrar la búsqueda">${kX()}</button></div></div>` : ''}</header>
+      ${L.length >= 6 ? `<div class="ac-sel-herr"><div class="ac-busca" id="ac-busca"><button type="button" class="ac-busca-b" data-ac-busca aria-expanded="false" aria-controls="ac-q" aria-label="Buscar residencial">${ic('search')}</button><input type="search" id="ac-q" placeholder="Buscar por nombre o lugar" aria-label="Buscar residencial" aria-controls="ac-ctx" autocomplete="off"><button type="button" class="ac-busca-x" data-ac-busca-x aria-label="Cerrar la búsqueda">${kX()}</button></div></div>` : ''}</header>
       <section class="ac-sel" aria-labelledby="ac-t"><p class="ac-sel-n" id="ac-sel-n" role="status">${plural(L.length, 'residencial', 'residenciales')}</p>
       <ul class="ac-ctx ac-ctx--rej" id="ac-ctx" aria-labelledby="ac-t">${L.map((v, i) => ctxLi(v, false, true).replace('<li ', `<li data-forma="${i % 2 ? 'cuadro' : 'circulo'}" `)).join('')}</ul><p class="ac-sel-vacio" id="ac-sel-vacio" hidden>Ningún residencial coincide con la búsqueda.</p></section>`; }
   else if (a.paso === 'recuperar') {
@@ -12141,7 +12217,7 @@ function resPagina(a) {
   if (semF === 0) dias = dias.replace(/<span aria-hidden="true"><\/span>/g, '<span class="en-sem" aria-hidden="true"></span>');
   for (let d = 1; d <= nd; d++) { const f = dia(d), dp = dispA(a, f), puede = ['libre', 'parc'].includes(dp);
     dias += `<button type="button" class="fk-d rs-d rs-d--${dp}${f === HOYC ? ' es-hoy' : ''}${Math.floor((off + d - 1) / 7) === semF ? ' en-sem' : ''}" data-rs-dia="${f}" tabindex="${f === foco ? 0 : -1}" aria-pressed="${R2.fecha === f}"${puede ? '' : ' aria-disabled="true"'} aria-label="${fechaL(f)} · ${dp === 'parc' ? 'Quedan pocos turnos' : DISP_L[dp]}">${d}</button>`; }
-  dias += '<span aria-hidden="true"></span>'.repeat(42-off-nd);
+  dias += '<span class="rs-empty" aria-hidden="true"></span>'.repeat(42-off-nd);
   const bl = a.bloq.filter(b => b.desde.slice(0, 7) <= R2.mes && b.hasta.slice(0, 7) >= R2.mes && b.hasta >= HOYC);
   const paso = (n, t, id) => `<h3 class="rs-paso" id="${id}"><span class="pg-n" aria-hidden="true">${n}</span>${t}</h3>`;
   // L11 · leyenda uniforme: la misma muestra (círculo de 20 px) con la señal que usa el calendario, el estado y una frase breve
@@ -13173,7 +13249,7 @@ document.addEventListener('click', e => {
   if ((x = g('[data-sb-fil]'))) { leerBit(); SEG.v.bfil = x.dataset.sbFil; pintarSeg(); enfocar($(`[data-sb-fil="${SEG.v.bfil}"]`)); return; }
   if (g('[data-sb-ok]')) { guardarBit(); return; }
   // ── v57 · Bloque 2: línea de tiempo ──
-  if ((x = g('[data-tl]'))) { V.tur.tl = +x.dataset.tl; $$('#cg-cob .tl-t').forEach(b => { const a2 = b === x; b.classList.toggle('es-actual', a2); b.setAttribute('aria-pressed', String(a2)); }); $('#tl-det').innerHTML = tlDetH(V.tur.dia || HOYC); return; }
+  if ((x = g('[data-tl]'))) { V.tur.tl = +x.dataset.tl; $('#cg-cob [data-tl]').forEach(b => { const a2 = b.dataset.tl === x.dataset.tl; b.classList.toggle('es-actual', a2); b.setAttribute('aria-pressed', String(a2)); }); $('#tl-det').innerHTML = tlDetH(V.tur.dia || HOYC); return; }
   // ── v56 · Bloque A ──
   if (g('[data-inc-plan]')) { leerFormInc(); GI.plan = true; pintarFormInc(); enfocar($('#fi-resp')); return; }
   if ((x = g('[data-rp-modo]'))) { rpLeer(); const v2 = x.dataset.rpModo; if (v2 !== RP.modo) { RP.modo = v2; if (v2 === 'todo') { RP.tramos = [{ ini: RP.a.ini, fin: RP.a.fin, sust: RP.tramos[0].sust }]; RP.resto = false; } else RP.resto = true; } rpPintar(); rpRevisar(); enfocar($(`[data-rp-modo="${v2}"]`)); return; }
