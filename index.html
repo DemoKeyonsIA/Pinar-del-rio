@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.19 · Final Review 19</title>
+<title>Pinar del Río · demo v67.20 · Final Review 20</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -6457,6 +6457,49 @@ html.con-puntero .btn:focus-visible{outline:none!important}
 @media(max-width:900px){.tl-workspace{grid-template-columns:1fr;gap:20px}#cg-cob .tl-caja{padding:16px}.tl-row{grid-template-columns:24px 86px minmax(0,1fr) 16px;gap:8px}}
 @media(prefers-reduced-motion:reduce){#portal .ac-busca,#cajon .cj-ed :is(.ic,.k){transition:none!important}}
 @media(prefers-reduced-transparency:reduce){html.cielo :is(.resu-p,.rev,.cola,.reg){background:var(--k-blanco)!important;backdrop-filter:none!important}#portal .ac-ctx--rej .ac-ctx-b{background:var(--k-blanco)}}
+</style><style id="p0-review-20">
+/* The selection mark belongs to the menu baseline, never the text. */
+.fr-jd-local,.fr-jd-local.nav-t{display:flex;align-items:stretch;gap:24px;border-bottom:1px solid var(--l-fina);flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;padding:0}
+.fr-jd-local>button,.fr-jd-local.nav-t>button,.fr-jd-local>.accion{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;padding:0 3px;min-height:44px;border:0!important;box-shadow:none!important;background:transparent!important;color:var(--t-2);text-decoration:none!important;font-size:14px;font-weight:400}
+.fr-jd-local>button::before,.fr-jd-local>button::after{content:none!important}
+.fr-jd-local>button[aria-current]{color:var(--k-noche);font-weight:600}
+.fr-jd-local>button[aria-current]::after{content:""!important;position:absolute;bottom:0;left:0;right:0;height:1px;background:var(--k-noche);transform:none}
+@media(hover:hover){.fr-jd-local>button:hover{color:var(--k-noche);text-decoration:none!important}}
+.fr-jd-local>button:focus-visible{outline-offset:-3px}
+/* Alternative person selector: larger avatar, end-aligned selection control. */
+.org-r{display:grid;grid-template-columns:48px minmax(0,1fr) 28px;gap:14px;min-height:76px;padding:12px 10px}
+.org-r>.av{grid-column:1;grid-row:1;width:48px;height:48px;font-size:15px}
+.org-r>span:last-child{grid-column:2;grid-row:1;min-width:0}
+.org-r input[type=radio]{grid-column:3;grid-row:1;width:26px;height:26px;border:1.5px solid var(--k-gris-600);justify-self:end}
+.org-r input[type=radio]:checked{background:radial-gradient(circle,var(--k-noche) 0 6.5px,transparent 7px);border-color:var(--k-noche)}
+.org-r:has(input:checked){background:var(--k-cielo-100);box-shadow:inset 3px 0 var(--k-noche)}
+.org-r small{overflow-wrap:anywhere}
+@media(hover:hover){.org-r:not(:has(input:checked)):hover{background:var(--k-gris-150)}}
+/* Each caseta is a self-contained schedule, no cross-reference numbers. */
+.cov-sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start;margin-top:24px}
+.cov-site{padding:28px;background:var(--k-blanco);border:1px solid var(--l-fina);box-shadow:0 4px 20px rgba(16,18,42,.06);min-width:0}
+.cov-site-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px}
+.cov-site-head h3{font-size:20px;font-weight:500;line-height:1.35;color:var(--k-noche)}.cov-site-head p{font-size:13px;color:var(--t-2);margin-top:6px}
+.cov-state{font-size:12px;color:var(--t-2);padding:5px 9px;background:var(--k-gris-150);border-radius:20px}.cov-state--attention{background:#F1E6D4;color:#594727}
+.cov-time{margin:24px 0 28px}.cov-hours{display:flex;justify-content:space-between;font-size:11px;color:var(--t-2);font-variant-numeric:tabular-nums;margin-bottom:8px}
+.cov-bar{position:relative;height:12px;background:var(--k-gris-150);overflow:hidden;border-radius:3px}
+.cov-seg{position:absolute;top:0;bottom:0;border-right:1px solid var(--k-blanco)}
+.cov-roster h4{font-size:14px;font-weight:600;margin:0 0 10px;color:var(--k-noche)}
+.cov-row{display:grid;grid-template-columns:minmax(88px,auto) minmax(0,1fr) 16px 16px;align-items:center;gap:12px;width:100%;text-align:left;padding:14px 6px;border-bottom:1px solid var(--l-fina);min-height:64px;color:var(--k-noche)}
+.cov-row-time{font-variant-numeric:tabular-nums;font-size:12px;white-space:nowrap;color:var(--t-2)}
+.cov-person{min-width:0}.cov-person b{display:block;font-size:14px;font-weight:500;line-height:1.4}.cov-person small{display:block;font-size:12px;color:var(--t-2);margin-top:4px}
+.cov-chevron{display:grid;place-items:center;color:var(--t-2)}.cov-chevron .ic{width:15px;height:15px}
+.cov-row.es-actual{background:var(--k-cielo-100)}.cov-row.es-actual .cov-chevron{transform:rotate(90deg)}
+@media(hover:hover){.cov-row:not(.es-actual):hover{background:var(--k-gris-150)}}
+#cg-cob .cov-detail{background:var(--k-gris-150);margin:0;padding:20px;gap:16px}
+#cg-cob .cov-detail[hidden]{display:none!important}
+#cg-cob .cov-detail .tl-ficha{gap:14px}
+#cg-cob .cov-detail .tl-ficha dt{font-size:12px}
+#cg-cob .cov-detail .tl-ficha dd{font-size:14px}
+#cg-cob .cov-detail .tl-det-acc{padding-top:14px}
+.cov-legend{margin:20px 0 0}
+@media(max-width:1050px){.cov-sites{grid-template-columns:1fr}.cov-site{padding:24px}}
+@media(max-width:520px){.cov-site{padding:16px}.cov-row{grid-template-columns:84px minmax(0,1fr) 12px 12px;gap:7px}.cov-row-time{font-size:11px}.cov-person b{font-size:13px}}
 </style></head>
 <body>
 <svg class="sprite" aria-hidden="true">
@@ -10453,19 +10496,18 @@ function tlDetH(f) { const x = TL[V.tur.tl]; if (!x) return `<p class="tl-ayuda"
     : x.tipo === 'cubre' ? `Mientras ${opN(a.persona).split(' ')[0]} está en ${puestoN(x.tarea.puesto)}` : `${puestoN(a.puesto)} · turno de ${a.ini} a ${a.fin}${x.desdeAyer ? ' (empezó ayer)' : ''}`;
   return tlFicha(x, x.tipo === 'hueco' ? '' : opN(x.quien), que, acc, a.fecha === HOYC && x.tipo === 'titular' && !x.desdeAyer ? `<small class="cob-reg">${reg ? `Registro operativo: inicio ${reg.ini} en el portal${reg.fin ? ` · cierre ${reg.fin}` : ''}` : 'Sin registro operativo en el portal'} · no es registro de asistencia</small>` : ''); }
 function coberturaH() { const f = V.tur.dia || HOYC; TL = tlTodos(f); const cuenta = t => TL.filter(x => x.tipo === t).length, huecos = cuenta('hueco'), pend = cuenta('pend'), vacios = cuenta('vacio');
-  if (V.tur.tl == null || !TL[V.tur.tl] || V.tur.tlDia !== f) { V.tur.tl = TL.findIndex(x => x.tipo === 'hueco'); if (V.tur.tl < 0) V.tur.tl = TL.findIndex(x => x.tipo === 'pend'); V.tur.tlDia = f; }
+  if (V.tur.tl == null || (V.tur.tl >= 0 && !TL[V.tur.tl]) || V.tur.tlDia !== f) { V.tur.tl = TL.findIndex(x => x.tipo === 'hueco'); if (V.tur.tl < 0) V.tur.tl = TL.findIndex(x => x.tipo === 'pend'); V.tur.tlDia = f; }
   const casetas = [...new Set(TL.map(x => x.cs))].sort((a, b) => a === 'norte' ? -1 : b === 'norte' ? 1 : 0);
   const nConf = SERV_REG.filter(n => n.estado === 'Cobertura confirmada').length, nPend = SERV_REG.length - nConf;
   const ref = (t, tx) => `<li><span class="tl-mk tl-mk--${t}" aria-hidden="true"></span>${tx}</li>`;
   const alertas = (huecos ? ref('hueco', plural(huecos, 'tramo sin cobertura', 'tramos sin cobertura')) : '') + (pend ? ref('pend', plural(pend, 'sustitución por confirmar', 'sustituciones por confirmar')) : '') + (vacios ? ref('vacio', plural(vacios, 'período sin turno programado', 'períodos sin turno programado')) : '');
   return `<section id="cg-cob" aria-labelledby="cg-cob-t"><div class="tl-cab"><div><h2 class="tl-h" id="cg-cob-t">Cobertura de las casetas</h2><p class="tl-d">${cap(['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'][fD(f).getDay()])} ${+f.slice(8)} de ${MESL[+f.slice(5, 7) - 1]}. Los guardas ven el calendario publicado.</p></div><div class="pils" role="radiogroup" aria-label="Día">${DIAS7.map(d => `<button type="button" class="pil${d === f ? ' es-actual' : ''}" role="radio" aria-checked="${d === f}" data-cob-dia="${d}">${diaL(d)}</button>`).join('')}</div></div>
       ${alertas ? `<ul class="tl-ley tl-ley--al" aria-label="Por atender">${alertas}</ul>` : '<p class="tl-ok">Todas las horas tienen quien las cubra.</p>'}
-      <div class="tl tl-caja" role="group" aria-label="Línea de tiempo de ${diaL(f).toLowerCase()}, de 00:00 a 24:00">
-        <div class="tl-escala" aria-hidden="true">${[0, 3, 6, 9, 12, 15, 18, 21, 24].map(h => `<span${h % 6 ? ' class="tl-esc-m"' : ''} style="left:${h / 24 * 100}%">${String(h).padStart(2, '0')}:00</span>`).join('')}</div>
-        ${casetas.map(cs => `<div class="tl-fila"><p class="tl-cs">${CASETAS.find(c => c.id === cs).nom.replace(' · ', '<small>').replace(/<small>(.*)/, (m, x) => `<small>${cap(x)}</small>`)}</p><div class="tl-pista">${TL.map((x, i) => x.cs !== cs ? '' : `<button type="button" class="tl-t tl-t--${x.tipo}${V.tur.tl === i ? ' es-actual' : ''}" style="left:${x.s0 / 14.4}%;width:${(x.e0 - x.s0) / 14.4}%" data-tl="${i}" aria-pressed="${V.tur.tl === i}" aria-controls="tl-det" aria-label="${esc(tlAria(x))}"><span class="tl-segment-number" aria-hidden="true">${i+1}</span></button>`).join('')}</div></div>`).join('')}
+      <div class="cov-sites" aria-label="Cobertura por caseta">
+        ${casetas.map(cs=>{const rows=TL.map((x,i)=>({x,i})).filter(o=>o.x.cs===cs).sort((a,b)=>a.x.s0-b.x.s0), trouble=rows.filter(o=>['hueco','pend','vacio'].includes(o.x.tipo)), mins=rows.filter(o=>['titular','sust','cubre'].includes(o.x.tipo)).reduce((n,o)=>n+o.x.e0-o.x.s0,0);const dur=n=>Math.floor(n/60)+' h'+(n%60?' '+n%60+' min':'');return `<section class="cov-site"><header class="cov-site-head"><div><h3>${esc(casetaN(cs))}</h3><p>${dur(mins)} asignadas de 24 h</p></div><span class="cov-state ${trouble.length?'cov-state--attention':''}">${trouble.length?plural(trouble.length,'tramo por revisar','tramos por revisar'):'Sin pendientes'}</span></header><div class="cov-time" aria-hidden="true"><div class="cov-hours"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div><div class="cov-bar">${rows.map(({x})=>`<span class="cov-seg tl-t--${x.tipo}" style="left:${x.s0/14.4}%;width:${(x.e0-x.s0)/14.4}%"></span>`).join('')}</div></div><div class="cov-roster"><h4>Horario del día</h4>${rows.map(({x,i})=>`<button type="button" class="cov-row${V.tur.tl===i?' es-actual':''}" data-tl="${i}" aria-pressed="${V.tur.tl===i}" aria-controls="tl-det"><span class="cov-row-time">${hhmm(x.s0)} – ${hhmm(x.e0)}</span><span class="cov-person"><b>${esc(x.quien?opN(x.quien):TL_TIPO[x.tipo])}</b>${x.quien?`<small>${esc(TL_TIPO[x.tipo])}</small>`:''}</span><span class="tl-mk tl-mk--${x.tipo}" aria-hidden="true"></span><span class="cov-chevron" aria-hidden="true">${ic('arrow')}</span></button>${V.tur.tl===i?`<div class="tl-det cov-detail" id="tl-det" aria-live="polite">${tlDetH(f)}</div>`:''}`).join('')}</div></section>`;}).join('')}
       </div>
-      <ul class="tl-ley" aria-label="Estados de los tramos">${['titular', 'sust', 'pend', 'hueco', 'vacio'].map(t => ref(t, TL_TIPO[t])).join('')}</ul>
-      <div class="tl-workspace"><section class="tl-roster" aria-label="Tramos por caseta"><h3>Turnos del día</h3>${casetas.map(cs=>`<div class="tl-roster-group"><h4>${esc(casetaN(cs))}</h4>${TL.map((x,i)=>x.cs!==cs?"":`<button type="button" class="tl-row${V.tur.tl===i?" es-actual":""}" data-tl="${i}" aria-pressed="${V.tur.tl===i}" aria-controls="tl-det"><span class="tl-num">${i+1}</span><span class="tl-row-time">${hhmm(x.s0)}–${hhmm(x.e0)}</span><span><b>${esc(x.quien?opN(x.quien):TL_TIPO[x.tipo])}</b><small>${esc(TL_TIPO[x.tipo])}</small></span><span class="tl-mk tl-mk--${x.tipo}" aria-hidden="true"></span></button>`).join("")}</div>`).join("")}</section><section class="tl-inspector"><h3>Detalle del tramo</h3><div class="tl-det" id="tl-det" aria-live="polite">${tlDetH(f)}</div></section></div>
+      ${V.tur.tl<0?'<div class="tl-det cov-detail" id="tl-det" aria-live="polite" hidden></div>':''}
+      <ul class="tl-ley cov-legend" aria-label="Estados de los tramos">${['titular','sust','pend','hueco','vacio',...(TL.some(x=>x.tipo==='cubre')?['cubre']:[])].map(t=>ref(t,TL_TIPO[t])).join('')}</ul>
       <p class="tl-nota">El registro operativo del portal no prueba asistencia ni cobertura, y si falta no demuestra una ausencia. Las horas trabajadas necesitan un mecanismo verificable: aquí no hay y nada genera pagos.</p></section>
     <div class="tl-sec2">` + secT('cg-serv', 'Servicio contratado', 'Vigilancia Escazú S. A. Su cobertura no pasa a Planilla.',
       `<p class="tl-cnt">${plural(nConf, 'cobertura confirmada', 'coberturas confirmadas')} · ${nPend} por confirmar${nPend ? ' (se confirman desde su tramo)' : ''}</p>
@@ -13249,7 +13291,7 @@ document.addEventListener('click', e => {
   if ((x = g('[data-sb-fil]'))) { leerBit(); SEG.v.bfil = x.dataset.sbFil; pintarSeg(); enfocar($(`[data-sb-fil="${SEG.v.bfil}"]`)); return; }
   if (g('[data-sb-ok]')) { guardarBit(); return; }
   // ── v57 · Bloque 2: línea de tiempo ──
-  if ((x = g('[data-tl]'))) { V.tur.tl = +x.dataset.tl; $('#cg-cob [data-tl]').forEach(b => { const a2 = b.dataset.tl === x.dataset.tl; b.classList.toggle('es-actual', a2); b.setAttribute('aria-pressed', String(a2)); }); $('#tl-det').innerHTML = tlDetH(V.tur.dia || HOYC); return; }
+  if ((x = g('[data-tl]'))) { const was=V.tur.tl===+x.dataset.tl; V.tur.tl=was?-1:+x.dataset.tl; document.querySelectorAll('#cg-cob [data-tl]').forEach(b=>{const on=+b.dataset.tl===V.tur.tl;b.classList.toggle('es-actual',on);b.setAttribute('aria-pressed',String(on));}); const det=$('#tl-det'); if(det){det.hidden=was;if(!was){x.after(det);det.innerHTML=tlDetH(V.tur.dia||HOYC);}} return; }
   // ── v56 · Bloque A ──
   if (g('[data-inc-plan]')) { leerFormInc(); GI.plan = true; pintarFormInc(); enfocar($('#fi-resp')); return; }
   if ((x = g('[data-rp-modo]'))) { rpLeer(); const v2 = x.dataset.rpModo; if (v2 !== RP.modo) { RP.modo = v2; if (v2 === 'todo') { RP.tramos = [{ ini: RP.a.ini, fin: RP.a.fin, sust: RP.tramos[0].sust }]; RP.resto = false; } else RP.resto = true; } rpPintar(); rpRevisar(); enfocar($(`[data-rp-modo="${v2}"]`)); return; }
