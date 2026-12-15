@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.22 · Final Review 22</title>
+<title>Pinar del Río · demo v67.23 · Final Review 23</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -6665,6 +6665,100 @@ html:not(.en-portal).cielo .mod-cab .tira-ind{background:var(--k-cielo)!importan
 html:not(.en-portal).cielo .mod-cab .secciones button[aria-current]{color:var(--k-noche)}
 @media(hover:hover){html:not(.en-portal).cielo .mod-cab .secciones button:not([aria-current]):hover,html:not(.en-portal).cielo .subt button:not([aria-current]):hover{background:rgba(255,255,255,.72)!important;color:var(--k-noche);border-radius:0}}
 @media(prefers-reduced-motion:reduce){#portal .fr-host-info summary .k{transition:none;transform:none!important}}
+</style>
+<style id="p0-review-23">
+/* One shared interaction vocabulary, derived from the approved resident navigation. */
+@media(hover:hover){
+#portal.pt-cielo .subt button:not([aria-current]):hover,
+html:not(.en-portal).cielo .mod-cab .secciones button:not([aria-current]):hover,
+html:not(.en-portal).cielo .hoja .subt button:not([aria-current]):hover,
+html:not(.en-portal).cielo .hoja .cfg-gb:not([aria-current]):hover{background:var(--k-cielo-100)!important;color:var(--k-noche)!important;border-radius:0!important;box-shadow:none!important}
+}
+html:not(.en-portal).cielo .mod-cab .tira-ind,html:not(.en-portal).cielo .hoja .subt-ind{background:var(--k-cielo)!important}
+html:not(.en-portal).cielo .mod-cab .tira{background:rgba(244,244,244,.74)!important}
+html:not([data-mod="orga"]) .mod-cab--orga{display:none!important}
+@media(min-width:1280px){
+html[data-mod="orga"] .mod-cab--orga{display:block!important}
+html[data-mod="orga"] :is(#v-org,#v-asam,#v-ind)>.subt-w{display:none!important}
+html[data-mod="orga"] :is(#v-org,#v-asam,#v-ind)>.vista-cab{height:auto!important;min-height:44px!important;margin:0 0 18px!important;justify-content:flex-end!important}
+html[data-mod="orga"] :is(#v-org,#v-asam,#v-ind)>.vista-cab>.btn{position:static!important}
+html[data-mod="orga"] :is(#v-org,#v-asam,#v-ind)>.vista-cab:not(:has(>.btn)){display:none!important}
+}
+@media(max-width:1279px){html[data-mod="orga"] .mod-cab--orga{display:none!important}html:not(.en-portal).cielo .hoja>.riel{position:fixed}}
+/* No giant page card. Use the existing approved payment canvas and its panel rhythm. */
+html:not(.en-portal).cielo .hoja>.vista:not([hidden]){background:transparent!important;border-radius:0!important;box-shadow:none!important;margin:0!important;--t-2:#35466E;--t-3:#46536D;--l-fina:#B8C4D5;--l-sec:#A9B9D0;--t-icono:#35466E}
+html:not(.en-portal).cielo .hoja>.riel{border-left:0!important;background:transparent!important;box-shadow:none!important}
+html:not(.en-portal).cielo .hoja>.vista:not(#v-resu) :is(.cifras,.adm-list-panel,.org-detail-info,.org-detail-actions,.cp-card,.cfg-g,.cov-site,.tl-s2,.como,.pm-matrix,.pm-side,.ind-g,.curva,.rv-c,.bt-f,.tar-niv,.org-perm-details,.sl2-orig,.jd-fin,.jd-ind){background:rgba(244,244,244,.74);--l-fina:#B8C4D5;--l-sec:#A9B9D0;--t-2:#35466E;--t-3:#46536D}
+html:not(.en-portal).cielo .hoja>.vista:not(#v-resu)>:is(.cifras,.adm-list-panel,.cfg-g,.ind-g,.curva,.como,.tar-niv,.inc-lista,.ft,.vacio-v,.org-tw),html:not(.en-portal).cielo .hoja .cfg-cuerpo>.cfg-g,html:not(.en-portal).cielo .hoja .cp-card{background:rgba(244,244,244,.74);padding:24px 28px;border:0;border-radius:0;box-shadow:0 2px 8px rgba(16,18,42,.055);margin-bottom:16px}
+html:not(.en-portal).cielo .hoja .vista>.cifras{margin-top:12px!important}
+html:not(.en-portal).cielo .hoja .vista>.herr{margin:16px 0!important;padding:0;background:transparent}
+html:not(.en-portal).cielo .hoja .adm-list-panel .ft{margin:0;width:100%}
+html:not(.en-portal).cielo .hoja .vista .ft th,html:not(.en-portal).cielo .hoja .vista .ft td,html:not(.en-portal).cielo .hoja .org-t :is(th,td),html:not(.en-portal).cielo .hoja .inc-it{border-bottom-color:#B8C4D5!important}
+html:not(.en-portal).cielo .hoja .vista .cfg-g{border-top:0}
+html:not(.en-portal).cielo .hoja .org-members .org-h{margin:0 0 18px}
+html:not(.en-portal).cielo .hoja .org-tw+.cfg-g{margin-top:16px}
+html:not(.en-portal).cielo .hoja .vista .pm-layout>*,html:not(.en-portal).cielo .hoja .org-detail-grid>*,html:not(.en-portal).cielo .hoja .tl-sec2>.tl-s2{padding:24px;border:0;border-radius:0;min-width:0}
+html:not(.en-portal).cielo .hoja #v-tur .cov-site{border-radius:0}
+html:not(.en-portal).cielo .hoja .org-perm-details{background:transparent}
+html:not(.en-portal).cielo .hoja .vista>.pie-reg{background:rgba(244,244,244,.74);padding:12px 24px;margin:8px 0 16px}
+html:not(.en-portal).cielo .hoja .vista .pie-reg :is(.pag-cont,.n-res,.pager,.pag-n),html:not(.en-portal).cielo .hoja .vista .n-res{color:var(--k-noche)}
+/* Search and filters: same strong outline and visible states as Payments. */
+html:not(.en-portal).cielo .hoja :is(.vista,.reg) :is(.busca,.filtros-b){background:rgba(244,244,244,.94)!important;border:1px solid #9CAFCB!important;color:var(--k-noche)!important;box-shadow:none!important;min-height:44px}
+html:not(.en-portal).cielo .hoja :is(.vista,.reg) .busca input{color:var(--k-noche)!important}
+html:not(.en-portal).cielo .hoja :is(.vista,.reg) .busca input::placeholder{color:#46536D!important;opacity:1}
+html:not(.en-portal).cielo .hoja :is(.vista,.reg) :is(.busca,.filtros-b) :is(.ic,.k){color:#35466E!important;opacity:1}
+html:not(.en-portal).cielo .hoja :is(.vista,.reg) .busca:focus-within,html:not(.en-portal).cielo .hoja :is(.vista,.reg) .filtros-b[aria-expanded="true"]{border-color:var(--k-cielo-700)!important;background:var(--k-blanco)!important}
+@media(hover:hover){html:not(.en-portal).cielo .hoja :is(.vista,.reg) :is(.busca,.filtros-b):hover{border-color:var(--k-noche)!important;border-radius:0!important}}
+html:not(.en-portal).cielo .hoja .vista .pager button:not(:disabled){color:var(--k-noche)!important}
+html:not(.en-portal).cielo .hoja .vista .pager button:disabled{opacity:.48}
+#v-act .pie-reg{display:grid;grid-template-columns:1fr auto auto;gap:20px;align-items:center}
+#v-act .pie-reg [data-act-exp]{grid-column:2;grid-row:1;border:1px solid currentColor;border-radius:24px;padding:9px 14px;color:var(--k-noche)}
+#v-act .pie-reg .pager{grid-column:3;grid-row:1}
+#v-act .tl-dia{margin:0 0 26px}
+#v-act .tl-dia+.tl-dia{padding-top:24px;border-top:1px solid var(--l-fina)}
+#v-act .tl-it::before{display:none}
+#v-act .tl-punto{width:24px;height:24px;display:grid;place-items:center;border-radius:0;background:transparent!important;box-shadow:none!important;color:var(--k-noche);margin:0}
+#v-act .tl-punto .k{width:18px;height:18px}
+#v-act .tl-bloq .tl-punto{color:#765719}#v-act .tl-err .tl-punto{color:#9D433E}
+#v-act .tl-ok .tl-punto{color:#42624C}
+.em :is(a.em-n,button.em-n){text-decoration:none!important;box-shadow:none!important;border:0!important;background:transparent!important;color:var(--k-noche)!important;transition:color .15s ease,transform .15s ease}
+@media(hover:hover){.em :is(a.em-n,button.em-n):hover{color:var(--k-cielo-700)!important;transform:translateY(-1px);text-decoration:none!important}}
+/* Person selection: native radio with an independent, quiet check on selected row. */
+.org-res .org-r{position:relative;border:0;border-bottom:1px solid #C4CBD6!important;box-shadow:none!important;border-radius:0!important;grid-template-columns:48px minmax(0,1fr) 28px;gap:14px}
+.org-res .org-r input[type=radio]{position:absolute;width:1px;height:1px;opacity:0;clip-path:inset(50%)}
+.org-res .org-r .org-select-check{grid-column:3;grid-row:1;display:grid;place-items:center;width:26px;height:26px;color:var(--k-noche);visibility:hidden}
+.org-res .org-r .org-select-check .ic{width:20px;height:20px}
+.org-res .org-r:has(input:checked){background:var(--k-cielo-100)!important;box-shadow:none!important}
+.org-res .org-r:has(input:checked) .org-select-check{visibility:visible}
+.org-res .org-r:has(input:focus-visible){outline:2px solid var(--k-cielo-700);outline-offset:-2px}
+.org-res .org-r>span:last-child{grid-column:2;grid-row:1}
+@media(hover:hover){.org-res .org-r:hover{background:var(--k-cielo-100)!important;box-shadow:none!important}}
+/* Appointment: align to the workspace, not the center; two purposeful blocks. */
+#v-org .org-detail{max-width:none;margin:0;width:100%}
+#v-org .org-detail-head{margin:20px 0 28px}
+#v-org .org-detail-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;max-width:1280px}
+#v-org .org-detail-grid .org-detail-actions{border-top:0;padding-top:24px}
+#v-org .org-detail-grid .org-detail-info{padding:24px}
+#v-org .org-detail-info .pu-dl>div{padding:14px 0;border-bottom:1px solid var(--l-fina)}
+#v-org .org-detail-actions .org-ops li{padding:20px 0;border-bottom:1px solid var(--l-fina)}
+#v-org .org-detail-actions .org-cg{margin:20px 0 28px}
+#v-org .org-detail-head h1{font-size:36px}
+#v-org .org-back{margin:0}
+/* Full-page editors: native page scroll, no nested modal scroll. */
+.vista.adm-editing>:not(.adm-editor){display:none!important}
+.vista .adm-editor{display:block!important;position:static!important;transform:none!important;inset:auto!important;width:100%!important;max-width:1120px!important;max-height:none!important;height:auto!important;overflow:visible!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+.vista .adm-editor .v-cab{position:static!important;padding:0 0 24px!important;background:transparent!important}
+.vista .adm-editor .v-cab h2{font-size:32px;font-weight:400}
+.vista .adm-editor .v-cuerpo{max-height:none!important;overflow:visible!important;padding:0!important}
+.vista .adm-editor .form-fil{gap:20px 24px;padding:24px 0}
+.vista .adm-editor .v-pie{position:static!important;background:transparent!important;border-top:1px solid var(--l-fina);padding:24px 0!important;justify-content:flex-end}
+html:not(.en-portal).cielo .vista .adm-editor .form-fil,html:not(.en-portal).cielo .vista #m-com.com-page .form-fil,html:not(.en-portal).cielo .vista #m-com.com-page .adj-g{background:rgba(244,244,244,.74);padding:24px 28px;margin-top:12px}
+html:not(.en-portal).cielo .vista .adm-editor .v-cab,html:not(.en-portal).cielo .vista #m-com.com-page .v-cab{background:transparent!important}
+@media(max-width:767px){
+#v-org .org-detail-grid{grid-template-columns:1fr}
+#v-act .pie-reg{display:flex;flex-wrap:wrap;gap:12px}
+html:not(.en-portal).cielo .hoja>.vista:not(#v-resu)>:is(.cifras,.adm-list-panel,.cfg-g,.ind-g,.curva,.como,.tar-niv,.inc-lista,.ft,.vacio-v,.org-tw){padding:16px}
+}
 </style></head>
 <body>
 <svg class="sprite" aria-hidden="true">
@@ -7088,7 +7182,7 @@ window.PDR_FACTURAS = function (datos, cuotas, mesActual) {
     <header class="mod-cab mod-cab--com"><nav class="secciones secciones--d" aria-label="Secciones de Comunicaciones"><div class="tira"><span class="tira-ind" aria-hidden="true"></span><ul><li><button type="button" data-vista="com"><span class="t-l">Comunicados</span><span class="t-c" aria-hidden="true">Comunicados</span></button></li><li><button type="button" data-vista="anu"><span class="t-l">Anuncios</span><span class="t-c" aria-hidden="true">Anuncios</span></button></li><li><button type="button" data-vista="tar"><span class="t-l">Tarifas y reglas</span><span class="t-c" aria-hidden="true">Tarifas</span></button></li><li><button type="button" data-vista="msj"><span class="t-l">Mensajes</span><span class="t-c" aria-hidden="true">Mensajes</span></button></li></ul></div></nav></header>
     <header class="mod-cab mod-cab--per"><nav class="secciones secciones--d" aria-label="Secciones de Personal"><div class="tira"><span class="tira-ind" aria-hidden="true"></span><ul><li><button type="button" data-vista="emp"><span class="t-l">Empleados</span><span class="t-c" aria-hidden="true">Empleados</span></button></li><li><button type="button" data-vista="pla"><span class="t-l">Planilla</span><span class="t-c" aria-hidden="true">Planilla</span></button></li><li><button type="button" data-vista="tur"><span class="t-l">Turnos</span><span class="t-c" aria-hidden="true">Turnos</span></button></li><li><button type="button" data-vista="vac"><span class="t-l">Vacaciones</span><span class="t-c" aria-hidden="true">Vacaciones</span></button></li><li><button type="button" data-vista="agu"><span class="t-l">Aguinaldo y liquidación</span><span class="t-c" aria-hidden="true">Aguinaldo</span></button></li></ul></div></nav></header>
     <header class="mod-cab mod-cab--man"><nav class="secciones secciones--d" aria-label="Secciones de Mantenimiento"><div class="tira"><span class="tira-ind" aria-hidden="true"></span><ul><li><button type="button" data-vista="inc"><span class="t-l">Incidencias</span><span class="t-c" aria-hidden="true">Incidencias</span></button></li><li><button type="button" data-vista="res"><span class="t-l">Reservas</span><span class="t-c" aria-hidden="true">Reservas</span></button></li><li><button type="button" data-vista="ame"><span class="t-l">Amenidades</span><span class="t-c" aria-hidden="true">Amenidades</span></button></li><li><button type="button" data-vista="prov"><span class="t-l">Contratos y proveedores</span><span class="t-c" aria-hidden="true">Contratos</span></button></li></ul></div></nav></header>
-    <div class="cielo-f" aria-hidden="true"><i class="n1"></i><i class="n2"></i><i class="n3"></i><i class="au au1"></i><i class="au au2"></i><i class="au au3"></i></div>
+    <header class="mod-cab mod-cab--orga"><nav class="secciones secciones--d" aria-label="Secciones de Organización"><div class="tira"><span class="tira-ind" aria-hidden="true"></span><ul><li><button type="button" data-vista="org">Junta Directiva</button></li><li><button type="button" data-vista="asam">Asambleas</button></li><li><button type="button" data-vista="ind">Indicadores</button></li></ul></div></nav></header><div class="cielo-f" aria-hidden="true"><i class="n1"></i><i class="n2"></i><i class="n3"></i><i class="au au1"></i><i class="au au2"></i><i class="au au3"></i></div>
 
     <nav class="menu" aria-label="Administración">
       <div class="menu__in">
@@ -7446,6 +7540,12 @@ function pintar() { pintarCola(); pintarRev(); pintarReg(); pintarNotis(); if (V
 // ── Ventanas modales: abrir, cerrar, foco ──
 const velo = $('#velo'); let disparador = null;
 function abrir(m, desde) {
+  if(m && ['m-emp','m-inc'].includes(m.id) && !document.documentElement.classList.contains('en-portal')){
+    const v=m.id==='m-emp'?'emp':'inc'; if(V.vista!==v)irVista(v); if(V.vista!==v)return;
+    if($('#cajon.abierta'))cerrarFicha(true);
+    const host=$('#v-'+v); if(!m.classList.contains('adm-editor')){m._home=document.createComment('editor-home');m.before(m._home);m.classList.add('adm-editor');m.removeAttribute('aria-modal');m.setAttribute('role','region');host.append(m);host.classList.add('adm-editing');}
+    cerrarFlotantes();window.scrollTo(0,0);const h=m.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}return;
+  }
   if (!$('#cajon.abierta')) disparador = desde || document.activeElement; else { m.dataset.vuelta = '1'; $('#cajon').classList.add('atras'); } cerrarFlotantes();
   velo.classList.add('abierta'); m.classList.add('abierta');
   const f = m.querySelector('textarea,input,select') || m.querySelector('[data-cerrar-o]') || m.querySelector('button');
@@ -7454,7 +7554,8 @@ function abrir(m, desde) {
 // v67.13 · Ventana larga que se vuelve a pintar: conserva el punto del desplazamiento
 function pintaV(m, html) { const c = m.querySelector('.v-cuerpo'), y = c ? c.scrollTop : 0; m.innerHTML = html; const d = m.querySelector('.v-cuerpo'); if (d && y) d.scrollTop = y; }
 function cerrar(m) {
-  if(m&&m.classList.contains('com-page')){const v=$('#v-com');m.classList.remove('com-page');m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');if(m._home){m._home.replaceWith(m);m._home=null;}v.classList.remove('com-editing');GC=null;pintarCom();return;}
+  if(m&&m.classList.contains('adm-editor')){const host=m.parentElement;m.classList.remove('adm-editor');m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');if(m._home){m._home.replaceWith(m);m._home=null;}host.classList.remove('adm-editing');window.scrollTo(0,0);return;}
+  if(m&&m.classList.contains('com-page')){const v=$('#v-com');m.classList.remove('com-page');m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');if(m._home){m._home.replaceWith(m);m._home=null;}v.classList.remove('com-editing');pintarCom();return;}
   m.classList.remove('abierta'); if (m.dataset.li) { m.classList.remove('ancha', 'li-ancha'); delete m.dataset.li; }
   if (!$$('.ventana.abierta').length && !$('#cajon.abierta')) velo.classList.remove('abierta');
   if (m.dataset.vuelta) { delete m.dataset.vuelta; if (!$('.ventana.abierta')) $('#cajon').classList.remove('atras'); const b = $('#cajon .cj-cab button'); if (b) enfocar(b); return; }
@@ -7593,7 +7694,7 @@ function moverInd(anim) {
   if (!anim) { void i.offsetWidth; i.style.transition = ''; }
 }
 document.fonts.ready.then(() => moverInd(false)); addEventListener('resize', () => moverInd(false));
-function irVista(v) { if (!verV(v)) v = 'resu'; if($('#m-com')?.classList.contains('com-page')&&v!=='com'){if(!confirm('¿Salir de la edición sin guardar los cambios?'))return;cerrar($('#m-com'));} // v65: una ruta sin permiso no se abre (en producción la rechaza el servidor)
+function irVista(v) { if (!verV(v)) v = 'resu'; const edit=$('.adm-editor');if(edit){const dest=edit.id==='m-emp'?'emp':'inc';if(v===dest)return;if(!confirm('¿Salir de la edición sin guardar los cambios?'))return;cerrar(edit);} if($('#m-com')?.classList.contains('com-page')&&v!=='com'){if(!confirm('¿Salir de la edición sin guardar los cambios?'))return;cerrar($('#m-com'));} // v65: una ruta sin permiso no se abre (en producción la rechaza el servidor)
   const previa = V.vista; (V.scr = V.scr || {})[previa] = scrollY; if (['cuen', 'conf'].includes(v) && !['cuen', 'conf'].includes(previa)) V.volverA = previa; V.vista = v; document.documentElement.dataset.vista = v; cerrarFlotantes(); menuM(false); $('#miga-actual').textContent = NOMBRE_V[v];
   $$('#sub-teso li').forEach(li => { const a = li.dataset.vista === v; li.classList.toggle('es-actual', a); if (a) li.setAttribute('aria-current', 'page'); else li.removeAttribute('aria-current'); });
   $$('.secciones [data-vista]').forEach(b => { if (b.dataset.vista === v) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
@@ -7603,8 +7704,8 @@ function irVista(v) { if (!verV(v)) v = 'resu'; if($('#m-com')?.classList.contai
   { const t = $('#b-teso'), a = mod === 'teso'; t.classList.toggle('es-actual', a); if (a) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); }
   $$('[data-ir]').forEach(li => { const a = li.dataset.ir === v || li.dataset.ir === mod; li.classList.toggle('es-actual', a); if (a) li.setAttribute('aria-current', 'page'); else li.removeAttribute('aria-current'); });
   $('#miga-teso').textContent = { teso: 'Tesorería', fil: 'Filiales y residentes', man: 'Mantenimiento', per: 'Personal', com: 'Comunicaciones', resu: 'Inicio', imp: 'Importaciones', act: 'Actividad y trazabilidad', cuen: 'Mi cuenta', conf: 'Configuración', orga: 'Organización' }[mod];
-  if (!['fil', 'resu', 'imp', 'act', 'cuen', 'conf', 'orga'].includes(mod)) moverInd(true);
-  pintarVista(); window.scrollTo({ top: 0 });
+  if (!['fil', 'resu', 'imp', 'act', 'cuen', 'conf'].includes(mod)) moverInd(true);
+  pintarVista(); if(mod==='orga'){document.querySelectorAll('.mod-cab--orga [data-vista]').forEach(b=>b.closest('li').hidden=!verV(b.dataset.vista));moverInd(false);} window.scrollTo({ top: 0 });
   if (v === 'resu' && previa !== 'resu') moverCieloResu();
 }
 function pintarVista() { if (V.vista === 'cxc') pintarCxc(); if (V.vista === 'fac') pintarFac(); if (V.vista === 'flujo') pintarFlujo(); if (V.vista === 'fil') pintarFil(); if (V.vista === 'inc') pintarInc(); if (V.vista === 'res') pintarRes(); if (V.vista === 'ame') pintarAme(); if (V.vista === 'emp') pintarEmp(); if (V.vista === 'tur') pintarTur(); if (V.vista === 'pla') pintarPla(); if (V.vista === 'vac') pintarVac(); if (V.vista === 'agu') pintarAgu(); if (V.vista === 'com') pintarCom(); if (V.vista === 'anu') pintarAnu(); if (V.vista === 'tar') pintarTar(); if (V.vista === 'resu') pintarResu(); if (V.vista === 'imp') pintarImp(); if (V.vista === 'act') pintarAct(); if (V.vista === 'cuen') pintarCuen(); if (V.vista === 'conf') pintarConf(); if (V.vista === 'org') pintarOrg(); if (V.vista === 'asam') pintarAsamA(); if (V.vista === 'ind') pintarInd(); if (V.vista === 'pres') pintarPres(); if (V.vista === 'prov') pintarProv(); if (V.vista === 'perm') pintarPerm(); if (V.vista === 'msj') pintarMsjA(); if (!['cuen', 'conf'].includes(V.vista)) cerrarSubt(); esqLuego(); }
@@ -7619,10 +7720,10 @@ function pintarCxc() {
     + `<dl class="cifras"><div class="cifra"><dt>Saldo pendiente total</dt><dd>${fmt(total)}</dd></div><div class="cifra"><dt>Filiales con saldo</dt><dd>${conSaldo.length}</dd><small>de ${todas.length} filiales</small></div><div class="cifra"><dt>Filiales al día</dt><dd>${todas.length - conSaldo.length}</dd></div></dl>`
     + `<div class="herr"><label class="busca">${ic('search')}<input type="search" id="cxc-q" value="${esc(S.q)}" placeholder="Buscar por filial o propietario" aria-label="Buscar filiales" autocomplete="off"><button type="button" class="ico-btn busca-x" data-busca-x aria-label="Borrar la búsqueda">${kX()}</button></label>
         ${filtrosV('cxc', OPS.find(o => o[0] === S.f)[1], grupoP('Estado', 'data-cxc-f', OPS, S.f))}<span class="n-res">${plural(l.length, 'filial', 'filiales')}</span></div>`
-    + `<table class="ft"><colgroup><col style="width:16%"><col><col style="width:150px"><col style="width:150px"><col style="width:150px"><col style="width:110px"></colgroup>
+    + `<section class="adm-list-panel" aria-label="Registro de cuentas por cobrar"><table class="ft"><colgroup><col style="width:16%"><col><col style="width:150px"><col style="width:150px"><col style="width:150px"><col style="width:110px"></colgroup>
         <thead><tr><th>Filial</th><th>Propietario</th><th class="der">Cuota mensual</th><th class="der">Saldo</th><th>Estado</th><th class="fin"><span class="vh">Acción</span></th></tr></thead>
         <tbody>${pag.map(x => `<tr><td class="quien">${x.u.numero}<small>${x.fi.sector}</small></td><td>${esc(x.fi.propietario)}</td><td class="der">${fmt(x.u.cuota)}</td><td class="der num">${fmt(x.u.saldo)}</td><td>${x.u.saldo > 0 ? `<span class="est">${ic('clock')}Pendiente</span>` : `<span class="est e-applied">${ic('cc')}Al día</span>`}</td><td class="fin"><button type="button" class="accion" data-filial="${x.id}">Ver ficha</button></td></tr>`).join('') || `<tr><td colspan="6" class="vacio">No hay filiales que coincidan.</td></tr>`}</tbody></table>`
-    + `<div class="pie-reg">${contV(S.pag, l.length)}<span class="vh" aria-live="polite">Página ${S.pag + 1} de ${pags} · ${l.length} en total</span>${pagerV('cxc', S.pag, pags)}</div>`;
+    + `<div class="pie-reg">${contV(S.pag, l.length)}<span class="vh" aria-live="polite">Página ${S.pag + 1} de ${pags} · ${l.length} en total</span>${pagerV('cxc', S.pag, pags)}</div></section>`;
 }
 function pintarFac() {
   const S = V.fac, todas = facturas(), meses = [...new Set(todas.map(f => f.periodo))].sort().reverse();
@@ -8053,6 +8154,7 @@ const iniciales = n => n.split(' ').slice(0, 2).map(p => p[0]).join('');
 const estEmpH = e => e === 'activo' ? '' : `<span class="pri pri--disp ${e === 'vacaciones' ? 'pri-vac' : 'pri-baja'}">${ESTE.find(x => x[0] === e)[1]}</span>`;
 const diasTrab = h => h.filter(d => !d.libre).length;
 function pintarEmp() {
+  if($('#m-emp')?.classList.contains('adm-editor'))return;
   const S = V.emp, act = EMP.filter(e => e.est !== 'inactivo'), vac = EMP.filter(e => e.est === 'vacaciones'), masa = act.reduce((t, e) => t + e.sal, 0);
   let l = EMP.filter(e => (S.area === 'todas' || e.area === S.area) && (S.est === 'todos' || e.est === S.est));
   const q = norm(S.q.trim()); if (q) l = l.filter(e => norm(`${e.nom} ${e.ced} ${e.puesto} ${e.area}`).includes(q));
@@ -8099,7 +8201,7 @@ function abrirEmp(modo, id, desde) {
 function pintarFormEmp() {
   const m = $('#m-emp'), n = Object.keys(GE.err).length, ed = GE.modo === 'editar';
   m.innerHTML = cab('m-emp-t', ed ? 'Editar empleado' : 'Crear empleado', ed ? GE.v.nom : '')
-    + `<p class="v-txt">Los campos con * son obligatorios. Los datos son ficticios y quedan registrados a nombre de Sofía Morales.</p>`
+    + `<p class="v-txt">Los campos con * son obligatorios. </p>`
     + `<p class="err-sum${n ? ' ver' : ''}" role="alert">${MK}Revise ${plural(n, 'el campo marcado', `los ${n} campos marcados`).replace(/^\d+ /, '')}.</p>`
     + `<div class="form-fil">${campoE('nom', 'Nombre', true)}${campoE('ced', 'Identificación', true, 'placeholder="0-0000-0000"')}
         <div><span class="campo-l" id="fe-area-t">Área</span>${selK('fe-area', AREAS.map(a => [a, a]), GE.v.area)}</div>${campoE('puesto', 'Puesto', true)}
@@ -8725,16 +8827,16 @@ const orgPermH = L => {const a=[...new Set(L)];if(!a.length)return "<p class=\"i
 const capsL = L => L.length ? L.map(c => `${modN(c.split('.')[0])}: ${capT(c).toLowerCase()}`).join(' · ') : 'ninguno';
 function pintarOrg() { const ges = tiene('org.gestionar'), per = tiene('conf.usuarios'), L = juntaVig(CTX.res), H = NOMBRAMIENTOS.filter(n => n.res === CTX.res && n.organo === 'junta' && n.est === 'fin');
   $('#v-org').innerHTML = cabO('Organización', 'Junta Directiva', `Composición vigente · ${plural(L.length, 'integrante', 'integrantes')}`, ges ? '<button type="button" class="btn btn--solido" data-org-inc>Incorporar integrante</button>' : '') + orgTabs('org')
-    + `<h2 class="org-h">Integrantes</h2><div class="org-tw"><table class="org-t"><caption class="vh">Integrantes de la Junta Directiva</caption><thead><tr><th scope="col">Integrante</th><th scope="col">Cargo</th><th scope="col">Relación</th><th scope="col">Vigencia</th><th scope="col">Accesos efectivos</th><th scope="col"><span class="vh">Acciones</span></th></tr></thead><tbody>${L.map(n => { const i = IDENTIDADES.find(x => x.id === n.u);
+    + `<section class="adm-list-panel org-members"><h2 class="org-h">Integrantes</h2><div class="org-tw"><table class="org-t"><caption class="vh">Integrantes de la Junta Directiva</caption><thead><tr><th scope="col">Integrante</th><th scope="col">Cargo</th><th scope="col">Relación</th><th scope="col">Vigencia</th><th scope="col">Accesos efectivos</th><th scope="col"><span class="vh">Acciones</span></th></tr></thead><tbody>${L.map(n => { const i = IDENTIDADES.find(x => x.id === n.u);
       return `<tr><th scope="row"><span class="org-p"><span class="av" aria-hidden="true" data-av="${esc(i.nom)}">${ini2(i.nom)}</span><span><b>${esc(i.nom)}</b><small>${esc(i.correo)}</small></span></span></th><td class="org-cgo">${esc(cargoN(n))}</td><td>${relCorta(n.u).split(' · ').map(x => `<span class="org-l">${x}</span>`).join('')}</td><td><span class="org-l">${fechaL(n.desde)} –</span><span class="org-l">${fechaL(n.hasta)}</span></td><td>${accesoL(n.u, CTX.res)}</td>
-        <td class="org-acc">${per ? `<button type="button" class="accion" data-perm-abrir="${n.u}" aria-label="Permisos de ${esc(i.nom)}">Permisos</button>` : ''}${ges ? `<button type="button" class="accion" data-org-ges="${n.id}" aria-label="Gestionar el nombramiento de ${esc(i.nom)}">Gestionar</button>` : ''}</td></tr>`; }).join('')}</tbody></table></div>`
+        <td class="org-acc">${per ? `<button type="button" class="accion" data-perm-abrir="${n.u}" aria-label="Permisos de ${esc(i.nom)}">Permisos</button>` : ''}${ges ? `<button type="button" class="accion" data-org-ges="${n.id}" aria-label="Gestionar el nombramiento de ${esc(i.nom)}">Gestionar</button>` : ''}</td></tr>`; }).join('')}</tbody></table></div></section>`
     + cfgG('Períodos anteriores', 'Los nombramientos que terminaron conservan su historial.', H.length ? `<ul class="cfg-l">${H.map(n => `<li><div><p class="perf-v">${esc(nomU(n.u))} · ${esc(cargoN(n))}</p><p class="inc-v2">${vigN(n)} · ${esc(n.fin || 'Finalizado')}</p></div></li>`).join('')}</ul>` : '<p class="perf-txt">Sin períodos anteriores.</p>', 'org-hist')
     + cfgG('Bitácora de la composición', 'Quién cambió la composición y cuándo.', `<ul class="cfg-l">${ORG_LOG.map(x => `<li><div><p class="perf-v">${esc(x.t)}</p><p class="inc-v2">${esc(x.quien)} · ${fechaL(x.f)}</p></div></li>`).join('')}</ul>`, 'org-log');
   moverSubt(false); }
 // Diálogos de la composición. Cada acción vuelve a comprobar el permiso (control simulado en el navegador).
 let ORGD = null;
 const orgBusca = q => { const n2 = norm(q.trim()), vig = juntaVig(CTX.res).map(n => n.u); return IDENTIDADES.filter(i => !vig.includes(i.id) && !['rev', 'susp'].includes(i.est) && i.correo && (!n2 || norm(i.nom + ' ' + i.correo).includes(n2))).slice(0, 6); };
-const orgResH = () => { const L = orgBusca(ORGD.q || ''); return L.length ? `<ul class="org-res" role="radiogroup" aria-label="Personas encontradas">${L.map(i => `<li><label class="org-r"><input type="radio" name="org-p" value="${i.id}"${ORGD.u === i.id ? ' checked' : ''}><span class="av" aria-hidden="true" data-av="${esc(i.nom)}">${ini2(i.nom)}</span><span><b>${esc(i.nom)}</b><small>${esc(i.correo)} · ${relCorta(i.id)}</small></span></label></li>`).join('')}</ul>` : '<p class="perf-txt">Ninguna cuenta coincide. Para alguien sin cuenta, primero se le invita desde Usuarios y permisos.</p>'; };
+const orgResH = () => { const L = orgBusca(ORGD.q || ''); return L.length ? `<ul class="org-res" role="radiogroup" aria-label="Personas encontradas">${L.map(i => `<li><label class="org-r"><input type="radio" name="org-p" value="${i.id}"${ORGD.u === i.id ? ' checked' : ''}><span class="org-select-check" aria-hidden="true">${ic("check")}</span><span class="av" aria-hidden="true" data-av="${esc(i.nom)}">${ini2(i.nom)}</span><span><b>${esc(i.nom)}</b><small>${esc(i.correo)} · ${relCorta(i.id)}</small></span></label></li>`).join('')}</ul>` : '<p class="perf-txt">Ninguna cuenta coincide. Para alguien sin cuenta, primero se le invita desde Usuarios y permisos.</p>'; };
 function orgIncorporar(desde, sust) { if (!tiene('org.gestionar')) { avisoNo(); return; } const m = $('#m-conf2'), n0 = sust ? NOMBRAMIENTOS.find(n => n.id === sust) : null; ORGD = { q: '', u: null, sust };
   m.innerHTML = cab('m-conf2-t', n0 ? `Sustituir a ${esc(nomU(n0.u))}` : 'Incorporar integrante', 'Junta Directiva') + `<p class="v-txt">Busque a la persona entre las cuentas existentes: no se crea una cuenta nueva. El cargo no concede permisos; se conceden después en su matriz.</p>
     <div class="f-err"><label class="campo-l" for="org-q">Nombre o correo</label><span class="campo"><input class="campo-in" id="org-q" autocomplete="off" aria-controls="org-res"></span></div><div id="org-res" aria-live="polite">${orgResH()}</div><p class="campo-err" id="org-e" hidden>${MK}Elija a una persona.</p>
@@ -8970,11 +9072,11 @@ function pintarAct() {
     + `<dl class="cifras"><div class="cifra"><dt>Acciones hoy</dt><dd>${hoyA.length}</dd><small>${plural(new Set(hoyA.map(a => a.quien)).size, 'persona', 'personas')}</small></div><div class="cifra"><dt>Bloqueadas</dt><dd>${ACT.filter(a => a.res === 'bloq').length}</dd><small>sin permiso o con datos incompletos</small></div><div class="cifra"><dt>Con error</dt><dd>${ACT.filter(a => a.res === 'err').length}</dd><small>revise el detalle</small></div></dl>`
     + `<div class="herr"><label class="busca">${ic('search')}<input type="search" id="act-q" value="${esc(S.q)}" placeholder="Buscar por acción, persona o módulo" aria-label="Buscar en la actividad" autocomplete="off"><button type="button" class="ico-btn busca-x" data-busca-x aria-label="Borrar la búsqueda">${kX()}</button></label>
         ${filtrosV('act', rot, grupoP('Módulo', 'data-act-mod', MO, S.mod) + grupoP('Resultado', 'data-act-res', RO, S.res))}<span class="n-res">${plural(l.length, 'acción', 'acciones')}</span></div>`
-    + (pag.length ? dias.map(d => `<section class="tl-dia" aria-label="${diaL(d)}"><h2 class="tl-h">${diaL(d)}${d === previo ? ' <span>(continúa)</span>' : ''}</h2><ol class="tl">${pag.filter(a => a.t.startsWith(d)).map(a => { const i = ACT.indexOf(a); return `<li class="tl-it tl-${a.res}">
-        <span class="tl-hora">${a.t.slice(11)}</span><span class="tl-punto" aria-hidden="true"></span>
+    + '<section class="adm-list-panel adm-activity-panel" aria-label="Registro de actividad">' + (pag.length ? dias.map(d => `<section class="tl-dia" aria-label="${diaL(d)}"><h2 class="tl-h">${diaL(d)}${d === previo ? ' <span>(continúa)</span>' : ''}</h2><ol class="tl">${pag.filter(a => a.t.startsWith(d)).map(a => { const i = ACT.indexOf(a); return `<li class="tl-it tl-${a.res}">
+        <span class="tl-hora">${a.t.slice(11)}</span><span class="tl-punto" aria-hidden="true">${k(a.res === "ok" ? "verificado" : a.res === "bloq" ? "candado" : "informacion")}</span>
         <div class="tl-tx"><p class="tl-a">${esc(a.acc)}${a.res === 'ok' ? '' : ` <span class="pri ${RES_ACT[a.res][1]}">${RES_ACT[a.res][0]}</span>`}</p><p class="tl-m">${esc(a.quien)} · ${esc(a.rol)} · ${esc(a.mod)}</p>
           ${a.cambios.length ? `<button type="button" class="accion ver tl-cam" data-act-row="${i}">Ver ${plural(a.cambios.length, 'cambio', 'cambios')}${ic('arrow')}</button>` : ''}</div></li>`; }).join('')}</ol></section>`).join('') : `<p class="vacio-v">No hay acciones que coincidan${S.q.trim() ? ` con «${esc(S.q.trim())}»` : ''}.</p>`)
-    + `<div class="pie-reg">${contV(S.pag, l.length)}<span class="vh" aria-live="polite">Página ${S.pag + 1} de ${pags} · ${l.length} en total</span>${pagerV('act', S.pag, pags)}<button type="button" class="accion" data-act-exp>Exportar lo filtrado (CSV)</button></div>`
+    + `<div class="pie-reg">${contV(S.pag, l.length)}<span class="vh" aria-live="polite">Página ${S.pag + 1} de ${pags} · ${l.length} en total</span>${pagerV('act', S.pag, pags)}<button type="button" class="accion" data-act-exp>Exportar lo filtrado (CSV)</button></div></section>`
     + comoF([['Autor', 'La persona y su rol en el momento de la acción.'], ['Resultado', 'Completado, bloqueado por permisos o datos, o con error del sistema.'], ['Cambios', 'Lo que había antes y lo que quedó, campo por campo.']], 'Qué se registra');
 }function abrirActDet(i, desde) { const a = ACT[i]; IDET = null; EDET = null; F = null; dispFicha = desde || null; cerrarFlotantes(); const cj = $('#cajon'); cj.dataset.k = 'act:' + i;
   cj.innerHTML = `<div class="cj-cab inc-cab"><div><h2 id="cj-t">${esc(a.acc)}</h2><p class="cj-sub">${esc(a.mod)} · ${fechaL(a.t.slice(0, 10))} · ${a.t.slice(11)}</p></div><button type="button" class="ico-btn" data-cerrar-ficha aria-label="Cerrar el detalle">${kX()}</button></div>
@@ -9603,7 +9705,7 @@ function irPersp(p, tab) { const u = CTX.u, P = perspectivas(u, CTX.res); cerrar
   else { CTX.rol = relAdm(u, CTX.res); V.cuen.rol = { adm: 'adm', junta: 'junta', cont: 'cont', emp: 'emp' }[CTX.rol] || 'junta'; aplicarCtx(); if (!$('#portal').hidden) salirPortal(); }
   sesGuardar(); enfocar(p === 'adm' ? $('#v-resu h1') : $('#portal h1')); return true; }
 document.addEventListener('click', e => { const x = e.target.closest && e.target.closest('[data-persp]'); if (!x) return; e.preventDefault(); e.stopPropagation(); irPersp(x.dataset.persp); }, true);
-function abrirPortal(vista, tab) { if($('#m-com')?.classList.contains('com-page'))cerrar($('#m-com')); const p = $('#portal'); POR.vista = vista; if (tab) POR.tab = tab; cerrarFlotantes(); menuM(false);
+function abrirPortal(vista, tab) { const edit=$('.adm-editor');if(edit)cerrar(edit); if($('#m-com')?.classList.contains('com-page'))cerrar($('#m-com')); const p = $('#portal'); POR.vista = vista; if (tab) POR.tab = tab; cerrarFlotantes(); menuM(false);
   p.hidden = false; document.documentElement.classList.add('en-portal'); pintarPortal(); p.scrollTop = 0;
   if (vista !== 'seg') fijarDir(vista === 'ci' ? '#configuracion-inicial' : vista === 'acceso' ? '#acceso' : vista === 'portada' ? '#portada' : vista === 'junta' ? '#junta' + (POR.jd.tab === 'resumen' ? '' : '/' + POR.jd.tab + (POR.jd.pant === 'det' && POR.jd.id ? '/' + POR.jd.id : '')) : '#condomino' + (POR.tab === 'resumen' ? '' : '/' + POR.tab)); }
 function salirPortal() { $('#portal').hidden = true; POR.vista = null; document.documentElement.classList.remove('en-portal'); fijarDir('#inicio'); irVista('resu'); enfocar($('#b-perfil')); }
@@ -12523,6 +12625,7 @@ const priH = p => `<span class="pri pri--prio pri-${p}">${p === 'urgente' ? k('a
 const estH = e => `<span class="est e-${ESTI[e][2]}">${ic(ESTI[e][0])}${ESTI[e][1]}</span>`;
 const juntaH = i => i.junta === 'aprobada' ? `Aprobada${i.acta ? `<small>${esc(i.acta)}</small>` : ''}` : `<span class="junta-p">Pendiente</span>`;
 function pintarInc() {
+  if($('#m-inc')?.classList.contains('adm-editor'))return;
   const S = V.inc, ab = INC.filter(abiertaI), pendJ = ab.filter(i => i.junta === 'pendiente'), costo = ab.reduce((t, i) => t + (i.costo || 0), 0), urg = ab.filter(i => i.pri === 'urgente' || i.pri === 'alta').length;
   let l = INC.filter(i => (S.est === 'todos' || (S.est === 'abiertas' ? abiertaI(i) : i.est === S.est)) && (S.pri === 'todas' || i.pri === S.pri));
   const q = norm(S.q.trim()); if (q) l = l.filter(i => norm(`${i.id} ${i.tit} ${i.ubic} ${i.resp} ${i.cat}`).includes(q));
