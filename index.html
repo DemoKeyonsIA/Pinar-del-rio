@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.24 · Final Review 24</title>
+<title>Pinar del Río · demo v67.25 · Final Review 25</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -6840,7 +6840,51 @@ html:not(.en-portal).cielo .hoja .vista .adm-surface .cifra:not(:first-child){pa
 #portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-art .fr-preview-render{width:min(100%,460px,calc((100dvh - 330px)*.76));max-width:none;margin:0 auto!important}
 @media(max-width:1023px){#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-art .fr-preview-render{width:min(100%,460px)}}
 @media(prefers-reduced-transparency:reduce){html:not(.en-portal).cielo .hoja .vista .adm-surface{background:#F4F4F4!important}}
-</style></head>
+</style>
+<style id="p0-review-25">
+html:not(.en-portal).cielo .hoja .vista:not(#v-resu) .adm-surface.adm-summary{background:var(--p0-identity)!important}
+html:not(.en-portal).cielo .hoja .vista:not(#v-resu) .adm-surface.adm-record{background:var(--p0-content)!important}
+html:not(.en-portal):not(.cielo) .hoja .vista:not(#v-resu) .adm-surface.adm-summary{background:var(--k-gris-150)!important}
+html:not(.en-portal):not(.cielo) .hoja .vista:not(#v-resu) .adm-surface.adm-record{background:#fff!important}
+html:not(.en-portal) .hoja .vista:not(#v-resu)>.adm-surface{box-sizing:border-box;min-width:0}
+html:not(.en-portal) .hoja .vista:not(#v-resu)>.adm-surface:not([data-esq]){border-radius:0}
+html:not(.en-portal) .hoja .adm-surface .ft{width:100%;margin:0;background:transparent}
+html:not(.en-portal) .hoja .adm-surface>.pie-reg{background:transparent!important;box-shadow:none!important}
+.hoja .adm-search-tools{display:flex;align-items:center;justify-content:flex-start;gap:12px;flex-wrap:wrap;width:100%}
+.hoja .adm-search-tools>.busca{display:flex!important;flex:1 1 320px!important;max-width:none!important;min-width:0;margin:0!important;width:auto!important;border-radius:0 var(--r-control) var(--r-control) 0!important}
+.hoja .adm-search-tools>.filtros-w{flex:0 0 auto;margin-left:0}
+.hoja .adm-search-tools>.n-res{flex:0 0 auto;margin-left:0!important}
+.hoja .adm-search-tools .adm-search-toggle{display:none!important}
+html:not(.en-portal).cielo .hoja .adm-search-tools>.busca{background:var(--p0-content)!important}
+@media(min-width:1280px){
+html:not(.en-portal) .hoja>.mod-cab.r25-header{display:flex!important;align-items:center;gap:12px;flex-wrap:nowrap}
+.hoja>.mod-cab.r25-header>nav{flex:1;min-width:0}
+.hoja>.mod-cab.r25-header>.btn{flex:0 0 auto;position:static!important;min-height:44px;margin:0!important;white-space:nowrap}
+html:not(.en-portal) .hoja>.vista>.vista-cab.r25-cta-moved{display:none!important}
+}
+.r25-calendar>.rs-herr{margin:0 0 16px!important}
+.r25-calendar>.rs-sem,.r25-calendar>.cal-g{background:transparent!important;box-shadow:none!important;margin:0!important;border-radius:0}
+.r25-calendar>.cal-ley{margin:16px 0 0!important}
+#cg-cob>.adm-surface{margin:0 0 16px!important;padding:20px 24px!important;min-width:0}
+#cg-cob>.cov-legend{display:flex;flex-wrap:wrap;gap:12px 24px!important}
+#cg-cob>.cov-legend li{padding:0;border:0}
+#cg-cob .cov-sites{gap:16px}
+#cg-cob .cov-site{min-height:0;overflow:visible}
+#cg-cob .cov-scale summary::after,#cg-cob .cov-log summary::after{transform:rotate(-45deg)}
+#cg-cob .cov-scale[open] summary::after,#cg-cob .cov-log[open] summary::after{transform:rotate(45deg)}
+.hoja :is(.adm-editor,.com-page) :is(.campo,.campo--sel){min-height:46px;border:1px solid var(--p0-border);box-shadow:none}
+.hoja :is(.adm-editor,.com-page) :is(.campo,.campo--sel):focus-within{border-color:var(--k-cielo-700)}
+.hoja :is(.adm-editor,.com-page) .campo-in{font-size:16px}
+@media(max-width:767px){
+.hoja .adm-search-tools>.busca{flex-basis:100%!important;order:0}
+.hoja .adm-search-tools>.filtros-w{order:1;margin-left:auto}
+.hoja .adm-search-tools>.n-res{order:2}
+#cg-cob>.adm-surface{padding:16px!important}
+}
+@media(prefers-reduced-transparency:reduce){html:not(.en-portal).cielo .hoja .vista .adm-surface{background:var(--k-blanco)!important}}
+</style>
+
+</head>
 <body>
 <svg class="sprite" aria-hidden="true">
   <symbol id="i-check" viewBox="0 0 32 32"><g fill="currentColor" stroke="none"><g><path transform="matrix(1,0,0,-1,8.8129,16.8326)" stroke-width="2.5" pathLength="1" stroke-linecap="square" stroke-linejoin="round" fill="none" stroke="currentColor" d="M0 0L4.637 -4.637L13.714 5.796"/></g></g></symbol>
@@ -9281,7 +9325,7 @@ function esquinasGrupo(els, gap = 48) { const Rc = els.map(e => e.getBoundingCli
     e.style.borderRadius = `${c('t', 'l')} ${c('t', 'r')} ${c('b', 'r')} ${c('b', 'l')}`; e.dataset.esq = '1'; }); }
 // Grupos de cada pantalla: paneles (vecinos a menos de 48 px) y listas de casillas de ícono (vecinas a menos de 64 px)
 function esquinas() { const v = V.vista, vis = l => l.filter(e => e && e.offsetWidth), G = [], P = $('#portal'); convPag();
-  G.push([vis($('.vista:not([hidden]) .herr:not(.adm-search-tools) > .busca, .vista:not([hidden]) .herr:not(.adm-search-tools) > .filtros-w > .filtros-b')), 24]);
+  G.push([vis($('.vista:not([hidden]) .herr > .busca, .vista:not([hidden]) .herr > .filtros-w > .filtros-b')), 24]);
   if (P && !P.hidden) { G.push([vis($$('#portal .pt-top, #portal .pt-car, #portal .pt-card')), 48], [vis($$('#portal .pt-ini > .pt-p')), 48], [vis($$('#portal .at-ic')), 80], [vis($$('#portal .msj-l .msj-ic')), 120], [vis($$('#portal .am-c')), 32], [vis($$('#portal .ac-ctx--rej .ac-ctx-b')), 32], [vis($$('#portal .pg > .pg-rep, #portal .pg > .pg-res')), 48], [vis($$('#portal .pg-medio')), 48], [vis($$('#portal .sl2-tipo')), 32],
     [vis($$('#portal .cm-it-i')), 160], [vis($$('#portal .cv-g > li:not([hidden]) .cv-c')), 32],
     [vis($$('#portal .pt-form .campo, #portal .pt-form .pg-adj, #portal .pt-form .sel-w > .campo')), 48]); }
@@ -9290,7 +9334,7 @@ function esquinas() { const v = V.vista, vis = l => l.filter(e => e && e.offsetW
     if (v === 'resu') G.push([vis($$('#v-resu .resu-p')), 48]);
     if (v === 'ame') G.push([vis($$('#v-ame .am-card')), 48]);
     if (v === 'cuen') G.push([vis($$('#v-cuen .cp-id, #v-cuen .cp-cif > div, #v-cuen .cp-card')), 48]);
-    const vv = $('#v-' + v); if(vv && document.documentElement.classList.contains('cielo') && v!=='resu'){ const panels=vis([...vv.querySelectorAll('.adm-surface')]).filter(e=>!e.parentElement.closest('.adm-surface')); G.push([vis([...$('.mod-cab .tira'), ...panels]),48]); } if (vv) G.push([vis([...vv.querySelectorAll('.at-l .at-ic')]), 80], [vis([...vv.querySelectorAll('.como-d .at-ic')]), 640]);
+    const vv = $('#v-' + v); if(vv && v!=='resu'){ const panels=vis([...vv.querySelectorAll('.adm-surface')]).filter(e=>!e.parentElement.closest('.adm-surface')); G.push([vis([...$('.mod-cab .tira'), ...panels]),48]); for(const grid of vv.querySelectorAll('.am-g,.cov-sites,.org-detail-grid,.tl-sec2,.pm-layout')) G.push([vis([...grid.children].filter(e=>e.matches('.adm-surface'))),48]); } if (vv) G.push([vis([...vv.querySelectorAll('.at-l .at-ic')]), 80], [vis([...vv.querySelectorAll('.como-d .at-ic')]), 640]);
   }
   const todos = G.flatMap(x => x[0]);
   $$('[data-esq]').forEach(e => { if (!todos.includes(e)) { e.style.borderRadius = ''; delete e.dataset.esq; } });
@@ -14020,6 +14064,65 @@ if (est.includes('ficha-filial')) { const p = pendientes()[0]; if (p) abrirFicha
     if (pedida !== 'configuracion') setTimeout(() => aviso(`Su cuenta no tiene acceso a ${NOMBRE_V[PED[pedida]] || 'esa sección'}. Le mostramos el inicio.`, false), 120); } }
 window.addEventListener('hashchange', () => location.reload()); // cambiar el escenario en la dirección vuelve a empezar
 if ($('.estado-rot')) $('.estado-rot').textContent = vol ? ` · escenario de volumen: ${Object.keys(D.unidades).length} filiales, ${D.pagos.length} pagos (#demo = escenario chico)` : ' · escenario chico del demo';
+
+/* R25: se ejecuta dentro del ámbito de las funciones originales. */
+{
+ const listas='.ft,.inc-lista,.jd-l,.vacio-v,.org-tw';
+ const resumen='.cifras,#flujo-cif,.tur-res,.vac-res,.tl-ley--al,.tl-ok';
+ const directos='.cifras,.adm-list-panel,#flujo-cif,#flujo-cuerpo,.cfg-g,.ind-g,.curva,.como,.tar-niv,.tar-cab,.vac-cal,.sl2-orig,.sal-ex,.aviso-k,.tur-res,.vac-res';
+ const internos='.cp-id,.cp-cif,.cp-card,.cfg-cuerpo>.cfg-g,.cfg-lay .cfg-g,.org-detail-grid>section,.pm-layout>*,.cov-site,.tl-sec2>.tl-s2,.am-card,.tar-c,.tl-caja';
+ let pendiente25=0, accion25=null;
+ function devolver25(){
+  if(!accion25)return;
+  const {b,marca,cab,header}=accion25;accion25=null;
+  if(marca.isConnected)marca.replaceWith(b);else b.remove();
+  cab.classList.remove('r25-cta-moved');header.classList.remove('r25-header');
+ }
+ function superficie25(el,clase='adm-record'){if(!el)return;el.classList.add('adm-surface',clase);el.classList.remove(clase==='adm-record'?'adm-summary':'adm-record');}
+ function normalizar25(){
+  const html=document.documentElement,hoja=$('.hoja');if(!hoja)return;
+  const vv=hoja.querySelector('.vista:not([hidden])'), portal=html.classList.contains('en-portal');
+  const header=[...hoja.querySelectorAll(':scope > .mod-cab')].find(e=>e.offsetWidth>0);
+  const escritorio=matchMedia('(min-width:1280px)').matches;
+  if(accion25&&(!escritorio||portal||!vv||!accion25.marca.isConnected||!vv.contains(accion25.marca)||header!==accion25.header||vv.classList.contains('adm-editing')||vv.classList.contains('com-editing')))devolver25();
+  if(portal)return;
+  if(vv&&vv.id!=='v-resu'&&!vv.classList.contains('adm-editing')&&!vv.classList.contains('com-editing')){
+   for(const el of [...vv.children]){
+    if(!el.matches(listas))continue;
+    const next=el.nextElementSibling,section=document.createElement('section');section.className='adm-list-panel adm-surface adm-record';el.before(section);section.append(el);if(next?.matches('.pie-reg'))section.append(next);
+   }
+   for(const el of [...vv.children])if(el.matches(directos))superficie25(el,el.matches(resumen)?'adm-summary':'adm-record');
+   vv.querySelectorAll(internos).forEach(el=>{if(!el.closest('.adm-list-panel'))superficie25(el,el.matches('.cp-cif,.cp-id')?'adm-summary':'adm-record')});
+   if(vv.id==='v-res'){
+    const cal=vv.querySelector(':scope > .rs-sem,:scope > .cal-g'), herramientas=vv.querySelector(':scope > .rs-herr'), ley=vv.querySelector(':scope > .cal-ley');
+    if(cal&&herramientas){const panel=document.createElement('section');panel.className='adm-surface adm-record r25-calendar';herramientas.before(panel);panel.append(herramientas,cal);if(ley)panel.append(ley);}
+   }
+   if(vv.id==='v-tur'){
+    vv.querySelectorAll('#cg-cob > .tl-ley--al,#cg-cob > .tl-ok').forEach(el=>superficie25(el,'adm-summary'));
+    vv.querySelectorAll('#cg-cob > .cov-legend').forEach(el=>superficie25(el,'adm-record'));
+   }
+   if(escritorio&&header&&!accion25){
+    const cab=vv.querySelector(':scope > .vista-cab'), botones=cab?[...cab.querySelectorAll(':scope > .btn--solido')]:[];
+    if(botones.length===1&&cab.children.length===2){
+     const b=botones[0],nav=header.querySelector('nav'),marca=document.createElement('span');marca.hidden=true;marca.className='r25-cta-slot';
+     if(nav&&header.clientWidth>nav.querySelector('ul').scrollWidth+Math.max(b.offsetWidth,180)+24){
+      b.before(marca);header.append(b);header.classList.add('r25-header');cab.classList.add('r25-cta-moved');accion25={b,marca,cab,header};moverInd(false);
+     }
+    }
+   }
+  }
+  const root=vv||hoja.querySelector('.reg');if(root)for(const row of root.querySelectorAll('.herr')){
+   const label=row.querySelector(':scope > .busca'),input=label?.querySelector('input[type="search"]');
+   if(input&&row.querySelector(':scope > .filtros-w'))row.classList.add('adm-search-tools');
+  }
+  esqLuego();
+ }
+ function programar25(){if(!pendiente25)pendiente25=requestAnimationFrame(()=>{pendiente25=0;normalizar25()});}
+ const hoja25=$('.hoja');if(hoja25)new MutationObserver(programar25).observe(hoja25,{childList:true,subtree:true});
+ new MutationObserver(programar25).observe(document.documentElement,{attributes:true,attributeFilter:['class','data-vista','data-mod']});
+ addEventListener('resize',programar25);programar25();
+}
+
 })();
 </script>
 <script data-origen="fuentes/v67-12/capas (entrega de Keyons, 1122 × 1402)">
@@ -14033,50 +14136,5 @@ const PASE_CAPAS = {
 </script>
 
 <script>{const review=new URLSearchParams(location.search).get('revision');if(review==='auth')setTimeout(()=>abrirRevisionAuth(),0);else if(review==='demo')setTimeout(()=>abrirDemo(),0);}</script>
-<script id="p0-layout-24">
-(()=>{
-const openSearch=new Set();
-const lists='.ft,.inc-lista,.jd-l,.vacio-v,.org-tw';
-const direct='.cifras,.adm-list-panel,#flujo-cif,#flujo-cuerpo,.cfg-g,.ind-g,.curva,.como,.tar-niv,.tar-cab,.rs-sem,.vac-cal,.sl2-orig,.sal-ex,.aviso-k';
-const nested='.cp-id,.cp-cif,.cp-card,.cfg-cuerpo>.cfg-g,.cfg-lay .cfg-g,.org-detail-grid>section,.pm-layout>*,.cov-site,.tl-sec2>.tl-s2,.am-card,.tar-c,.tl-caja';
-let pending=0;
-function normalize(){
- const html=document.documentElement, hoja=document.querySelector('.hoja');if(!hoja||html.classList.contains('en-portal'))return;
- const vv=hoja.querySelector('.vista:not([hidden])');
- if(vv&&vv.id!=='v-resu'&&!vv.classList.contains('adm-editing')&&!vv.classList.contains('com-editing')){
-   // One list surface with its original pagination. No DOM cloning or loss of actions.
-   for(const el of Array.from(vv.children)){
-     if(!el.matches(lists))continue;
-     const next=el.nextElementSibling,section=document.createElement('section');
-     section.className='adm-list-panel adm-surface adm-record';
-     el.before(section);section.append(el);
-     if(next&&next.matches('.pie-reg'))section.append(next);
-   }
-   for(const el of Array.from(vv.children)){
-     if(el.matches(direct)){el.classList.add('adm-surface');if(el.matches('.cifras,#flujo-cif'))el.classList.add('adm-summary');else el.classList.add('adm-record');}
-   }
-   vv.querySelectorAll(nested).forEach(el=>{if(!el.closest('.adm-list-panel'))el.classList.add('adm-surface',el.matches('.cp-cif,.cp-id')?'adm-summary':'adm-record')});
- }
- // Compact search in all admin lists, including the existing payment register.
- const root=vv||hoja.querySelector('.reg');if(!root)return;
- for(const row of root.querySelectorAll('.herr')){
-   const label=row.querySelector(':scope > .busca'),input=label?.querySelector('input[type="search"]');
-   if(!input||!input.id||!row.querySelector(':scope > .filtros-w'))continue;
-   row.classList.add('adm-search-tools');
-   let button=row.querySelector(':scope > .adm-search-toggle');
-   if(!button){button=document.createElement('button');button.type='button';button.className='adm-search-toggle';button.setAttribute('aria-label',input.getAttribute('aria-label')||'Buscar');button.setAttribute('aria-controls',input.id);button.innerHTML=ic('search');label.before(button);}
-   const id=input.id,open=!!input.value||document.activeElement===input||openSearch.has(id);
-   button.setAttribute('aria-expanded',String(open));
- }
- esqLuego();
-}
-function schedule(){if(!pending)pending=requestAnimationFrame(()=>{pending=0;normalize()})}
-document.addEventListener('click',e=>{const b=e.target.closest('.adm-search-toggle');if(!b)return;const input=document.getElementById(b.getAttribute('aria-controls'));if(!input)return;openSearch.add(input.id);b.setAttribute('aria-expanded','true');input.focus();},true);
-document.addEventListener('keydown',e=>{const i=e.target;if(e.key!=='Escape'||!i.matches('.adm-search-tools input[type="search"]')||i.value)return;const b=i.closest('.adm-search-tools').querySelector('.adm-search-toggle');if(!b)return;openSearch.delete(i.id);b.setAttribute('aria-expanded','false');b.focus();e.preventDefault();e.stopImmediatePropagation();},true);
-document.addEventListener('focusout',e=>{const i=e.target;if(!i.matches?.('.adm-search-tools input[type="search"]')||i.value)return;requestAnimationFrame(()=>{const current=document.getElementById(i.id);if(!current||current.value||document.activeElement===current||current.closest('.adm-search-tools')?.contains(document.activeElement))return;openSearch.delete(i.id);current.closest('.adm-search-tools')?.querySelector('.adm-search-toggle')?.setAttribute('aria-expanded','false');});});
-const hoja=document.querySelector('.hoja');if(hoja)new MutationObserver(schedule).observe(hoja,{childList:true,subtree:true});
-new MutationObserver(schedule).observe(document.documentElement,{attributes:true,attributeFilter:['class','data-vista','data-mod']});
-schedule();
-})();
-</script></body>
+</body>
 </html>
