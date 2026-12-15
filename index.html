@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.20 · Final Review 20</title>
+<title>Pinar del Río · demo v67.21 · Final Review 21</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -6500,7 +6500,89 @@ html.con-puntero .btn:focus-visible{outline:none!important}
 .cov-legend{margin:20px 0 0}
 @media(max-width:1050px){.cov-sites{grid-template-columns:1fr}.cov-site{padding:24px}}
 @media(max-width:520px){.cov-site{padding:16px}.cov-row{grid-template-columns:84px minmax(0,1fr) 12px 12px;gap:7px}.cov-row-time{font-size:11px}.cov-person b{font-size:13px}}
-</style></head>
+</style>
+<style id="p0-review-21">
+/* Invitation: contextual disclosure without an extra permanent block. */
+#portal .rsp-inv.cd-panel{position:relative}
+#portal .fr-host-field{margin-bottom:20px}
+#portal .fr-host-info{position:absolute;right:20px;top:12px;z-index:2}
+#portal .fr-host-info summary{display:grid;place-items:center;width:40px;height:40px;cursor:pointer;list-style:none;color:var(--t-2);border-radius:50%}
+#portal .fr-host-info summary::-webkit-details-marker{display:none}
+#portal .fr-host-info summary .k{width:19px;height:19px}
+#portal .fr-host-info summary:hover{color:var(--k-noche);background:var(--k-cielo-100);border-radius:0}
+#portal .fr-host-info p{position:absolute;right:0;top:44px;width:min(300px,65vw);padding:16px;margin:0;background:var(--k-blanco);border:1px solid var(--l-fina);box-shadow:0 8px 24px #10122a20;line-height:1.55}
+#portal .rsp-inv #rs-inv-t{padding-right:44px}
+/* Same preview viewport for every design; keep the bottom above the reservation action. */
+@media(min-width:1024px){
+#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-side{position:sticky;top:88px;align-self:start}
+#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-panel{height:max(580px,calc(100dvh - 206px));min-height:0;box-sizing:border-box;overflow:auto;padding-bottom:20px!important}
+#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-art{min-height:0;justify-content:flex-start;padding:20px 0;overflow:auto}
+#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-render{width:min(100%,400px);max-width:400px;flex-shrink:0;margin:0 auto}
+}
+.em .em-n--demo{border:0!important;box-shadow:none!important;text-decoration:none!important;background:transparent!important;color:var(--k-noche)}
+/* Consistent separation below primary board navigation. */
+#portal .jd-fin,#portal .jd-ind{padding-top:24px}
+#portal .jd-list-heading{margin-top:24px}
+#portal .ac-ctx--rej{width:100%;max-width:none;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+@media(min-width:1280px){#portal .ac-ctx--rej{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#portal .ac-ctx--rej .ac-ctx-b{height:100%;min-width:0;border-radius:18px}
+#portal .ac-ctx--rej .ac-ctx-b.es-off{cursor:default}
+#portal .ac--cielo>.ac-inicio{background:rgba(244,244,244,.74)!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;border-radius:50%}
+@media(hover:hover){
+#portal .ac-ctx--rej .ac-ctx-b:hover{border-radius:0!important;background:var(--k-blanco);transform:none;box-shadow:0 3px 12px rgba(16,18,42,.08)}
+#portal .ac--cielo>.ac-inicio:hover{background:var(--k-blanco)!important;border-radius:0!important}
+.resu-n:hover,.a-filial:hover{color:var(--k-noche);text-decoration:underline;text-decoration-color:var(--k-noche);text-underline-offset:4px;text-decoration-thickness:1px}
+.mod-cab .secciones button:not([aria-current]):hover{background:var(--k-gris-150)!important;color:var(--k-noche);border-radius:0}
+html.cielo .mod-cab .secciones button:not([aria-current]):hover{background:var(--k-cielo-100)!important;color:var(--k-noche);border-radius:0}
+#portal:not(.pt-cielo) .subt button:not([aria-current]):hover, .cfg-gb:not([aria-current]):hover{background:var(--k-gris-150)!important;color:var(--k-noche);border-radius:0}
+#portal.pt-cielo .subt button:not([aria-current]):hover{background:var(--k-cielo-100)!important;color:var(--k-noche);border-radius:0}
+}
+html.cielo .mod-cab .tira-ind{background:var(--k-cielo-200)!important}
+html.cielo .mod-cab .secciones button[aria-current]{color:var(--k-noche);font-weight:600}
+.a-filial,.resu-n{text-decoration:none;color:var(--k-noche);font-weight:500}
+.a-filial:focus-visible,.resu-n:focus-visible{text-decoration:underline}
+/* Permissions: one editorial canvas with quiet secondary column. */
+#v-perm{max-width:none}
+#v-perm .pm-ruta{margin-bottom:24px}
+#v-perm .pm-cab{margin:0 0 36px;gap:20px}
+#v-perm .pm-cab h1{font-size:32px;letter-spacing:-.02em}
+#v-perm .pm-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,320px);gap:48px;align-items:start}
+#v-perm .pm-matrix,#v-perm .pm-side{min-width:0}
+#v-perm .pm-tit{margin-top:0}
+#v-perm .pm-tit p{max-width:66ch}
+#v-perm .pm-side{border-left:1px solid var(--l-fina);padding-left:28px}
+#v-perm .pm-side-title{font-size:20px;font-weight:400;margin:0 0 20px}
+#v-perm .pm-est{display:grid;gap:16px;margin:0 0 24px;padding:0 0 24px}
+#v-perm .pm-est>div{display:grid;gap:4px;align-items:start}
+#v-perm .pm-est dt{font-size:12px}
+#v-perm .pm-est dd{font-size:14px}
+#v-perm .pm-pie{display:flex;flex-direction:column;gap:12px;align-items:flex-start;margin-top:0;border:0;padding-top:0}
+#v-perm .pm-nota{line-height:1.55}
+#v-perm .pm-side .pm-g,#v-perm .pm-side .pm-cta{margin-top:32px}
+#v-perm .pm-side .cfg-l>li{align-items:flex-start;gap:12px;flex-wrap:wrap}
+#v-perm .pm-side .cfg-l>li>div{min-width:0;flex:1 1 100%}
+#v-perm .pm-side .cfg-l>li>button{margin-left:auto}
+#v-perm .pm-gt{font-size:14px;font-weight:500;color:var(--k-noche)}
+@media(min-width:1200px){#v-perm .pm-h,#v-perm .pm-f{grid-template-columns:minmax(150px,1fr) repeat(4,minmax(64px,1fr)) 72px}}
+@media(max-width:1199px){#v-perm .pm-layout{grid-template-columns:minmax(0,1fr);gap:36px}#v-perm .pm-side{padding-left:0;border-left:0;border-top:1px solid var(--l-fina);padding-top:24px}}
+/* Appointment page retains original content and actions, with confirmations as dialogs. */
+.org-detail{max-width:1120px}
+.org-back{display:inline-flex;align-items:center;gap:8px;margin-bottom:20px}
+.org-back .k{width:16px;height:16px}
+.org-detail-head{margin-bottom:32px}
+.org-detail-head h1{font-size:36px;font-weight:400;margin-top:6px;color:var(--k-noche)}
+.org-detail-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.org-detail-actions{border-left:1px solid var(--l-fina);padding-left:28px}
+.org-detail-actions h2{font-size:20px;font-weight:400}
+.org-perm-details{background:transparent;border-bottom:1px solid var(--l-fina);padding:12px 0}
+.org-perm-details summary{display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none}
+.org-perm-details summary::-webkit-details-marker{display:none}
+.org-perm-details summary .ic{width:16px;height:16px}
+.org-perm-details[open] summary .ic{transform:rotate(180deg)}
+@media(max-width:767px){.org-detail-grid{grid-template-columns:1fr;gap:28px}.org-detail-actions{border-left:0;padding-left:0}}
+@media(prefers-reduced-motion:reduce){#portal .ac-ctx--rej .ac-ctx-b{transition:none}}
+</style>
+</head>
 <body>
 <svg class="sprite" aria-hidden="true">
   <symbol id="i-check" viewBox="0 0 32 32"><g fill="currentColor" stroke="none"><g><path transform="matrix(1,0,0,-1,8.8129,16.8326)" stroke-width="2.5" pathLength="1" stroke-linecap="square" stroke-linejoin="round" fill="none" stroke="currentColor" d="M0 0L4.637 -4.637L13.714 5.796"/></g></g></symbol>
@@ -8552,7 +8634,7 @@ const orgTabs = v => { const T = [['org', 'Junta Directiva'], ['asam', 'Asamblea
 const vigN = n => `${fechaL(n.desde)} – ${fechaL(n.hasta)}`;
 const permDep = n => PERM_P.filter(p => p.u === n.u && p.res === n.res && p.dep === n.id).flatMap(p => p.caps);
 const permDir = (u, res) => PERM_P.filter(p => p.u === u && p.alc === 'res' && p.res === res && (!p.dep || p.dep === 'directo')).flatMap(p => p.caps);
-const orgPermH = L => {const a=[...new Set(L)];if(!a.length)return "<p class=\"inc-v2\">Ningún permiso.</p>";const groups=[...new Set(a.map(c=>c.split(".")[0]))];return `<details class="org-perm-details"><summary>${plural(a.length,"permiso","permisos")} · Ver detalle</summary><div class="org-perm-g">${groups.map(g=>`<section><h4>${esc(modN(g))}</h4><ul>${a.filter(c=>c.split(".")[0]===g).map(c=>`<li>${esc(capT(c))}</li>`).join("")}</ul></section>`).join("")}</div></details>`;};
+const orgPermH = L => {const a=[...new Set(L)];if(!a.length)return "<p class=\"inc-v2\">Ningún permiso.</p>";const groups=[...new Set(a.map(c=>c.split(".")[0]))];return `<details class="org-perm-details"><summary><span>${plural(a.length,"permiso","permisos")} · Ver detalle</span>${ic("down")}</summary><div class="org-perm-g">${groups.map(g=>`<section><h4>${esc(modN(g))}</h4><ul>${a.filter(c=>c.split(".")[0]===g).map(c=>`<li>${esc(capT(c))}</li>`).join("")}</ul></section>`).join("")}</div></details>`;};
 const capsL = L => L.length ? L.map(c => `${modN(c.split('.')[0])}: ${capT(c).toLowerCase()}`).join(' · ') : 'ninguno';
 function pintarOrg() { const ges = tiene('org.gestionar'), per = tiene('conf.usuarios'), L = juntaVig(CTX.res), H = NOMBRAMIENTOS.filter(n => n.res === CTX.res && n.organo === 'junta' && n.est === 'fin');
   $('#v-org').innerHTML = cabO('Organización', 'Junta Directiva', `Composición vigente · ${plural(L.length, 'integrante', 'integrantes')}`, ges ? '<button type="button" class="btn btn--solido" data-org-inc>Incorporar integrante</button>' : '') + orgTabs('org')
@@ -8576,18 +8658,18 @@ function orgIncOk() { if (!tiene('org.gestionar')) { avisoNo(); return; } const 
   const fin = () => { if (n0) orgFinalizar(n0, 'Sustituido por ' + nomU(u)); NOMBRAMIENTOS.push({ id: 'N-' + (10 + NOMBRAMIENTOS.length), u, res: CTX.res, organo: 'junta', cargo, desde: HOYC, hasta, est: 'vig', por: yoNom() });
     ORG_LOG.unshift({ t: `${nomU(u)} se incorpora: ${cargo}`, quien: yoNom(), f: HOYC }); syncJunta(); permGuardar(); cerrar($('#m-conf2')); registrar(`Junta Directiva · ${nomU(u)} se incorpora (${cargo})`, true); pintarOrg(); aviso(`${nomU(u)} se incorpora a la Junta · sin permisos hasta que se los concedan`); };
   if (n0) orgConfFin(n0, `Sustituir a ${nomU(n0.u)}`, fin); else fin(); }
-function orgGestionar(id, desde) { if (!tiene('org.gestionar')) { avisoNo(); return; } const n = NOMBRAMIENTOS.find(x => x.id === id), m = $('#m-conf2');
-  m.innerHTML = cab('m-conf2-t', esc(nomU(n.u)), 'Nombramiento') + `<dl class="pu-dl"><div><dt>Cargo</dt><dd>${esc(cargoN(n))}</dd></div><div><dt>Vigencia</dt><dd>${vigN(n)}</dd></div><div><dt>Designación</dt><dd>${esc(n.por || '—')}</dd></div></dl><section class="org-perm"><h3>Permisos que dependen del cargo</h3>${orgPermH(permDep(n))}</section>
-    <div class="org-cg"><span class="campo-l" id="org-ncargo-t">Cambiar de cargo</span>${selK('org-ncargo', CARGOS_ORG[CTX.res].map(c => [c, c]), n.cargo)}<button type="button" class="btn btn--contorno btn--sm" data-org-cargo="${n.id}">Cambiar</button></div>
-    <ul class="cfg-l org-ops"><li><div><p class="perf-v">Sustituir</p><p class="inc-v2">Otra persona asume el cargo por el resto del período.</p></div><button type="button" class="accion" data-org-sust="${n.id}">Sustituir${ic('arrow')}</button></li><li><div><p class="perf-v">Finalizar el nombramiento</p><p class="inc-v2">Revisa qué permisos dependen del cargo antes de confirmar.</p></div><button type="button" class="accion" data-org-fin="${n.id}">Finalizar${ic('arrow')}</button></li></ul>` + pie('Cerrar', '', 'data-cerrar-o="Cerrar"');
-  abrir(m, desde); }
+function orgGestionar(id, desde) { if (!tiene('org.gestionar')) { avisoNo(); return; } const n = NOMBRAMIENTOS.find(x => x.id === id), m = $('#v-org'); if(!n)return;
+  m.innerHTML = `<div class="org-detail"><button type="button" class="accion org-back" data-org-back>${k('flecha-izquierda')} Volver a Junta Directiva</button><header class="org-detail-head"><p class="ubic">Nombramiento</p><h1 tabindex="-1">${esc(nomU(n.u))}</h1></header><div class="org-detail-grid"><div><dl class="pu-dl"><div><dt>Cargo</dt><dd>${esc(cargoN(n))}</dd></div><div><dt>Vigencia</dt><dd>${vigN(n)}</dd></div><div><dt>Designación</dt><dd>${esc(n.por || '—')}</dd></div></dl><section class="org-perm"><h3>Permisos que dependen del cargo</h3>${orgPermH(permDep(n))}</section>
+    </div><section class="org-detail-actions"><h2>Gestionar nombramiento</h2><div class="org-cg"><span class="campo-l" id="org-ncargo-t">Cambiar de cargo</span>${selK('org-ncargo', CARGOS_ORG[CTX.res].map(c => [c, c]), n.cargo)}<button type="button" class="btn btn--contorno btn--sm" data-org-cargo="${n.id}">Cambiar</button></div>
+    <ul class="cfg-l org-ops"><li><div><p class="perf-v">Sustituir</p><p class="inc-v2">Otra persona asume el cargo por el resto del período.</p></div><button type="button" class="accion" data-org-sust="${n.id}">Sustituir${ic('arrow')}</button></li><li><div><p class="perf-v">Finalizar el nombramiento</p><p class="inc-v2">Revisa qué permisos dependen del cargo antes de confirmar.</p></div><button type="button" class="accion" data-org-fin="${n.id}">Finalizar${ic('arrow')}</button></li></ul></section></div></div>`;
+  window.scrollTo(0,0); enfocar(m.querySelector("h1")); }
 function orgFinalizar(n, motivo) { const i = IDENTIDADES.find(x => x.id === n.u), dep = permDep(n);
   n.est = 'fin'; n.hasta = HOYC; n.fin = motivo; for (let j = PERM_P.length - 1; j >= 0; j--) if (PERM_P[j].u === n.u && PERM_P[j].dep === n.id) PERM_P.splice(j, 1);
   if (dep.length) PERM_LOG.unshift({ u: n.u, t: `Fin del nombramiento (${n.cargo}): se revocan ${plural(dep.length, 'permiso', 'permisos')} que dependían de él`, quien: yoNom(), f: HOYC });
   ORG_LOG.unshift({ t: `${i.nom} deja ${n.cargo} · ${motivo}`, quien: yoNom(), f: HOYC }); syncJunta(); }
 function orgConfFin(n, titulo, fn) { const dep = permDep(n), dir = permDir(n.u, n.res), portal = vinculosDe(n.u).some(v => v.res === n.res && v.rol === 'cond');
   confirmarK(titulo, `<p class="v-res">${esc(nomU(n.u))} · ${esc(cargoN(n))}</p><dl class="pu-dl"></dl><section class="org-perm"><h3>Se revocan</h3>${orgPermH(dep)}</section><section class="org-perm"><h3>Se conservan</h3>${portal?'<p>Portal del condómino (por su propiedad)</p>':''}${dir.length?orgPermH(dir):!portal?'<p class="inc-v2">No hay otros accesos directos.</p>':''}</section><p class="v-txt">La cuenta, su historial y la bitácora se conservan.</p>`, titulo, fn); }
-function orgCambiarCargo(id) { if (!tiene('org.gestionar')) { avisoNo(); return; } const n = NOMBRAMIENTOS.find(x => x.id === id), c = $('#org-ncargo').dataset.valor; if (c === n.cargo) { cerrar($('#m-conf2')); return; }
+function orgCambiarCargo(id) { if (!tiene('org.gestionar')) { avisoNo(); return; } const n = NOMBRAMIENTOS.find(x => x.id === id), c = $('#org-ncargo').dataset.valor; if (c === n.cargo) { aviso('Seleccione un cargo diferente'); return; }
   const nu = { id: 'N-' + (10 + NOMBRAMIENTOS.length), u: n.u, res: n.res, organo: 'junta', cargo: c, desde: HOYC, hasta: n.hasta, est: 'vig', por: yoNom(), ilus: n.ilus };
   n.est = 'fin'; n.hasta = HOYC; n.fin = 'Cambio de cargo'; NOMBRAMIENTOS.push(nu); PERM_P.forEach(p => { if (p.dep === n.id) p.dep = nu.id; });
   ORG_LOG.unshift({ t: `${nomU(n.u)} pasa de ${n.cargo} a ${c}`, quien: yoNom(), f: HOYC }); syncJunta(); permGuardar(); cerrar($('#m-conf2')); registrar(`Junta Directiva · ${nomU(n.u)}: ${c}`, true); pintarOrg(); aviso(`${nomU(n.u)}: ${c} · sus permisos no cambian con el cargo`); }
@@ -8636,6 +8718,7 @@ function admCrear(m) { const t = ($('#adm-n-t').value || '').trim(), cap = { pre
   if (m === 'asam') { avisoNo(); return; } else if (m === 'pres') PRES.unshift({ id: 'PR-2026-' + (20 + PRES.length), t, d: 'Propuesta nueva', m: 0, est: 'prop', por: CTX.u, f: HOYC }); else PROV.unshift({ id: 'CO-2026-' + (20 + PROV.length), t, d: 'Propuesta nueva', est: 'cot', f: HOYC });
   permGuardar(); cerrar($('#m-conf2')); registrar(`${modN(m)} · propuesta · ${t}`, true); if (POR.vista === 'junta') pintarJunta(); else pintarVista(); aviso(`Propuesta registrada · ${t}`); }
 document.addEventListener('click', e => { const g2 = s => e.target.closest && e.target.closest(s); let x;
+  if (g2('[data-org-back]')) { pintarOrg(); window.scrollTo(0,0); enfocar($('#v-org h2')); return; }
   if (g2('[data-org-inc]')) { orgIncorporar(g2('[data-org-inc]')); return; }
   if ((x = g2('[data-org-ges]'))) { orgGestionar(x.dataset.orgGes, x); return; }
   if ((x = g2('[data-org-cargo]'))) { orgCambiarCargo(x.dataset.orgCargo); return; }
@@ -9253,14 +9336,16 @@ function pintarPerm() { if (!PM) { irVista('conf'); return; } const i = IDENTIDA
   const grupo = ([g, t]) => `<section class="pm-g" aria-labelledby="pm-g-${g}"><h3 class="pm-gt" id="pm-g-${g}">${t}</h3><div class="pm-h" aria-hidden="true"><span>Módulo</span>${ACC4.map(([, x]) => `<span>${x}</span>`).join('')}<span></span></div>${g === 'adm' && !pmAdmDir() ? `<p class="pm-gnota">${MAT.some(([m]) => pmGrupo(m) === 'adm' && capsMod(m).some(c => pmTodas().includes(c))) ? 'Sin puesto administrativo directo: lo concedido aquí se puede quitar, pero no se concede nada nuevo.' : 'Sin puesto administrativo directo en el residencial: esta perspectiva no se concede.'}</p>` : ''}${MAT.filter(([m]) => pmGrupo(m) === g).map(([m]) => fila(m)).join('')}</section>`;
   const avisoRO = PM.u === ctxAct().u ? avisoK('Sus propios permisos', 'Nadie cambia sus propios permisos: los cambia otra persona autorizada.') : PM.emp.length ? avisoK('Concedidos por la empresa administradora', 'Los permisos de la empresa se ven aquí, pero se cambian en la configuración de la empresa.') : !tiene('conf.usuarios') ? avisoK('Solo consulta', 'Para cambiar permisos hace falta el permiso de conceder permisos.') : '';
   $('#v-perm').innerHTML = `<nav class="pm-ruta" aria-label="Ruta"><ol><li><button type="button" class="accion" data-ir-v="conf">Administración</button></li><li><button type="button" class="accion" data-pm-volver>${V.volverPerm === 'org' ? 'Junta Directiva' : 'Usuarios y permisos'}</button></li><li aria-current="page">${esc(i.nom)}</li></ol></nav>
-    <header class="pm-cab"><span class="av" aria-hidden="true" data-av="${esc(i.nom)}">${ini2(i.nom)}</span><div><h1 tabindex="-1">${esc(i.nom)}</h1><p>${esc(rel)}${i.ilus ? ' · ejemplo ilustrativo' : ''}</p></div></header>
-    <dl class="pm-est"><div><dt>Cuenta</dt><dd><span class="pri ${ESTU[estU(i)][0]}">${ESTU[estU(i)][1]}</span></dd></div><div><dt>Portal</dt><dd>${cond ? (P.includes('portal') ? 'Habilitado' : 'Habilitado') : 'No aplica (no es propietario/a)'}</dd></div><div><dt>Junta Directiva</dt><dd>${P.includes('junta') ? 'Habilitada por permisos' : n ? 'Según permisos · ninguno concedido' : 'Sin nombramiento vigente'}</dd></div><div><dt>Administración</dt><dd>${P.includes('adm') ? 'Habilitada por permisos' : 'Según permisos · ninguno concedido'}</dd></div></dl>
-    <div class="pm-tit"><h2>Permisos individuales</h2><p>Lo que esta persona puede hacer en ${esc(resN(CTX.res).nom)}. Cada permiso se concede por separado; los de la Junta dependen del nombramiento vigente${n ? ` (${esc(cargoN(n))})` : ''}.</p></div>
+    <header class="pm-cab"><span class="av" aria-hidden="true" data-av="${esc(i.nom)}">${ini2(i.nom)}</span><div><h1 tabindex="-1">${esc(i.nom)}</h1><p>${esc(rel)}${i.ilus ? '' : ''}</p></div></header>
+
+    <div class="pm-layout"><main class="pm-matrix"><div class="pm-tit"><h2>Permisos individuales</h2><p>Lo que esta persona puede hacer en ${esc(resN(CTX.res).nom)}. Cada permiso se concede por separado; los de la Junta dependen del nombramiento vigente${n ? ` (${esc(cargoN(n))})` : ''}.</p></div>
     ${avisoRO}<p class="vh" id="pm-msg" role="status" aria-live="polite">${esc(PM.msg || '')}</p>${PM.msg ? `<p class="pm-msg" aria-hidden="true">${esc(PM.msg)}</p>` : ''}
     ${PM_G.map(grupo).join('')}
-    <div class="pm-pie"><p class="pm-cont">Permisos seleccionados <b>${pmTodas().length}</b></p><p class="pm-nota">Alcance: solo ${esc(resN(CTX.res).nom)}. Los datos que ve dentro de cada módulo se ajustan en «Ajustes». Control simulado en el navegador; en producción el servidor verifica cada permiso en cada solicitud.</p>${tiene('conf.usuarios') ? '<button type="button" class="accion" data-pm-rest>Restablecer ejemplo</button>' : ''}</div>
+    </main><aside class="pm-side" aria-label="Información de acceso"><h2 class="pm-side-title">Resumen de acceso</h2>    <dl class="pm-est"><div><dt>Cuenta</dt><dd><span class="pri ${ESTU[estU(i)][0]}">${ESTU[estU(i)][1]}</span></dd></div><div><dt>Portal</dt><dd>${cond ? (P.includes('portal') ? 'Habilitado' : 'Habilitado') : 'No aplica'}</dd></div><div><dt>Junta Directiva</dt><dd>${P.includes('junta') ? 'Habilitada por permisos' : n ? 'Sin permisos' : 'Sin nombramiento vigente'}</dd></div><div><dt>Administración</dt><dd>${P.includes('adm') ? 'Habilitada por permisos' : 'Sin permisos'}</dd></div></dl>
+    <div class="pm-pie"><p class="pm-cont">Permisos seleccionados <b>${pmTodas().length}</b></p><p class="pm-nota">Alcance: solo ${esc(resN(CTX.res).nom)}. Los datos que ve dentro de cada módulo se ajustan en «Ajustes». </p>${tiene('conf.usuarios') ? '<button type="button" class="accion" data-pm-rest>Restablecer ejemplo</button>' : ''}</div>
     ${!ro && PM.u !== ctxAct().u ? `<section class="pm-cta" aria-labelledby="pm-cta-t"><h3 class="pm-gt" id="pm-cta-t">Cuenta</h3><ul class="cfg-l"><li><div><p class="perf-v">${estU(i) === 'susp' ? 'Reactivar la cuenta' : 'Suspender la cuenta'}</p><p class="inc-v2">${estU(i) === 'susp' ? 'Vuelve a entrar con sus permisos.' : 'No entra hasta reactivarla; sus permisos y su historial se conservan. El portal de su filial sigue disponible.'}</p></div><button type="button" class="accion" data-pm-susp>${estU(i) === 'susp' ? 'Reactivar' : 'Suspender'}${ic('arrow')}</button></li><li><div><p class="perf-v">Revocar el acceso</p><p class="inc-v2">Quita sus permisos en este residencial; el historial se conserva.</p></div><button type="button" class="accion" data-pm-rev>Revocar${ic('arrow')}</button></li></ul></section>` : ''}
     <section class="pm-g" aria-labelledby="pm-log-t"><h3 class="pm-gt" id="pm-log-t">Historial de permisos</h3>${PERM_LOG.filter(x => x.u === PM.u).length ? `<ul class="cfg-l">${PERM_LOG.filter(x => x.u === PM.u).map(x => `<li><div><p class="perf-v">${esc(x.t)}</p><p class="inc-v2">${esc(x.quien)} · ${fechaL(x.f.slice(0, 10))}</p></div></li>`).join('')}</ul>` : '<p class="perf-txt">Sin cambios registrados.</p>'}</section>
+    </aside></div>
     ${pmSucio() ? `<div class="pm-barra" role="region" aria-label="Cambios sin guardar"><p>Cambios sin guardar</p><div><button type="button" class="btn btn--contorno" data-pm-desc>Descartar</button><button type="button" class="btn btn--solido" data-pm-guardar>Guardar cambios</button></div></div>` : ''}`; }
 function pmCap(c) { if (pmRO()) { aviso(PM.u === ctxAct().u ? 'No puede cambiar sus propios permisos' : 'Su cuenta no puede cambiar permisos', false); return; } if (PM.emp.includes(c)) { aviso('Este permiso lo concede la empresa administradora', false); return; }
   const m = c.split('.')[0], con = (MAT.find(x => x[0] === m) || ['', {}])[1].con, on = PM.caps.includes(c), nm = modN(m); PM.msg = '';
@@ -9907,7 +9992,7 @@ const convDe = id => CONV.find(c => c.id === id);
 function abrirEmerg(desde) { const m = $('#m-conf2'), tel = t => (t || '').replace(/[^\d+]/g, ''), fijos = CASETAS.filter(c => CASETA_CFG[c.id] && CASETA_CFG[c.id].fijo);
   const g = (id, t, d, filas, ic2) => `<section class="em-g" aria-labelledby="em-${id}"><div class="em-gc">${ic2 ? `<span class="em-ic" aria-hidden="true">${k(ic2)}</span>` : ''}<h3 class="em-t" id="em-${id}">${t}</h3>${d ? `<p class="em-d">${d}</p>` : ''}</div><ul class="em-l2">${filas}</ul></section>`;
   const priv = CONV.filter(c => c.emerg).map(c => `<li class="em-f"><span>Ambulancia privada · ${esc(c.prov)}</span><button type="button" class="em-n em-n--demo" data-em-demo="${esc(c.prov)}" aria-label="${esc(c.tel)}, número de demostración de ${esc(c.prov)}: no realiza una llamada">${esc(c.tel)}</button></li>`).join('');
-  const fila = (n2, num, cls = '') => `<li class="em-f${cls}"><span>${n2}</span><span class="em-n em-ficticio">${esc(num)}<small>Número de demostración</small></span></li>`;
+  const fila = (n2, num, cls = '') => `<li class="em-f${cls}"><span>${n2}</span><span class="em-n em-ficticio">${esc(num)}</span></li>`;
   m.innerHTML = cab('m-conf2-t', 'Contactos de emergencia', esc(confV('nombre'))) + `<div class="em">
     ${g('pub', 'Emergencias públicas', 'Ante una emergencia, llame primero aquí.', `<li class="em-f em-f--911"><span>Policía, bomberos y ambulancias</span><a class="em-n" href="tel:911">911</a></li>`, 'sirena')}
     ${priv ? g('priv', 'Servicios privados', 'Convenios del residencial.', priv) : ''}
@@ -10718,7 +10803,7 @@ const inicioDe = L => L.find(v => v.rol === 'cond') || L.find(v => v.rol === 'se
 const relAdm = (u, res) => (['adm', 'cont', 'emp', 'junta'].map(r => vinculosDe(u).find(v => v.res === res && v.rol === r)).find(Boolean) || { rol: 'junta' }).rol;
 const hogarDe = (u, fil) => HOGARES[fil] || (HOGARES[fil] = { tel: '', correo: (IDENTIDADES.find(i => i.id === u) || {}).correo || '', emerg: '', mascotas: 'No', vehiculos: '', menores: 'No' });
 const ctxLi = (v, act, rej = false) => { const r = resN(v.res), ok = RES_DEMO(v.res), cuerpo = `<span class="pt-mono" aria-hidden="true">${r.mono}</span><span class="ac-ctx-t"><b title="${esc(r.nom)}">${esc(r.nom)}</b><small>${ctxL(v)}</small>${r.lugar ? `<small class="ac-ctx-l">${esc(r.lugar)} · ${r.fil} filiales</small>` : ''}</span>`;
-  return `<li data-n="${esc(norm(r.nom + ' ' + (r.lugar || '')))}" data-res="${v.res}" data-org="${v.via || 'directo'}">${ok ? `<button type="button" class="ac-ctx-b${act ? ' es-actual' : ''}" data-ac-ctx="${v.res}" data-ac-rol="${v.rol}"${act ? ' aria-current="true"' : ''}>${cuerpo}${act ? ic('check') : rej ? '' : ic('arrow')}</button>` : `<div class="ac-ctx-b es-off">${cuerpo}</div>`}</li>`; };
+  return `<li data-n="${esc(norm(r.nom + ' ' + (r.lugar || '')))}" data-res="${v.res}" data-org="${v.via || 'directo'}">${ok ? `<button type="button" class="ac-ctx-b${act ? ' es-actual' : ''}" data-ac-ctx="${v.res}" data-ac-rol="${v.rol}"${act ? ' aria-current="true"' : ''}>${cuerpo}${act ? ic('check') : rej ? '' : ic('arrow')}</button>` : `<div class="ac-ctx-b es-off" aria-disabled="true">${cuerpo}</div>`}</li>`; };
 
 // ── Acceso único (#acceso): la persona no elige su rol; el sistema identifica sus vínculos después de autenticarse ──
 const GOOGLE_L = '<svg class="ac-soc-l" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>';
@@ -12281,7 +12366,7 @@ function resPagina(a) {
       <div class="f-err rsp-pers${er.pers ? ' con-error' : ''}"><label class="campo-l" for="rs-pers">Total de asistentes <i aria-hidden="true">*</i></label>
         <div class="rs-step"><button type="button" class="rs-step-b rs-step-b--menos" data-rs-paso="-1" aria-controls="rs-pers" aria-label="Una persona menos"${nP <= 1 ? ' aria-disabled="true"' : ''}><svg class="k" viewBox="0 0 32 32" aria-hidden="true"><path d="M9.28 16h13.43" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></button><span class="rs-step-v"><span class="campo rs-step-c"><input class="campo-in" id="rs-pers" inputmode="numeric" autocomplete="off" value="${esc(R2.pers)}" aria-describedby="rs-pers-a rs-pers-e"${er.pers ? ' aria-invalid="true"' : ''}></span></span><button type="button" class="rs-step-b" data-rs-paso="1" aria-controls="rs-pers" aria-label="Una persona más"${nP >= a.aforo ? ' aria-disabled="true"' : ''}>${k('mas')}</button></div>
         <p class="rsp-ayuda" id="rs-pers-a">Incluye a sus invitados · máximo ${a.aforo}.</p><p class="campo-err" id="rs-pers-e">${MK}${er.pers || ''}</p></div>
-      ${a.inv ? `<div class="rsp-inv cd-panel"><p class="campo-l" id="rs-inv-t">Invitados externos</p><div class="fr-host-field"><label class="campo-l" for="rs-anfitrion">Nombre de quien invita (opcional)</label><span class="campo"><input class="campo-in" id="rs-anfitrion" aria-describedby="rs-host-note" maxlength="100" value="${esc(R2.anfitrion||'')}" placeholder="${esc(yoCond().nom)}"></span><p class="ayuda fr-host-note" id="rs-host-note">${k("informacion")}<span>El nombre aparecerá en el pase. La responsabilidad de la reserva permanece en su cuenta.</span></p></div>
+      ${a.inv ? `<div class="rsp-inv cd-panel"><p class="campo-l" id="rs-inv-t">Invitados externos</p><div class="fr-host-field"><label class="campo-l" for="rs-anfitrion">Nombre de quien invita (opcional)</label><span class="campo"><input class="campo-in" id="rs-anfitrion" aria-describedby="rs-host-note" maxlength="100" value="${esc(R2.anfitrion||'')}" placeholder="${esc(yoCond().nom)}"></span><details class="fr-host-info"><summary aria-label="Información sobre el nombre de quien invita">${k("informacion")}</summary><p class="ayuda" id="rs-host-note">El nombre aparecerá en el pase. La responsabilidad de la reserva permanece en su cuenta.</p></details></div>
         <div class="rsp-inv-acc"><button type="button" class="btn btn--contorno rsp-inv-add" data-rs-inv-add${lleno ? ' aria-disabled="true" aria-describedby="rs-inv-a"' : ''}>${k('mas')}${invL.length ? 'Agregar otro invitado' : 'Agregar invitado'}</button>${a.inv > 0 ? `<button type="button" class="btn btn--contorno rsp-inv-add rsp-inv-lista" data-rs-lista="${a.id}"${lleno ? ' aria-disabled="true" aria-describedby="rs-inv-a"' : ''}>${k('documento')}Subir lista para evento</button>` : ''}</div>
         ${lleno ? `<p class="rsp-ayuda rsp-inv-lim" id="rs-inv-a">${capI < a.inv ? `Llegó al aforo del área: ${a.aforo} personas, con usted.` : `Llegó al límite de ${a.inv} invitados que admite esta área.`}</p>` : ''}
         ${rsLiOk(a, R2)}${invL.length ? `<ol class="rsp-inv-l" aria-labelledby="rs-inv-t">${invL.map((v, i) => `<li><span class="rsp-inv-n" aria-hidden="true">${i + 1}</span>${invCamposH(a, { nom: 'rs-inv-' + i, tipo: 'rs-inv-tipo-' + i, num: 'rs-inv-id-' + i, placa: 'rs-inv-pl-' + i }, { nom: v, tipo: R2.invTipoL[i], num: R2.invIdL[i], placa: R2.invPlL[i] }, invF.i === i ? { [invF.k]: invF.t } : {}, { nom: `data-rs-inv-i="${i}"`, num: `data-rs-inv-id="${i}"`, placa: `data-rs-inv-pl="${i}"` }, `del invitado ${i + 1}`,true)}<button type="button" class="ico-btn rsp-inv-q tip tip--izq" data-rs-inv-quitar="${i}" aria-label="Quitar al invitado ${i + 1}" data-tip="Quitar">${kX()}</button></li>`).join('')}</ol>` : ''}
