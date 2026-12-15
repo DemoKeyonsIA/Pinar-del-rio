@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.23 · Final Review 23</title>
+<title>Pinar del Río · demo v67.24 · Final Review 24</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -6759,6 +6759,87 @@ html:not(.en-portal).cielo .vista .adm-editor .v-cab,html:not(.en-portal).cielo 
 #v-act .pie-reg{display:flex;flex-wrap:wrap;gap:12px}
 html:not(.en-portal).cielo .hoja>.vista:not(#v-resu)>:is(.cifras,.adm-list-panel,.cfg-g,.ind-g,.curva,.como,.tar-niv,.inc-lista,.ft,.vacio-v,.org-tw){padding:16px}
 }
+</style>
+<style id="p0-review-24">
+/* Canonical P0 hover; selection remains a separate state. */
+@media(hover:hover){
+#portal.pt-cielo .subt button:not([aria-current]):hover,
+html:not(.en-portal).cielo .mod-cab .secciones button:not([aria-current]):hover,
+html:not(.en-portal).cielo .hoja .subt button:not([aria-current]):hover,
+html:not(.en-portal).cielo .hoja .cfg-gb:not([aria-current]):hover{background:#ACC3E7!important;color:#10122A!important;border-radius:0!important;box-shadow:none!important}
+}
+html:not(.en-portal).cielo .mod-cab .tira-ind,html:not(.en-portal).cielo .hoja .subt-ind{background:#729BDD!important}
+html:not(.en-portal).cielo .mod-cab .tira{background:var(--p0-identity)!important}
+html:not(.en-portal).cielo .hoja>.vista:not(#v-resu):not([hidden]){background:transparent!important;box-shadow:none!important;margin:0!important;min-width:0}
+@media(min-width:1280px){
+html:not(.en-portal).cielo .hoja>.vista:not(#v-resu):not([hidden]){padding:16px 0 48px 16px!important}
+html:not(.en-portal).cielo .hoja>.vista:not(#v-resu)>.vista-cab{margin:0 0 16px!important;min-height:0!important}
+html:not(.en-portal).cielo .hoja>.vista:not(#v-resu)>.vista-cab:has(>div:only-child):not(.cfg-cab){display:none}
+html:not(.en-portal).cielo:is([data-vista="fil"],[data-vista="act"],[data-vista="imp"],[data-vista="perm"],[data-vista="cuen"],[data-vista="conf"]) .hoja>.vista>.vista-cab:has(>div:only-child){display:flex!important;margin:0 0 24px!important}
+html:not(.en-portal).cielo .mod-cab{margin:16px 0 0 16px!important;padding:0!important}
+html:not(.en-portal).cielo .hoja>.vista:not(#v-resu)>.vista-cab:has(>.btn){display:flex!important;min-height:44px!important;margin-bottom:16px!important}
+}
+@media(max-width:1279px){html:not(.en-portal).cielo .hoja>.vista:not(#v-resu):not([hidden]){padding:16px 16px 40px!important}}
+/* One geometric system: 16px rhythm, 28px inner spacing, independent surfaces.
+   Radius is computed by the existing esquinasGrupo routine, not hardcoded. */
+html:not(.en-portal).cielo .hoja .vista:not(#v-resu) .adm-surface{
+background:var(--p0-content)!important;box-shadow:0 2px 8px rgba(16,18,42,.07)!important;
+border:0!important;box-sizing:border-box;min-width:0;--l-fina:#B8C4D5;--l-sec:#A9B9D0;--t-2:#35466E;--t-3:#46536D}
+html:not(.en-portal).cielo .hoja .vista:not(#v-resu) .adm-surface.adm-summary{background:var(--p0-content)!important}
+html:not(.en-portal).cielo .hoja .vista:not(#v-resu) .adm-surface.adm-record{background:var(--p0-identity)!important}
+html:not(.en-portal).cielo .hoja .vista:not(#v-resu)>.adm-surface,
+html:not(.en-portal).cielo .hoja .vista .cfg-cuerpo>.adm-surface,
+html:not(.en-portal).cielo .hoja .vista .org-detail-grid>.adm-surface{padding:28px 32px!important;margin:0 0 16px!important}
+html:not(.en-portal).cielo .hoja .vista .adm-surface>.cifras{padding:0!important;margin:0!important;background:transparent!important;box-shadow:none!important;border:0!important}
+html:not(.en-portal).cielo .hoja .vista>.cifras.adm-surface{padding:28px 32px!important;margin:0 0 16px!important}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .ft{margin:0!important;padding:0!important;background:transparent!important;box-shadow:none!important;max-width:100%;width:100%}
+html:not(.en-portal).cielo .hoja .vista .adm-surface>.inc-lista,
+html:not(.en-portal).cielo .hoja .vista .adm-surface>.jd-l,
+html:not(.en-portal).cielo .hoja .vista .adm-surface>.pie-reg{margin:0!important;padding:0!important;background:transparent!important;box-shadow:none!important}
+html:not(.en-portal).cielo .hoja .vista .adm-surface>.pie-reg{margin-top:16px!important;padding-top:12px!important}
+html:not(.en-portal).cielo .hoja .vista .adm-surface>.cfg-g{background:transparent!important}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .cifra:first-child{padding-left:0}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .cifra:not(:first-child){padding-left:24px}
+html:not(.en-portal).cielo .hoja .vista>.herr{margin:0 0 16px!important}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .org-h{margin:0 0 16px}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .org-tw{margin-top:0}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .tl-sec2{margin-top:0}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .ft :is(th,td){border-color:#B8C4D5}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .ft tr:last-child td{border-bottom:0}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .cov-site{padding:24px}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .cp-card{background:transparent!important;box-shadow:none!important}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .cp-card+.cp-card{margin-top:16px}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .filtros-p{z-index:20}
+/* Search opens beside the filter, not at the far left. Retain the real input and its existing handlers. */
+.hoja .adm-search-tools{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;min-width:0}
+.hoja .adm-search-tools .adm-search-toggle{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:transparent;border:1px solid var(--l-sec);color:var(--k-noche);margin-left:auto}
+.hoja .adm-search-tools .adm-search-toggle .ic{width:20px;height:20px}
+.hoja .adm-search-tools .adm-search-toggle[aria-expanded="true"]{display:none}
+.hoja .adm-search-tools .adm-search-toggle[aria-expanded="false"]+.busca{display:none!important}
+.hoja .adm-search-tools>.busca{flex:1 1 220px!important;width:auto!important;max-width:480px!important;min-width:0;margin-left:auto;border-radius:0 12px 12px 0!important;min-height:44px}
+.hoja .adm-search-tools>.filtros-w{flex:0 0 auto}
+.hoja .adm-search-tools .n-res{flex:0 0 auto;margin-left:8px!important}
+html.cielo:not(.en-portal) .hoja .adm-search-toggle{background:var(--p0-content);border:1px solid #9CAFCB}
+html.cielo:not(.en-portal) .hoja .adm-search-tools>.busca{background:var(--p0-content)!important}
+@media(hover:hover){.hoja .adm-search-toggle:hover{background:#ACC3E7!important;border-radius:0!important}.hoja .adm-search-toggle:focus-visible{outline:2px solid #35466E;outline-offset:3px}}
+@media(max-width:767px){
+.hoja .adm-search-tools>.busca{flex-basis:100%!important;max-width:none!important;order:0}
+.hoja .adm-search-tools>.filtros-w{order:1}.hoja .adm-search-tools>.n-res{order:2}
+html:not(.en-portal).cielo .hoja .vista:not(#v-resu)>.adm-surface,
+html:not(.en-portal).cielo .hoja .vista>.cifras.adm-surface{padding:20px!important}
+html:not(.en-portal).cielo .hoja .vista .adm-surface .cifra:not(:first-child){padding-left:12px}
+}
+/* Reservation input: no decorative icon; calm outlined surface and equal spacing. */
+#portal .fr-host-field{max-width:none;width:100%;margin:16px 0 20px}
+#portal .fr-host-field>.campo{background:transparent!important;border:1px solid #B7BCC7!important;box-shadow:none!important;min-height:48px;padding:0 14px;border-radius:0 12px 12px 0!important}
+#portal .fr-host-field>.campo:focus-within{border-color:#729BDD!important;box-shadow:0 0 0 1px #729BDD!important}
+#portal .fr-host-field .campo-in{background:transparent!important;padding:0!important;font-size:16px;color:var(--k-noche)}
+#portal .fr-preview-art .pase-ilus--base{box-shadow:none!important;background:transparent!important}
+#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-panel{padding-bottom:var(--fr-panel-pad)!important}
+#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-art{padding-block:16px!important;flex:1 1 0;min-height:0;justify-content:center;align-items:center}
+#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-art .fr-preview-render{width:min(100%,460px,calc((100dvh - 330px)*.76));max-width:none;margin:0 auto!important}
+@media(max-width:1023px){#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-art .fr-preview-render{width:min(100%,460px)}}
+@media(prefers-reduced-transparency:reduce){html:not(.en-portal).cielo .hoja .vista .adm-surface{background:#F4F4F4!important}}
 </style></head>
 <body>
 <svg class="sprite" aria-hidden="true">
@@ -9200,7 +9281,7 @@ function esquinasGrupo(els, gap = 48) { const Rc = els.map(e => e.getBoundingCli
     e.style.borderRadius = `${c('t', 'l')} ${c('t', 'r')} ${c('b', 'r')} ${c('b', 'l')}`; e.dataset.esq = '1'; }); }
 // Grupos de cada pantalla: paneles (vecinos a menos de 48 px) y listas de casillas de ícono (vecinas a menos de 64 px)
 function esquinas() { const v = V.vista, vis = l => l.filter(e => e && e.offsetWidth), G = [], P = $('#portal'); convPag();
-  G.push([vis($$('.vista:not([hidden]) .herr > .busca, .vista:not([hidden]) .herr > .filtros-w > .filtros-b')), 24]);
+  G.push([vis($('.vista:not([hidden]) .herr:not(.adm-search-tools) > .busca, .vista:not([hidden]) .herr:not(.adm-search-tools) > .filtros-w > .filtros-b')), 24]);
   if (P && !P.hidden) { G.push([vis($$('#portal .pt-top, #portal .pt-car, #portal .pt-card')), 48], [vis($$('#portal .pt-ini > .pt-p')), 48], [vis($$('#portal .at-ic')), 80], [vis($$('#portal .msj-l .msj-ic')), 120], [vis($$('#portal .am-c')), 32], [vis($$('#portal .ac-ctx--rej .ac-ctx-b')), 32], [vis($$('#portal .pg > .pg-rep, #portal .pg > .pg-res')), 48], [vis($$('#portal .pg-medio')), 48], [vis($$('#portal .sl2-tipo')), 32],
     [vis($$('#portal .cm-it-i')), 160], [vis($$('#portal .cv-g > li:not([hidden]) .cv-c')), 32],
     [vis($$('#portal .pt-form .campo, #portal .pt-form .pg-adj, #portal .pt-form .sel-w > .campo')), 48]); }
@@ -9209,7 +9290,7 @@ function esquinas() { const v = V.vista, vis = l => l.filter(e => e && e.offsetW
     if (v === 'resu') G.push([vis($$('#v-resu .resu-p')), 48]);
     if (v === 'ame') G.push([vis($$('#v-ame .am-card')), 48]);
     if (v === 'cuen') G.push([vis($$('#v-cuen .cp-id, #v-cuen .cp-cif > div, #v-cuen .cp-card')), 48]);
-    const vv = $('#v-' + v); if (vv) G.push([vis([...vv.querySelectorAll('.at-l .at-ic')]), 80], [vis([...vv.querySelectorAll('.como-d .at-ic')]), 640]);
+    const vv = $('#v-' + v); if(vv && document.documentElement.classList.contains('cielo') && v!=='resu'){ const panels=vis([...vv.querySelectorAll('.adm-surface')]).filter(e=>!e.parentElement.closest('.adm-surface')); G.push([vis([...$('.mod-cab .tira'), ...panels]),48]); } if (vv) G.push([vis([...vv.querySelectorAll('.at-l .at-ic')]), 80], [vis([...vv.querySelectorAll('.como-d .at-ic')]), 640]);
   }
   const todos = G.flatMap(x => x[0]);
   $$('[data-esq]').forEach(e => { if (!todos.includes(e)) { e.style.borderRadius = ''; delete e.dataset.esq; } });
@@ -13951,5 +14032,51 @@ const PASE_CAPAS = {
 
 </script>
 
-<script>{const review=new URLSearchParams(location.search).get('revision');if(review==='auth')setTimeout(()=>abrirRevisionAuth(),0);else if(review==='demo')setTimeout(()=>abrirDemo(),0);}</script></body>
+<script>{const review=new URLSearchParams(location.search).get('revision');if(review==='auth')setTimeout(()=>abrirRevisionAuth(),0);else if(review==='demo')setTimeout(()=>abrirDemo(),0);}</script>
+<script id="p0-layout-24">
+(()=>{
+const openSearch=new Set();
+const lists='.ft,.inc-lista,.jd-l,.vacio-v,.org-tw';
+const direct='.cifras,.adm-list-panel,#flujo-cif,#flujo-cuerpo,.cfg-g,.ind-g,.curva,.como,.tar-niv,.tar-cab,.rs-sem,.vac-cal,.sl2-orig,.sal-ex,.aviso-k';
+const nested='.cp-id,.cp-cif,.cp-card,.cfg-cuerpo>.cfg-g,.cfg-lay .cfg-g,.org-detail-grid>section,.pm-layout>*,.cov-site,.tl-sec2>.tl-s2,.am-card,.tar-c,.tl-caja';
+let pending=0;
+function normalize(){
+ const html=document.documentElement, hoja=document.querySelector('.hoja');if(!hoja||html.classList.contains('en-portal'))return;
+ const vv=hoja.querySelector('.vista:not([hidden])');
+ if(vv&&vv.id!=='v-resu'&&!vv.classList.contains('adm-editing')&&!vv.classList.contains('com-editing')){
+   // One list surface with its original pagination. No DOM cloning or loss of actions.
+   for(const el of Array.from(vv.children)){
+     if(!el.matches(lists))continue;
+     const next=el.nextElementSibling,section=document.createElement('section');
+     section.className='adm-list-panel adm-surface adm-record';
+     el.before(section);section.append(el);
+     if(next&&next.matches('.pie-reg'))section.append(next);
+   }
+   for(const el of Array.from(vv.children)){
+     if(el.matches(direct)){el.classList.add('adm-surface');if(el.matches('.cifras,#flujo-cif'))el.classList.add('adm-summary');else el.classList.add('adm-record');}
+   }
+   vv.querySelectorAll(nested).forEach(el=>{if(!el.closest('.adm-list-panel'))el.classList.add('adm-surface',el.matches('.cp-cif,.cp-id')?'adm-summary':'adm-record')});
+ }
+ // Compact search in all admin lists, including the existing payment register.
+ const root=vv||hoja.querySelector('.reg');if(!root)return;
+ for(const row of root.querySelectorAll('.herr')){
+   const label=row.querySelector(':scope > .busca'),input=label?.querySelector('input[type="search"]');
+   if(!input||!input.id||!row.querySelector(':scope > .filtros-w'))continue;
+   row.classList.add('adm-search-tools');
+   let button=row.querySelector(':scope > .adm-search-toggle');
+   if(!button){button=document.createElement('button');button.type='button';button.className='adm-search-toggle';button.setAttribute('aria-label',input.getAttribute('aria-label')||'Buscar');button.setAttribute('aria-controls',input.id);button.innerHTML=ic('search');label.before(button);}
+   const id=input.id,open=!!input.value||document.activeElement===input||openSearch.has(id);
+   button.setAttribute('aria-expanded',String(open));
+ }
+ esqLuego();
+}
+function schedule(){if(!pending)pending=requestAnimationFrame(()=>{pending=0;normalize()})}
+document.addEventListener('click',e=>{const b=e.target.closest('.adm-search-toggle');if(!b)return;const input=document.getElementById(b.getAttribute('aria-controls'));if(!input)return;openSearch.add(input.id);b.setAttribute('aria-expanded','true');input.focus();},true);
+document.addEventListener('keydown',e=>{const i=e.target;if(e.key!=='Escape'||!i.matches('.adm-search-tools input[type="search"]')||i.value)return;const b=i.closest('.adm-search-tools').querySelector('.adm-search-toggle');if(!b)return;openSearch.delete(i.id);b.setAttribute('aria-expanded','false');b.focus();e.preventDefault();e.stopImmediatePropagation();},true);
+document.addEventListener('focusout',e=>{const i=e.target;if(!i.matches?.('.adm-search-tools input[type="search"]')||i.value)return;requestAnimationFrame(()=>{const current=document.getElementById(i.id);if(!current||current.value||document.activeElement===current||current.closest('.adm-search-tools')?.contains(document.activeElement))return;openSearch.delete(i.id);current.closest('.adm-search-tools')?.querySelector('.adm-search-toggle')?.setAttribute('aria-expanded','false');});});
+const hoja=document.querySelector('.hoja');if(hoja)new MutationObserver(schedule).observe(hoja,{childList:true,subtree:true});
+new MutationObserver(schedule).observe(document.documentElement,{attributes:true,attributeFilter:['class','data-vista','data-mod']});
+schedule();
+})();
+</script></body>
 </html>
