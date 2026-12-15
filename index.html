@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.26 · Final Review 26</title>
+<title>Pinar del Río · demo v67.27 · Final Review 27</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -6912,6 +6912,51 @@ html:not(.en-portal) .hoja .vista .adm-surface:not([data-esq]){border-radius:0!i
 @media(max-width:767px){html:not(.en-portal) .hoja :is(.vista,.reg) .herr>.busca{flex-basis:100%!important;order:0}.r26-week-nav{justify-content:flex-start}}
 @media(prefers-reduced-transparency:reduce){html:not(.en-portal).cielo .hoja .vista .adm-surface{background:var(--k-blanco)!important}}
 </style>
+
+<style id="p0-review-27">
+/* Revisión de las 15 capturas: los estilos básicos se aplican sin JS. */
+html:not(.en-portal) .hoja :is(.vista,.reg) .herr:has(>.filtros-w){display:flex;align-items:center;justify-content:flex-start;gap:12px;width:100%;flex-wrap:wrap}
+html:not(.en-portal) .hoja :is(.vista,.reg) .herr:not(:has(>.busca))>.filtros-w{margin-left:auto}
+html:not(.en-portal) .hoja :is(.vista,.reg) .herr>.busca{flex:1 1 360px!important;max-width:none!important;min-width:0;width:auto!important}
+html:not(.en-portal).cielo .hoja :is(.vista,.reg) .herr :is(.busca,.filtros-b){background:rgba(255,255,255,.94)!important;border:1px solid #AABBD3!important;min-height:44px;box-shadow:none!important}
+html:not(.en-portal).cielo .hoja :is(.vista,.reg) .herr :is(.busca,.filtros-b):focus-within{border-color:var(--k-cielo-700)!important}
+@media(hover:hover){html:not(.en-portal).cielo .hoja :is(.vista,.reg) .herr :is(.busca,.filtros-b):hover{border-color:var(--k-cielo-700)!important}}
+@media(min-width:1280px){
+html:not(.en-portal) .hoja>.mod-cab.r25-header{display:flex!important;align-items:center;gap:12px;flex-wrap:nowrap;background:var(--k-gris-150);padding:0 6px 0 0!important;min-width:0}
+html:not(.en-portal).cielo .hoja>.mod-cab.r25-header{background:var(--p0-identity)!important}
+html:not(.en-portal) .hoja>.mod-cab.r25-header .tira{background:transparent!important;box-shadow:none!important;backdrop-filter:none!important}
+html:not(.en-portal) .hoja>.mod-cab.r25-header[data-esq]{border-radius:var(--r26-corners,0)!important}
+html:not(.en-portal) .hoja>.mod-cab.r25-header>.btn{margin:0!important;height:40px;min-height:40px}
+html:not(.en-portal).cielo .hoja>.vista:not(#v-resu)>.vista-cab:not(.r25-cta-moved):has(>.btn){margin:0 0 16px!important;min-height:44px!important}
+html:not(.en-portal).cielo:is([data-vista="fil"],[data-vista="act"],[data-vista="imp"],[data-vista="perm"],[data-vista="cuen"],[data-vista="conf"]) .hoja>.vista>.vista-cab{margin:0 0 16px!important;padding:0!important;align-items:flex-start}
+}
+#cg-cob>.r27-coverage-summary,#cg-cob>.r27-coverage-key{margin:0 0 16px!important;padding:20px 24px!important;box-sizing:border-box;min-width:0}
+#cg-cob>.r27-coverage-summary h3,#cg-cob>.r27-coverage-key h3{font-size:16px;font-weight:600;margin:0 0 12px;color:var(--k-noche)}
+#cg-cob>.r27-coverage-summary .tl-ley,#cg-cob>.r27-coverage-key .tl-ley{display:flex;flex-wrap:wrap;gap:10px 24px!important;margin:0!important;padding:0!important}
+#cg-cob>.r27-coverage-summary .tl-ley>li,#cg-cob>.r27-coverage-key .tl-ley>li{padding:0;border:0;min-width:0}
+#cg-cob>.r27-coverage-summary .tl-ok{margin:0}
+#cg-cob .r27-coverage-help{margin:16px 0 0}
+#v-tur :is(.cov-log,.cov-scale)>summary,#v-tur .r27-coverage-link{display:inline-flex;align-items:center;justify-content:flex-start;gap:8px;min-height:44px;font-size:14px;font-weight:500;padding:0 14px;margin:0;border:1px solid #B7C3D5;border-radius:var(--r-control);background:transparent;color:var(--k-noche);line-height:1.2;box-sizing:border-box}
+#v-tur :is(.cov-log,.cov-scale)>summary::after{transform:rotate(-45deg)!important;width:8px;height:8px;margin:0 3px 0 4px}
+#v-tur :is(.cov-log,.cov-scale)[open]>summary::after{transform:rotate(45deg)!important}
+#v-tur .r27-coverage-link :is(.ic,.k){width:16px;height:16px}
+@media(hover:hover){#v-tur :is(.cov-log,.cov-scale)>summary:hover,#v-tur .r27-coverage-link:hover{background:var(--k-cielo-100);border-radius:0;text-decoration:none}}
+/* Controles cerrados: una superficie propia, más ligera y coherente; la lista abierta no se modifica. */
+:root{--r27-field-bg:#FAFBFC;--r27-field-line:#B9C4D3;--r27-field-hover:#829BBE}
+:is(.hoja,#portal,.ventana,#cajon) :is(.campo,.campo--sel):not(.campo--ghost){background:var(--r27-field-bg);border:1px solid var(--r27-field-line);min-height:48px;box-shadow:none;color:var(--k-noche);font-size:16px;transition:background .15s,border-color .15s,border-radius .15s}
+:is(.hoja,#portal,.ventana,#cajon) .campo-in{font-size:16px;color:var(--k-noche);background:transparent;min-width:0}
+:is(.hoja,#portal,.ventana,#cajon) .campo:has(>.campo-in:only-child){padding:0 14px}
+:is(.hoja,#portal,.ventana,#cajon) .campo>.campo-in:only-child{padding:10px 0;min-height:44px}
+:is(.hoja,#portal,.ventana,#cajon) .selk>.campo--sel{padding:10px 14px;justify-content:space-between;gap:16px;text-align:left;border-radius:var(--r-control)}
+:is(.hoja,#portal,.ventana,#cajon) .selk>.campo--sel :is(.ic,.k){width:16px;height:16px;flex:none;color:var(--k-noche)}
+:is(.hoja,#portal,.ventana,#cajon) .campo-l{font-size:14px;font-weight:500;color:var(--k-noche)}
+@media(hover:hover){:is(.hoja,#portal,.ventana,#cajon) .campo:not(:disabled):not(:has(:disabled)):hover{border-color:var(--r27-field-hover)}:is(.hoja,#portal,.ventana,#cajon) .selk>.campo--sel:not(:disabled):hover{border-radius:0;background:#F4F7FC}}
+:is(.hoja,#portal,.ventana,#cajon) :is(.campo:focus-within,.campo--sel[aria-expanded="true"],.campo:focus-visible){border-color:var(--k-cielo)!important;box-shadow:inset 0 0 0 .5px var(--k-cielo)}
+:is(.hoja,#portal,.ventana,#cajon) .con-error .campo{border-color:var(--pt-peligro-borde)!important}
+:is(.hoja,#portal,.ventana,#cajon) .campo:disabled,:is(.hoja,#portal,.ventana,#cajon) .campo:has(>.campo-in:disabled){background:var(--k-gris-150);color:var(--t-2);cursor:not-allowed}
+@media(max-width:767px){html:not(.en-portal) .hoja :is(.vista,.reg) .herr>.busca{flex-basis:100%!important}#cg-cob>.r27-coverage-summary,#cg-cob>.r27-coverage-key{padding:16px!important}}
+</style>
+
 </head>
 <body>
 <svg class="sprite" aria-hidden="true">
@@ -9362,7 +9407,7 @@ function esquinas() { const v = V.vista, vis = l => Array.from(l instanceof Elem
     if (v === 'resu') G.push([vis($$('#v-resu .resu-p')), 48]);
     if (v === 'ame') G.push([vis($$('#v-ame .am-card')), 48]);
     if (v === 'cuen') G.push([vis($$('#v-cuen .cp-id, #v-cuen .cp-cif > div, #v-cuen .cp-card')), 48]);
-    const vv = $('#v-' + v); if(vv && v!=='resu'){ const panels=vis([...vv.querySelectorAll('.adm-surface')]).filter(e=>!e.parentElement.closest('.adm-surface')); G.push([vis([...$$('.mod-cab .tira'), ...panels]),48]); for(const grid of vv.querySelectorAll('.am-g,.cov-sites,.org-detail-grid,.tl-sec2,.pm-layout')) G.push([vis([...grid.children].filter(e=>e.matches('.adm-surface'))),48]); } if (vv) G.push([vis([...vv.querySelectorAll('.at-l .at-ic')]), 80], [vis([...vv.querySelectorAll('.como-d .at-ic')]), 640]);
+    const vv = $('#v-' + v); if(vv && v!=='resu'){ const panels=vis([...vv.querySelectorAll('.adm-surface')]).filter(e=>!e.parentElement.closest('.adm-surface')); G.push([vis([...$$('.mod-cab:not(.r25-header) .tira, .mod-cab.r25-header'), ...panels]),48]); for(const grid of vv.querySelectorAll('.am-g,.cov-sites,.org-detail-grid,.tl-sec2,.pm-layout')) G.push([vis([...grid.children].filter(e=>e.matches('.adm-surface'))),48]); } if (vv) G.push([vis([...vv.querySelectorAll('.at-l .at-ic')]), 80], [vis([...vv.querySelectorAll('.como-d .at-ic')]), 640]);
   }
   const todos = G.flatMap(x => x[0]);
   $$('[data-esq]').forEach(e => { if (!todos.includes(e)) { e.style.borderRadius = ''; e.style.removeProperty('--r26-corners'); delete e.dataset.esq; } });
@@ -10922,28 +10967,28 @@ function tlDetH(f) { const x = TL[V.tur.tl]; if (!x) return `<p class="tl-ayuda"
     : x.tipo === 'sust' || x.tipo === 'pend' ? `Sustituye a ${opN(a.persona)}${x.tipo === 'sust' && x.sg && x.sg.t.conf ? ` · ${x.sg.t.conf.medio === 'Administración' ? 'confirmó Administración' : `confirmó ${x.sg.t.conf.quien.split(' · ')[0]}`}` : ''}`
     : x.tipo === 'cubre' ? `Mientras ${opN(a.persona).split(' ')[0]} está en ${puestoN(x.tarea.puesto)}` : `${puestoN(a.puesto)} · turno de ${a.ini} a ${a.fin}${x.desdeAyer ? ' (empezó ayer)' : ''}`;
   return tlFicha(x, x.tipo === 'hueco' ? '' : opN(x.quien), que, acc, a.fecha === HOYC && x.tipo === 'titular' && !x.desdeAyer ? `<small class="cob-reg">${reg ? `Registro operativo: inicio ${reg.ini} en el portal${reg.fin ? ` · cierre ${reg.fin}` : ''}` : 'Sin registro operativo en el portal'} · no es registro de asistencia</small>` : ''); }
-function coberturaH() { const f = V.tur.dia || HOYC, inicioSemana=V.tur.semana||HOYC, diasSemana=Array.from({length:7},(_,i)=>masDias(inicioSemana,i)); TL = tlTodos(f); const cuenta = t => TL.filter(x => x.tipo === t).length, huecos = cuenta('hueco'), pend = cuenta('pend'), vacios = cuenta('vacio');
+function coberturaH() { const f = V.tur.dia || HOYC, inicioSemana=V.tur.semana||HOYC, diasSemana=Array.from({length:7},(_,i)=>masDias(inicioSemana,i)); TL = DIAS7.includes(f)?tlTodos(f):[]; const cuenta = t => TL.filter(x => x.tipo === t).length, huecos = cuenta('hueco'), pend = cuenta('pend'), vacios = cuenta('vacio');
   if (V.tur.tl == null || (V.tur.tl >= 0 && !TL[V.tur.tl]) || V.tur.tlDia !== f) { V.tur.tl = TL.findIndex(x => x.tipo === 'hueco'); if (V.tur.tl < 0) V.tur.tl = TL.findIndex(x => x.tipo === 'pend'); V.tur.tlDia = f; }
   const casetas = [...new Set(TL.map(x => x.cs))].sort((a, b) => a === 'norte' ? -1 : b === 'norte' ? 1 : 0);
   const nConf = SERV_REG.filter(n => n.estado === 'Cobertura confirmada').length, nPend = SERV_REG.length - nConf;
   const ref = (t, tx) => `<li><span class="tl-mk tl-mk--${t}" aria-hidden="true"></span>${tx}</li>`;
   const alertas = (huecos ? ref('hueco', plural(huecos, 'tramo sin cobertura', 'tramos sin cobertura')) : '') + (pend ? ref('pend', plural(pend, 'sustitución por confirmar', 'sustituciones por confirmar')) : '') + (vacios ? ref('vacio', plural(vacios, 'período sin turno programado', 'períodos sin turno programado')) : '');
-  return `<section id="cg-cob" aria-labelledby="cg-cob-t"><div class="tl-cab"><div><h2 class="tl-h" id="cg-cob-t">Cobertura de las casetas</h2><p class="tl-d">${cap(['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'][fD(f).getDay()])} ${+f.slice(8)} de ${MESL[+f.slice(5, 7) - 1]}. Los guardas ven el calendario publicado.</p></div><div class="r26-week"><div class="r26-week-nav"><button type="button" class="ico-btn" data-cob-semana="-1" aria-label="Semana anterior">${k('flecha-derecha')}</button><span>${fechaL(inicioSemana)} – ${fechaL(masDias(inicioSemana,6))}</span><button type="button" class="ico-btn" data-cob-semana="1" aria-label="Semana siguiente">${k('flecha-derecha')}</button><button type="button" class="accion cal-hoy-b" data-cob-semana="hoy">Hoy</button></div><div class="pils" role="radiogroup" aria-label="Día">${diasSemana.map(d => `<button type="button" class="pil${d === f ? ' es-actual' : ''}" role="radio" aria-checked="${d === f}" data-cob-dia="${d}">${diaL(d)}</button>`).join('')}</div></div></div>${!DIAS7.includes(f)?'<p class="tl-d r26-no-plan">No hay calendario publicado para esta fecha en los datos del demo.</p>':''}
-      ${alertas ? `<ul class="tl-ley tl-ley--al" aria-label="Por atender">${alertas}</ul>` : '<p class="tl-ok">Todas las horas tienen quien las cubra.</p>'}
-      <ul class="tl-ley cov-legend" aria-label="Estados de los tramos">${['titular','sust','pend','hueco','vacio',...(TL.some(x=>x.tipo==='cubre')?['cubre']:[])].map(t=>ref(t,TL_TIPO[t])).join('')}</ul>
+  return `<section id="cg-cob" aria-labelledby="cg-cob-t"><div class="tl-cab"><div><h2 class="tl-h" id="cg-cob-t">Cobertura de las casetas</h2><p class="tl-d">${cap(['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'][fD(f).getDay()])} ${+f.slice(8)} de ${MESL[+f.slice(5, 7) - 1]}.</p></div><div class="r26-week"><div class="r26-week-nav"><button type="button" class="ico-btn" data-cob-semana="-1" aria-label="Semana anterior">${k('flecha-derecha')}</button><span>${fechaL(inicioSemana)} – ${fechaL(masDias(inicioSemana,6))}</span><button type="button" class="ico-btn" data-cob-semana="1" aria-label="Semana siguiente">${k('flecha-derecha')}</button><button type="button" class="accion cal-hoy-b" data-cob-semana="hoy">Hoy</button></div><div class="pils" role="radiogroup" aria-label="Día">${diasSemana.map(d => `<button type="button" class="pil${d === f ? ' es-actual' : ''}" role="radio" aria-checked="${d === f}" data-cob-dia="${d}">${diaL(d)}</button>`).join('')}</div></div></div>${!DIAS7.includes(f)?'<p class="tl-d r26-no-plan">No hay calendario publicado para esta fecha en los datos del demo.</p>':''}
+      ${DIAS7.includes(f)?`<section class="r27-coverage-summary adm-surface adm-summary" aria-label="Resumen de cobertura"><h3>Por atender</h3>${alertas ? `<ul class="tl-ley tl-ley--al">${alertas}</ul>` : '<p class="tl-ok">Sin pendientes de cobertura.</p>'}</section>`:''}
+      <section class="r27-coverage-key adm-surface adm-record" aria-label="Código de color"><h3>Estados de cobertura</h3><ul class="tl-ley cov-legend">${['titular','sust','pend','hueco','vacio',...(TL.some(x=>x.tipo==='cubre')?['cubre']:[])].map(t=>ref(t,TL_TIPO[t])).join('')}</ul></section>
       <details class="cov-scale"><summary>Vista de prueba · cuatro casetas</summary><p class="tl-d">Dos casetas ilustrativas adicionales, sin asignaciones ni operaciones reales.</p><div class="cov-sample-grid"><section class="cov-site cov-example"><header class="cov-site-head"><div><h3>Caseta acceso este</h3><p>Ejemplo · sin turno programado</p></div></header><div class="cov-time"><div class="cov-hours"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div><div class="cov-bar"><span class="cov-seg tl-t--vacio" style="left:0;width:100%"></span></div></div></section><section class="cov-site cov-example"><header class="cov-site-head"><div><h3>Caseta acceso oeste</h3><p>Ejemplo · sin turno programado</p></div></header><div class="cov-time"><div class="cov-hours"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div><div class="cov-bar"><span class="cov-seg tl-t--vacio" style="left:0;width:100%"></span></div></div></section></div></details>
       <div class="cov-sites" aria-label="Cobertura por caseta">
         ${casetas.map(cs=>{const rows=TL.map((x,i)=>({x,i})).filter(o=>o.x.cs===cs).sort((a,b)=>a.x.s0-b.x.s0), trouble=rows.filter(o=>['hueco','pend','vacio'].includes(o.x.tipo)), mins=rows.filter(o=>['titular','sust','cubre'].includes(o.x.tipo)).reduce((n,o)=>n+o.x.e0-o.x.s0,0);const dur=n=>Math.floor(n/60)+' h'+(n%60?' '+n%60+' min':'');return `<section class="cov-site"><header class="cov-site-head"><div><h3>${esc(casetaN(cs))}</h3><p>${dur(mins)} asignadas de 24 h</p></div><span class="cov-state ${trouble.length?'cov-state--attention':''}">${trouble.length?plural(trouble.length,'tramo por revisar','tramos por revisar'):'Sin pendientes'}</span></header><div class="cov-time" aria-hidden="true"><div class="cov-hours"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div><div class="cov-bar">${rows.map(({x})=>`<span class="cov-seg tl-t--${x.tipo}" style="left:${x.s0/14.4}%;width:${(x.e0-x.s0)/14.4}%"></span>`).join('')}</div></div><div class="cov-roster"><h4>Horario del día</h4>${rows.map(({x,i})=>`<button type="button" class="cov-row${V.tur.tl===i?' es-actual':''}" data-tl="${i}" aria-pressed="${V.tur.tl===i}" aria-controls="tl-det"><span class="cov-row-time">${hhmm(x.s0)} – ${hhmm(x.e0)}</span><span class="cov-person"><b>${esc(x.quien?opN(x.quien):TL_TIPO[x.tipo])}</b>${x.quien?`<small>${esc(TL_TIPO[x.tipo])}</small>`:''}</span><span class="tl-mk tl-mk--${x.tipo}" aria-hidden="true"></span><span class="cov-chevron" aria-hidden="true">${ic('arrow')}</span></button>${V.tur.tl===i?`<div class="tl-det cov-detail" id="tl-det" aria-live="polite">${tlDetH(f)}</div>`:''}`).join('')}</div></section>`;}).join('')}
       </div>
       ${V.tur.tl<0?'<div class="tl-det cov-detail" id="tl-det" aria-live="polite" hidden></div>':''}
 
-      <p class="tl-nota">El registro operativo del portal no prueba asistencia ni cobertura, y si falta no demuestra una ausencia. Las horas trabajadas necesitan un mecanismo verificable: aquí no hay y nada genera pagos.</p></section>
+      <details class="cov-log r27-coverage-help"><summary>Información sobre el registro</summary><p class="tl-nota">El registro operativo del portal no prueba asistencia ni cobertura. Las horas trabajadas necesitan un mecanismo verificable; este demo no genera pagos.</p></details></section>
     <div class="tl-sec2 cov-operations">` + secT('cg-serv', 'Servicio contratado', 'Vigilancia Escazú S. A. Su cobertura no pasa a Planilla.',
       `<p class="tl-cnt">${plural(nConf, 'cobertura confirmada', 'coberturas confirmadas')} · ${nPend} por confirmar${nPend ? ' (se confirman desde su tramo)' : ''}</p>
        ${SERV_REG.length ? `<details class="cov-log"><summary>Ver registro de coberturas</summary><ul class="tl-l">${SERV_REG.map(n => `<li><span class="tl-l-f">${diaL(n.fecha)}</span><div><p>${esc(n.txt)}</p><small>${esc(confTx(n.ref))}</small></div><span class="pri ${n.estado === 'Cobertura confirmada' ? 'pri-pub' : 'pri-rev'}">${n.estado === 'Cobertura confirmada' ? 'Confirmada' : 'Por confirmar'}</span></li>`).join('')}</ul></details>` : ''}`)
     + secT('cg-nov', 'Novedades para revisión laboral', 'Solo personal directo. Pasan a Planilla como pendientes; no cambian montos ni horas.',
       (NOV_LAB.length ? `<details class="cov-log"><summary>Ver novedades · ${NOV_LAB.length}</summary><ul class="tl-l">${NOV_LAB.map(n => `<li><span class="tl-l-f">${diaL(n.fecha)}</span><div><p>${esc(n.txt)}</p><small>${esc(opN(n.persona))}</small></div><span class="pri pri-rev">Pendiente</span></li>`).join('')}</ul></details>` : '<p class="tl-vacio">Sin novedades pendientes.</p>')
-      + `<p class="tl-seg"><button type="button" class="accion ver" data-vista="pla">Ver Planilla${ic('arrow')}</button></p>`) + '</div>'; }
+      + `<p class="tl-seg"><button type="button" class="accion ver r27-coverage-link" data-vista="pla">Ver Planilla${ic('arrow')}</button></p>`) + '</div>'; }
 const confTx = ref => { const [rid, i] = (ref || '').split(':'), r = REEMP.find(x => x.id === rid), t = r && r.tramos[+i];
   return t && t.conf ? `Confirmó ${t.conf.quien} · ${t.conf.medio.toLowerCase()} · ${t.conf.cuando.slice(8, 10)}/${t.conf.cuando.slice(5, 7)} ${t.conf.cuando.slice(11)}` : 'La empresa todavía no confirma al sustituto'; };
 
@@ -14113,7 +14158,7 @@ if ($('.estado-rot')) $('.estado-rot').textContent = vol ? ` · escenario de vol
   const vv=hoja.querySelector('.vista:not([hidden])'), portal=html.classList.contains('en-portal');
   const header=[...hoja.querySelectorAll(':scope > .mod-cab')].find(e=>e.offsetWidth>0);
   const escritorio=matchMedia('(min-width:1280px)').matches;
-  if(accion25&&(!escritorio||portal||!vv||!accion25.marca.isConnected||!vv.contains(accion25.marca)||header!==accion25.header||vv.classList.contains('adm-editing')||vv.classList.contains('com-editing')))devolver25();
+  if(accion25&&(!escritorio||portal||!vv||!accion25.marca.isConnected||!vv.contains(accion25.marca)||header!==accion25.header||accion25.header.scrollWidth>accion25.header.clientWidth+2||vv.classList.contains('adm-editing')||vv.classList.contains('com-editing')))devolver25();
   if(portal)return;
   if(vv&&vv.id!=='v-resu'&&!vv.classList.contains('adm-editing')&&!vv.classList.contains('com-editing')){
    for(const el of [...vv.children]){
@@ -14128,13 +14173,13 @@ if ($('.estado-rot')) $('.estado-rot').textContent = vol ? ` · escenario de vol
    }
    if(vv.id==='v-tur'){
     vv.querySelectorAll('#cg-cob > .tl-ley--al,#cg-cob > .tl-ok').forEach(el=>superficie25(el,'adm-summary'));
-    vv.querySelectorAll('#cg-cob > .cov-legend').forEach(el=>superficie25(el,'adm-record'));
+    vv.querySelectorAll('#cg-cob > .cov-legend,#cg-cob > .r27-coverage-key').forEach(el=>superficie25(el,'adm-record'));
    }
    if(escritorio&&header&&!accion25){
-    const cab=vv.querySelector(':scope > .vista-cab'), botones=cab?[...cab.querySelectorAll(':scope > .btn--solido')]:[];
+    const cab=vv.querySelector(':scope > .vista-cab'), botones=cab?[...cab.querySelectorAll(':scope > .btn')]:[];
     if(botones.length===1&&cab.children.length===2){
      const b=botones[0],nav=header.querySelector('nav'),marca=document.createElement('span');marca.hidden=true;marca.className='r25-cta-slot';
-     if(nav&&header.clientWidth>nav.querySelector('ul').scrollWidth+Math.max(b.offsetWidth,180)+24){
+     const items=nav?[...nav.querySelectorAll('ul > li:not([hidden])')]:[];const anchoItems=items.reduce((s,li)=>s+li.getBoundingClientRect().width,0)+Math.max(0,items.length-1)*4;const anchoBoton=Math.max(b.getBoundingClientRect().width,b.textContent.trim().length*8+36,112); if(nav&&header.clientWidth>=anchoItems+anchoBoton+36){
       b.before(marca);header.append(b);header.classList.add('r25-header');cab.classList.add('r25-cta-moved');accion25={b,marca,cab,header};moverInd(false);
      }
     }
