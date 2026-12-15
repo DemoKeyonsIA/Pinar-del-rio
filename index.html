@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.21 · Final Review 21</title>
+<title>Pinar del Río · demo v67.22 · Final Review 22</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -6582,7 +6582,90 @@ html.cielo .mod-cab .secciones button[aria-current]{color:var(--k-noche);font-we
 @media(max-width:767px){.org-detail-grid{grid-template-columns:1fr;gap:28px}.org-detail-actions{border-left:0;padding-left:0}}
 @media(prefers-reduced-motion:reduce){#portal .ac-ctx--rej .ac-ctx-b{transition:none}}
 </style>
-</head>
+
+<style id="p0-review-22">
+/* The icon is an uncontained action, with an accessible 44px hit target. */
+#portal .fr-host-info summary{width:44px;height:44px;background:transparent!important;box-shadow:none!important;border:0!important;border-radius:0!important}
+#portal .fr-host-info summary .k{width:25px;height:25px;transition:transform .15s ease;color:inherit}
+#portal .fr-host-info summary:hover{background:transparent!important;color:var(--k-noche)}
+@media(hover:hover){#portal .fr-host-info summary:hover .k{transform:scale(1.12)}}
+@media(min-width:1024px){
+#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-art{justify-content:center;align-items:center;overflow:visible;padding:12px 0}
+#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-panel{height:max(580px,calc(100dvh - 206px));overflow:hidden}
+#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-art .fr-preview-render{width:min(100%,460px,calc((100dvh - 330px)*.76));max-width:none;margin:auto}
+}
+@media(max-width:1023px){#portal .fr-preview-art{justify-content:center}#portal .fr-preview-art .fr-preview-render{width:min(100%,460px);max-width:none}}
+/* Coverage: quiet timeline, no dashed outlines; shared reading key before the cards. */
+#cg-cob .cov-legend{margin:20px 0 16px;gap:12px 0}
+#cg-cob .cov-sites{margin-top:16px;gap:20px}
+#cg-cob .cov-site{padding:24px;box-shadow:none}
+#cg-cob .cov-time{margin:22px 0}
+#cg-cob .cov-row{padding:10px 4px;gap:10px}
+#cg-cob .cov-person small{font-size:12px}
+#cg-cob .cov-bar .tl-t--pend,#cg-cob .tl-mk--pend{outline:0!important;box-shadow:none!important;background:repeating-linear-gradient(135deg,#ead9a4 0 4px,#f4f4f4 4px 7px)}
+#cg-cob .cov-bar .tl-t--hueco,#cg-cob .tl-mk--hueco{outline:0!important;box-shadow:none!important;background:repeating-linear-gradient(135deg,#e3b3ad 0 4px,#f4f4f4 4px 7px)}
+#cg-cob .cov-bar{overflow:hidden;scrollbar-width:none}
+#cg-cob .cov-bar::-webkit-scrollbar{display:none}
+.cov-scale{margin:0 0 16px}
+.cov-scale summary,.cov-log summary{cursor:pointer;color:var(--k-noche);font-size:14px;list-style:none;display:flex;align-items:center;gap:8px;min-height:40px}
+.cov-scale summary::after,.cov-log summary::after{content:"";width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-left:6px}
+.cov-scale[open] summary::after,.cov-log[open] summary::after{transform:rotate(225deg)}
+.cov-scale summary::-webkit-details-marker,.cov-log summary::-webkit-details-marker{display:none}
+.cov-sample-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:12px 0 20px}
+#cg-cob .cov-example{border-style:dashed}
+.cov-operations{margin-top:32px!important;gap:32px!important}
+.cov-operations .tl-s2{padding:24px;border-top:1px solid var(--l-fina)}
+.cov-operations .tl-d{max-width:55ch}
+.cov-log .tl-l{margin-top:8px}
+#v-tur .tl-sec2--ini{grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:40px;align-items:start}
+#v-tur #cg-eq,#v-tur #cg-plant{padding:24px;border-top:1px solid var(--l-fina)}
+#v-tur .tl-eqs{display:grid;grid-template-columns:1fr;gap:24px;margin-top:24px}
+#v-tur .tl-eq+ .tl-eq{border-top:1px solid var(--l-fina);padding-top:20px}
+#v-tur .tl-plant{max-width:none;margin-top:20px}
+#v-tur .nav-t{margin:0 0 28px}
+.org-detail{max-width:880px;margin-inline:auto}
+.org-detail-grid{display:flex;flex-direction:column;gap:32px}
+.org-detail-head{margin-bottom:28px}
+.org-detail-info h2,.org-detail-actions h2{font-size:20px;font-weight:400;margin:0 0 16px}
+.org-detail-info .pu-dl{margin:0}
+.org-detail-info .pu-dl>div{display:grid;grid-template-columns:minmax(110px,1fr) 2fr;gap:16px}
+.org-detail-actions{border:0;border-top:1px solid var(--l-fina);padding:28px 0 0}
+.org-detail-actions .org-cg:has(#org-ncargo){grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px;margin-top:12px}
+.org-detail-actions .org-cg .campo-l{grid-column:1/-1}
+.org-detail-actions .org-ops{margin-top:24px}
+@media(min-width:1280px){
+html[data-mod="orga"] :is(#v-org,#v-asam,#v-ind)>.vista-cab{min-height:0!important;height:0!important;margin:0!important;position:relative;z-index:2;justify-content:flex-end!important}
+html[data-mod="orga"] :is(#v-org,#v-asam,#v-ind)>.vista-cab>.btn{position:absolute;right:0;top:0}
+html[data-mod="orga"] :is(#v-org,#v-asam,#v-ind)>.subt-w{margin-top:0!important;padding-right:230px;margin-bottom:24px}
+}
+/* Communications: actual in-flow page, not a viewport-fixed modal. */
+#v-com.com-editing>:not(#m-com){display:none!important}
+#v-com #m-com.com-page{display:block!important;position:static!important;transform:none!important;width:100%!important;max-width:1080px!important;max-height:none!important;height:auto!important;margin:0 auto!important;overflow:visible!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+#m-com.com-page .v-cab{position:static!important;padding:0 0 24px!important;background:transparent!important;border-bottom:1px solid var(--l-fina)}
+#m-com.com-page .v-cab h2{font-size:32px;font-weight:400}
+#m-com.com-page .v-cuerpo{max-height:none!important;overflow:visible!important;padding:24px 0!important}
+#m-com.com-page .form-fil{gap:20px 24px}
+#m-com.com-page .form-fil:has(textarea)>div:has(textarea){grid-column:1/-1}
+#m-com.com-page .v-pie{position:static!important;background:transparent!important;border-top:1px solid var(--l-fina);padding:24px 0!important;justify-content:flex-end}
+#m-com.com-page .com-prev{max-width:640px}
+@media(max-width:767px){#v-tur .tl-sec2--ini,.cov-sample-grid{grid-template-columns:1fr}#cg-cob .cov-site{padding:16px}.org-detail-actions .org-cg:has(#org-ncargo){grid-template-columns:1fr}}
+/* Appearance is global to the administration canvas, with a sky exception for Home. */
+html:not(.en-portal):is(.cielo,[data-vista="resu"]) .hoja{position:relative;background:linear-gradient(160deg,var(--k-cielo-300),var(--k-cielo-100) 75%)!important}
+html:not(.en-portal):is(.cielo,[data-vista="resu"]) .hoja>.cielo-f{display:block!important;position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:linear-gradient(180deg,var(--k-cielo-200),var(--k-cielo-100))}
+html:not(.en-portal):is(.cielo,[data-vista="resu"]) .hoja>:is(.vista,.rev,.cola,.reg,.mod-cab,.menu,.riel){position:relative;z-index:1}
+html:not(.en-portal).cielo .hoja>.vista:not([hidden]){background:rgba(244,244,244,.74)!important;border-radius:20px;--t-2:var(--p0-sky-ink);--t-3:var(--p0-sky-ink)}
+html:not(.en-portal):is(.cielo,[data-vista="resu"]) #v-resu{background:transparent!important}
+html:not(.en-portal):is(.cielo,[data-vista="resu"]) .resu-p{background:rgba(244,244,244,.74)!important;border:0;box-shadow:0 2px 8px rgba(16,18,42,.07)}
+html:not(.en-portal):not(.cielo):not([data-vista="resu"]) .hoja{background:var(--k-blanco)!important}
+html:not(.en-portal):not(.cielo):not([data-vista="resu"]) .hoja>.cielo-f{display:none!important}
+html:not(.en-portal):not(.cielo):not([data-vista="resu"]) .hoja>.vista{background:var(--k-blanco)!important}
+@media(min-width:1280px){html:not(.en-portal).cielo .hoja>.vista:not(#v-resu):not([hidden]){margin:12px 12px 20px 12px;min-width:0}}
+html:not(.en-portal).cielo .mod-cab .tira{background:rgba(244,244,244,.74)!important}
+html:not(.en-portal).cielo .mod-cab .tira-ind{background:var(--k-cielo)!important}
+html:not(.en-portal).cielo .mod-cab .secciones button[aria-current]{color:var(--k-noche)}
+@media(hover:hover){html:not(.en-portal).cielo .mod-cab .secciones button:not([aria-current]):hover,html:not(.en-portal).cielo .subt button:not([aria-current]):hover{background:rgba(255,255,255,.72)!important;color:var(--k-noche);border-radius:0}}
+@media(prefers-reduced-motion:reduce){#portal .fr-host-info summary .k{transition:none;transform:none!important}}
+</style></head>
 <body>
 <svg class="sprite" aria-hidden="true">
   <symbol id="i-check" viewBox="0 0 32 32"><g fill="currentColor" stroke="none"><g><path transform="matrix(1,0,0,-1,8.8129,16.8326)" stroke-width="2.5" pathLength="1" stroke-linecap="square" stroke-linejoin="round" fill="none" stroke="currentColor" d="M0 0L4.637 -4.637L13.714 5.796"/></g></g></symbol>
@@ -7371,6 +7454,7 @@ function abrir(m, desde) {
 // v67.13 · Ventana larga que se vuelve a pintar: conserva el punto del desplazamiento
 function pintaV(m, html) { const c = m.querySelector('.v-cuerpo'), y = c ? c.scrollTop : 0; m.innerHTML = html; const d = m.querySelector('.v-cuerpo'); if (d && y) d.scrollTop = y; }
 function cerrar(m) {
+  if(m&&m.classList.contains('com-page')){const v=$('#v-com');m.classList.remove('com-page');m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');if(m._home){m._home.replaceWith(m);m._home=null;}v.classList.remove('com-editing');GC=null;pintarCom();return;}
   m.classList.remove('abierta'); if (m.dataset.li) { m.classList.remove('ancha', 'li-ancha'); delete m.dataset.li; }
   if (!$$('.ventana.abierta').length && !$('#cajon.abierta')) velo.classList.remove('abierta');
   if (m.dataset.vuelta) { delete m.dataset.vuelta; if (!$('.ventana.abierta')) $('#cajon').classList.remove('atras'); const b = $('#cajon .cj-cab button'); if (b) enfocar(b); return; }
@@ -7509,7 +7593,7 @@ function moverInd(anim) {
   if (!anim) { void i.offsetWidth; i.style.transition = ''; }
 }
 document.fonts.ready.then(() => moverInd(false)); addEventListener('resize', () => moverInd(false));
-function irVista(v) { if (!verV(v)) v = 'resu'; // v65: una ruta sin permiso no se abre (en producción la rechaza el servidor)
+function irVista(v) { if (!verV(v)) v = 'resu'; if($('#m-com')?.classList.contains('com-page')&&v!=='com'){if(!confirm('¿Salir de la edición sin guardar los cambios?'))return;cerrar($('#m-com'));} // v65: una ruta sin permiso no se abre (en producción la rechaza el servidor)
   const previa = V.vista; (V.scr = V.scr || {})[previa] = scrollY; if (['cuen', 'conf'].includes(v) && !['cuen', 'conf'].includes(previa)) V.volverA = previa; V.vista = v; document.documentElement.dataset.vista = v; cerrarFlotantes(); menuM(false); $('#miga-actual').textContent = NOMBRE_V[v];
   $$('#sub-teso li').forEach(li => { const a = li.dataset.vista === v; li.classList.toggle('es-actual', a); if (a) li.setAttribute('aria-current', 'page'); else li.removeAttribute('aria-current'); });
   $$('.secciones [data-vista]').forEach(b => { if (b.dataset.vista === v) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
@@ -7672,6 +7756,7 @@ const pesoL = b => b >= 1048576 ? `${(b / 1048576).toFixed(1).replace('.', ',')}
 const ADJT = { pdf: 'PDF', video: 'Video', imagen: 'Imagen' };
 const adjFila = (a, i, quitar, abrirId) => `<li class="adj-f">${ic('file')}<div class="adj-tx"><p>${esc(a.nom)}</p><small>${ADJT[a.tipo]} · ${pesoL(a.peso)}</small></div>${quitar ? `<button type="button" class="accion adj-q" data-adj-quitar="${i}" aria-label="Quitar ${esc(a.nom)}">Quitar</button>` : `<button type="button" class="accion ver" data-adj-abrir="${abrirId}:${i}">${a.tipo === 'video' ? 'Reproducir' : 'Abrir'}${ic('arrow')}</button>`}</li>`;
 function pintarCom() {
+  if($('#m-com')?.classList.contains('com-page'))return;
   const S = V.com, pub = COM.filter(c => c.est === 'pub'), prog = COM.filter(c => c.est === 'prog').sort((a, b) => a.fecha.localeCompare(b.fecha)), borr = COM.filter(c => c.est === 'borr');
   const archivados = COM.filter(c => c.est === 'arch').length;
   let l = COM.filter(c => (S.est === 'todos' ? c.est !== 'arch' : c.est === S.est) && (S.cat === 'todas' || c.cat === S.cat));
@@ -7721,7 +7806,9 @@ function abrirCom(modo, id, desde) {
   const c = id ? COM.find(x => x.id === id) : null;
   GC = { modo, id, err: {}, prev: false, v: c ? { tit: c.tit, res: c.res, cont: c.cont, cat: c.cat, est: c.est, autor: c.autor, fecha: c.fecha, hora: c.hora, portada: c.portada, adj: c.adj.slice(), aud: c.aud } : { tit: '', res: '', cont: '', cat: 'comunicado', est: 'borr', autor: AUTORES[0], fecha: '', hora: '08:00', portada: null, adj: [], aud: 'com' } };
   GC.adjErr = '';
-  pintarFormCom(); abrir($('#m-com'), desde);
+  if(V.vista!=='com'){irVista('com');}
+  const m=$('#m-com'), vcom=$('#v-com'); if(!m.classList.contains('com-page')){m._home=document.createComment('com-editor-home');m.before(m._home);m.classList.add('com-page');m.removeAttribute('aria-modal');m.setAttribute('role','region');vcom.append(m);vcom.classList.add('com-editing');}
+  cerrarFlotantes(); pintarFormCom(); window.scrollTo(0,0); const h=m.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}
 }
 function leerCom() { ['tit', 'res', 'cont', 'fecha', 'hora'].forEach(c => { const x = $('#fc-' + c); if (x) GC.v[c] = x.value; }); ['cat', 'est', 'autor'].forEach(c => { GC.v[c] = $('#fc-' + c).dataset.valor; }); }
 function pintarFormCom() {
@@ -8659,8 +8746,8 @@ function orgIncOk() { if (!tiene('org.gestionar')) { avisoNo(); return; } const 
     ORG_LOG.unshift({ t: `${nomU(u)} se incorpora: ${cargo}`, quien: yoNom(), f: HOYC }); syncJunta(); permGuardar(); cerrar($('#m-conf2')); registrar(`Junta Directiva · ${nomU(u)} se incorpora (${cargo})`, true); pintarOrg(); aviso(`${nomU(u)} se incorpora a la Junta · sin permisos hasta que se los concedan`); };
   if (n0) orgConfFin(n0, `Sustituir a ${nomU(n0.u)}`, fin); else fin(); }
 function orgGestionar(id, desde) { if (!tiene('org.gestionar')) { avisoNo(); return; } const n = NOMBRAMIENTOS.find(x => x.id === id), m = $('#v-org'); if(!n)return;
-  m.innerHTML = `<div class="org-detail"><button type="button" class="accion org-back" data-org-back>${k('flecha-izquierda')} Volver a Junta Directiva</button><header class="org-detail-head"><p class="ubic">Nombramiento</p><h1 tabindex="-1">${esc(nomU(n.u))}</h1></header><div class="org-detail-grid"><div><dl class="pu-dl"><div><dt>Cargo</dt><dd>${esc(cargoN(n))}</dd></div><div><dt>Vigencia</dt><dd>${vigN(n)}</dd></div><div><dt>Designación</dt><dd>${esc(n.por || '—')}</dd></div></dl><section class="org-perm"><h3>Permisos que dependen del cargo</h3>${orgPermH(permDep(n))}</section>
-    </div><section class="org-detail-actions"><h2>Gestionar nombramiento</h2><div class="org-cg"><span class="campo-l" id="org-ncargo-t">Cambiar de cargo</span>${selK('org-ncargo', CARGOS_ORG[CTX.res].map(c => [c, c]), n.cargo)}<button type="button" class="btn btn--contorno btn--sm" data-org-cargo="${n.id}">Cambiar</button></div>
+  m.innerHTML = `<div class="org-detail"><button type="button" class="accion org-back" data-org-back>${k('flecha-izquierda')} Volver a Junta Directiva</button><header class="org-detail-head"><p class="ubic">Nombramiento</p><h1 tabindex="-1">${esc(nomU(n.u))}</h1></header><div class="org-detail-grid"><section class="org-detail-info"><h2>Información del nombramiento</h2><dl class="pu-dl"><div><dt>Cargo</dt><dd>${esc(cargoN(n))}</dd></div><div><dt>Vigencia</dt><dd>${vigN(n)}</dd></div><div><dt>Designación</dt><dd>${esc(n.por || '—')}</dd></div></dl><section class="org-perm"><h3>Permisos que dependen del cargo</h3>${orgPermH(permDep(n))}</section>
+    </section><section class="org-detail-actions"><h2>Gestionar nombramiento</h2><div class="org-cg"><span class="campo-l" id="org-ncargo-t">Cambiar de cargo</span>${selK('org-ncargo', CARGOS_ORG[CTX.res].map(c => [c, c]), n.cargo)}<button type="button" class="btn btn--contorno btn--sm" data-org-cargo="${n.id}">Cambiar</button></div>
     <ul class="cfg-l org-ops"><li><div><p class="perf-v">Sustituir</p><p class="inc-v2">Otra persona asume el cargo por el resto del período.</p></div><button type="button" class="accion" data-org-sust="${n.id}">Sustituir${ic('arrow')}</button></li><li><div><p class="perf-v">Finalizar el nombramiento</p><p class="inc-v2">Revisa qué permisos dependen del cargo antes de confirmar.</p></div><button type="button" class="accion" data-org-fin="${n.id}">Finalizar${ic('arrow')}</button></li></ul></section></div></div>`;
   window.scrollTo(0,0); enfocar(m.querySelector("h1")); }
 function orgFinalizar(n, motivo) { const i = IDENTIDADES.find(x => x.id === n.u), dep = permDep(n);
@@ -9516,7 +9603,7 @@ function irPersp(p, tab) { const u = CTX.u, P = perspectivas(u, CTX.res); cerrar
   else { CTX.rol = relAdm(u, CTX.res); V.cuen.rol = { adm: 'adm', junta: 'junta', cont: 'cont', emp: 'emp' }[CTX.rol] || 'junta'; aplicarCtx(); if (!$('#portal').hidden) salirPortal(); }
   sesGuardar(); enfocar(p === 'adm' ? $('#v-resu h1') : $('#portal h1')); return true; }
 document.addEventListener('click', e => { const x = e.target.closest && e.target.closest('[data-persp]'); if (!x) return; e.preventDefault(); e.stopPropagation(); irPersp(x.dataset.persp); }, true);
-function abrirPortal(vista, tab) { const p = $('#portal'); POR.vista = vista; if (tab) POR.tab = tab; cerrarFlotantes(); menuM(false);
+function abrirPortal(vista, tab) { if($('#m-com')?.classList.contains('com-page'))cerrar($('#m-com')); const p = $('#portal'); POR.vista = vista; if (tab) POR.tab = tab; cerrarFlotantes(); menuM(false);
   p.hidden = false; document.documentElement.classList.add('en-portal'); pintarPortal(); p.scrollTop = 0;
   if (vista !== 'seg') fijarDir(vista === 'ci' ? '#configuracion-inicial' : vista === 'acceso' ? '#acceso' : vista === 'portada' ? '#portada' : vista === 'junta' ? '#junta' + (POR.jd.tab === 'resumen' ? '' : '/' + POR.jd.tab + (POR.jd.pant === 'det' && POR.jd.id ? '/' + POR.jd.id : '')) : '#condomino' + (POR.tab === 'resumen' ? '' : '/' + POR.tab)); }
 function salirPortal() { $('#portal').hidden = true; POR.vista = null; document.documentElement.classList.remove('en-portal'); fijarDir('#inicio'); irVista('resu'); enfocar($('#b-perfil')); }
@@ -10588,17 +10675,19 @@ function coberturaH() { const f = V.tur.dia || HOYC; TL = tlTodos(f); const cuen
   const alertas = (huecos ? ref('hueco', plural(huecos, 'tramo sin cobertura', 'tramos sin cobertura')) : '') + (pend ? ref('pend', plural(pend, 'sustitución por confirmar', 'sustituciones por confirmar')) : '') + (vacios ? ref('vacio', plural(vacios, 'período sin turno programado', 'períodos sin turno programado')) : '');
   return `<section id="cg-cob" aria-labelledby="cg-cob-t"><div class="tl-cab"><div><h2 class="tl-h" id="cg-cob-t">Cobertura de las casetas</h2><p class="tl-d">${cap(['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'][fD(f).getDay()])} ${+f.slice(8)} de ${MESL[+f.slice(5, 7) - 1]}. Los guardas ven el calendario publicado.</p></div><div class="pils" role="radiogroup" aria-label="Día">${DIAS7.map(d => `<button type="button" class="pil${d === f ? ' es-actual' : ''}" role="radio" aria-checked="${d === f}" data-cob-dia="${d}">${diaL(d)}</button>`).join('')}</div></div>
       ${alertas ? `<ul class="tl-ley tl-ley--al" aria-label="Por atender">${alertas}</ul>` : '<p class="tl-ok">Todas las horas tienen quien las cubra.</p>'}
+      <ul class="tl-ley cov-legend" aria-label="Estados de los tramos">${['titular','sust','pend','hueco','vacio',...(TL.some(x=>x.tipo==='cubre')?['cubre']:[])].map(t=>ref(t,TL_TIPO[t])).join('')}</ul>
+      <details class="cov-scale"><summary>Vista de prueba · cuatro casetas</summary><p class="tl-d">Dos casetas ilustrativas adicionales, sin asignaciones ni operaciones reales.</p><div class="cov-sample-grid"><section class="cov-site cov-example"><header class="cov-site-head"><div><h3>Caseta acceso este</h3><p>Ejemplo · sin turno programado</p></div></header><div class="cov-time"><div class="cov-hours"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div><div class="cov-bar"><span class="cov-seg tl-t--vacio" style="left:0;width:100%"></span></div></div></section><section class="cov-site cov-example"><header class="cov-site-head"><div><h3>Caseta acceso oeste</h3><p>Ejemplo · sin turno programado</p></div></header><div class="cov-time"><div class="cov-hours"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div><div class="cov-bar"><span class="cov-seg tl-t--vacio" style="left:0;width:100%"></span></div></div></section></div></details>
       <div class="cov-sites" aria-label="Cobertura por caseta">
         ${casetas.map(cs=>{const rows=TL.map((x,i)=>({x,i})).filter(o=>o.x.cs===cs).sort((a,b)=>a.x.s0-b.x.s0), trouble=rows.filter(o=>['hueco','pend','vacio'].includes(o.x.tipo)), mins=rows.filter(o=>['titular','sust','cubre'].includes(o.x.tipo)).reduce((n,o)=>n+o.x.e0-o.x.s0,0);const dur=n=>Math.floor(n/60)+' h'+(n%60?' '+n%60+' min':'');return `<section class="cov-site"><header class="cov-site-head"><div><h3>${esc(casetaN(cs))}</h3><p>${dur(mins)} asignadas de 24 h</p></div><span class="cov-state ${trouble.length?'cov-state--attention':''}">${trouble.length?plural(trouble.length,'tramo por revisar','tramos por revisar'):'Sin pendientes'}</span></header><div class="cov-time" aria-hidden="true"><div class="cov-hours"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div><div class="cov-bar">${rows.map(({x})=>`<span class="cov-seg tl-t--${x.tipo}" style="left:${x.s0/14.4}%;width:${(x.e0-x.s0)/14.4}%"></span>`).join('')}</div></div><div class="cov-roster"><h4>Horario del día</h4>${rows.map(({x,i})=>`<button type="button" class="cov-row${V.tur.tl===i?' es-actual':''}" data-tl="${i}" aria-pressed="${V.tur.tl===i}" aria-controls="tl-det"><span class="cov-row-time">${hhmm(x.s0)} – ${hhmm(x.e0)}</span><span class="cov-person"><b>${esc(x.quien?opN(x.quien):TL_TIPO[x.tipo])}</b>${x.quien?`<small>${esc(TL_TIPO[x.tipo])}</small>`:''}</span><span class="tl-mk tl-mk--${x.tipo}" aria-hidden="true"></span><span class="cov-chevron" aria-hidden="true">${ic('arrow')}</span></button>${V.tur.tl===i?`<div class="tl-det cov-detail" id="tl-det" aria-live="polite">${tlDetH(f)}</div>`:''}`).join('')}</div></section>`;}).join('')}
       </div>
       ${V.tur.tl<0?'<div class="tl-det cov-detail" id="tl-det" aria-live="polite" hidden></div>':''}
-      <ul class="tl-ley cov-legend" aria-label="Estados de los tramos">${['titular','sust','pend','hueco','vacio',...(TL.some(x=>x.tipo==='cubre')?['cubre']:[])].map(t=>ref(t,TL_TIPO[t])).join('')}</ul>
+
       <p class="tl-nota">El registro operativo del portal no prueba asistencia ni cobertura, y si falta no demuestra una ausencia. Las horas trabajadas necesitan un mecanismo verificable: aquí no hay y nada genera pagos.</p></section>
-    <div class="tl-sec2">` + secT('cg-serv', 'Servicio contratado', 'Vigilancia Escazú S. A. Su cobertura no pasa a Planilla.',
+    <div class="tl-sec2 cov-operations">` + secT('cg-serv', 'Servicio contratado', 'Vigilancia Escazú S. A. Su cobertura no pasa a Planilla.',
       `<p class="tl-cnt">${plural(nConf, 'cobertura confirmada', 'coberturas confirmadas')} · ${nPend} por confirmar${nPend ? ' (se confirman desde su tramo)' : ''}</p>
-       ${SERV_REG.length ? `<ul class="tl-l">${SERV_REG.map(n => `<li><span class="tl-l-f">${diaL(n.fecha)}</span><div><p>${esc(n.txt)}</p><small>${esc(confTx(n.ref))}</small></div><span class="pri ${n.estado === 'Cobertura confirmada' ? 'pri-pub' : 'pri-rev'}">${n.estado === 'Cobertura confirmada' ? 'Confirmada' : 'Por confirmar'}</span></li>`).join('')}</ul>` : ''}`)
+       ${SERV_REG.length ? `<details class="cov-log"><summary>Ver registro de coberturas</summary><ul class="tl-l">${SERV_REG.map(n => `<li><span class="tl-l-f">${diaL(n.fecha)}</span><div><p>${esc(n.txt)}</p><small>${esc(confTx(n.ref))}</small></div><span class="pri ${n.estado === 'Cobertura confirmada' ? 'pri-pub' : 'pri-rev'}">${n.estado === 'Cobertura confirmada' ? 'Confirmada' : 'Por confirmar'}</span></li>`).join('')}</ul></details>` : ''}`)
     + secT('cg-nov', 'Novedades para revisión laboral', 'Solo personal directo. Pasan a Planilla como pendientes; no cambian montos ni horas.',
-      (NOV_LAB.length ? `<ul class="tl-l">${NOV_LAB.map(n => `<li><span class="tl-l-f">${diaL(n.fecha)}</span><div><p>${esc(n.txt)}</p><small>${esc(opN(n.persona))}</small></div><span class="pri pri-rev">Pendiente</span></li>`).join('')}</ul>` : '<p class="tl-vacio">Sin novedades pendientes.</p>')
+      (NOV_LAB.length ? `<details class="cov-log"><summary>Ver novedades · ${NOV_LAB.length}</summary><ul class="tl-l">${NOV_LAB.map(n => `<li><span class="tl-l-f">${diaL(n.fecha)}</span><div><p>${esc(n.txt)}</p><small>${esc(opN(n.persona))}</small></div><span class="pri pri-rev">Pendiente</span></li>`).join('')}</ul></details>` : '<p class="tl-vacio">Sin novedades pendientes.</p>')
       + `<p class="tl-seg"><button type="button" class="accion ver" data-vista="pla">Ver Planilla${ic('arrow')}</button></p>`) + '</div>'; }
 const confTx = ref => { const [rid, i] = (ref || '').split(':'), r = REEMP.find(x => x.id === rid), t = r && r.tramos[+i];
   return t && t.conf ? `Confirmó ${t.conf.quien} · ${t.conf.medio.toLowerCase()} · ${t.conf.cuando.slice(8, 10)}/${t.conf.cuando.slice(5, 7)} ${t.conf.cuando.slice(11)}` : 'La empresa todavía no confirma al sustituto'; };
@@ -12677,7 +12766,7 @@ const CREAR_MOD = { imp: ['importar'], resu: ['recibo', 'comunicado', 'incidenci
 const TXT = { es: {
   fondo_t: 'Fondo de la interfaz', fondo_d: 'Keyons define la identidad; usted elige cómo trabaja. El contraste del texto es el mismo en las dos opciones.',
   cielos_t: 'Cielo', cielos_d: 'Predeterminada. La expresión Cielo de Keyons, con superficies legibles.',
-  liso_t: 'Blanco', liso_d: 'Fondo Blanco Keyons, con los componentes y acentos de la marca.',
+  liso_t: 'Blanco', liso_d: 'Fondo Blanco Keyons en Administración. Inicio conserva el cielo de la marca.',
   anim_t: 'Animaciones', anim_d: 'Elija cómo se mueven los elementos de la interfaz.',
   anim_sis: 'Según el dispositivo', anim_sis_d: 'Sigue la preferencia de movimiento de su sistema operativo.',
   anim_red: 'Reducidas', anim_red_d: 'Reduce el movimiento sin quitar información ni las confirmaciones que necesita ver.',
