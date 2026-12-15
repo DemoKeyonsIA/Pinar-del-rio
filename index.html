@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.25 · Final Review 25</title>
+<title>Pinar del Río · demo v67.26 · Final Review 26</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -6884,6 +6884,34 @@ html:not(.en-portal) .hoja>.vista>.vista-cab.r25-cta-moved{display:none!importan
 @media(prefers-reduced-transparency:reduce){html:not(.en-portal).cielo .hoja .vista .adm-surface{background:var(--k-blanco)!important}}
 </style>
 
+
+<style id="p0-review-26">
+/* R26: las reglas básicas no dependen de MutationObserver ni de clases añadidas por JS. */
+html:not(.en-portal) .hoja :is(.vista,.reg) .herr:has(>.busca){display:flex;gap:12px;justify-content:flex-start;align-items:center;width:100%;flex-wrap:wrap}
+html:not(.en-portal) .hoja :is(.vista,.reg) .herr>.busca{display:flex!important;flex:1 1 320px!important;max-width:none!important;width:auto!important;margin:0!important;min-width:0}
+html:not(.en-portal) .hoja :is(.vista,.reg) .herr>.filtros-w{flex:0 0 auto}
+html:not(.en-portal) .hoja :is(.vista,.reg) .herr>.n-res{flex:0 0 auto;margin-left:0!important}
+html:not(.en-portal).cielo .hoja>.vista:not(#v-resu)>:is(.cifras,.tur-res,.vac-res,#flujo-cif),
+html:not(.en-portal).cielo .hoja #cg-cob>:is(.tl-ley--al,.tl-ok){background:var(--p0-identity)!important;padding:24px 28px!important;margin:0 0 16px!important;border:0!important;box-shadow:0 2px 8px rgba(16,18,42,.07)}
+html:not(.en-portal).cielo .hoja>.vista:not(#v-resu)>:is(.adm-list-panel,.ft,.inc-lista,.cfg-g,.ind-g,.curva,.como,.tar-niv,.vac-cal,.r25-calendar,#flujo-cuerpo,.vacio-v,.org-tw),
+html:not(.en-portal).cielo .hoja .vista :is(.cov-site,.cp-card,.org-detail-info,.org-detail-actions,.tl-s2,.am-card){background:var(--p0-content)!important}
+html:not(.en-portal).cielo .hoja .vista .adm-surface.adm-summary{background:var(--p0-identity)!important}
+html:not(.en-portal).cielo .hoja .vista .adm-surface.adm-record{background:var(--p0-content)!important}
+html:not(.en-portal) .hoja .vista :is(.adm-surface,.cov-site)[data-esq]{border-radius:var(--r26-corners,0)!important}
+html:not(.en-portal) .hoja .vista .adm-surface:not([data-esq]){border-radius:0!important}
+.em-n,.em-n:hover,.em-n:active,.em-911,.em-911:hover{text-decoration:none!important}
+.em .em-n{border:0!important;background:transparent!important;box-shadow:none!important}
+.r26-week{display:grid;gap:12px;min-width:0}
+.r26-week-nav{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:12px}
+.r26-week-nav>span{font-size:14px;font-weight:600}
+.r26-week-nav>[data-cob-semana="-1"] .k{transform:rotate(180deg)}
+.r26-week .pils{flex-wrap:wrap}
+.r26-no-plan{margin:0 0 16px}
+#cg-cob>.cov-legend{margin:0 0 16px!important}
+#cg-cob .cov-site{overflow:visible;min-height:0}
+@media(max-width:767px){html:not(.en-portal) .hoja :is(.vista,.reg) .herr>.busca{flex-basis:100%!important;order:0}.r26-week-nav{justify-content:flex-start}}
+@media(prefers-reduced-transparency:reduce){html:not(.en-portal).cielo .hoja .vista .adm-surface{background:var(--k-blanco)!important}}
+</style>
 </head>
 <body>
 <svg class="sprite" aria-hidden="true">
@@ -9322,10 +9350,10 @@ function esquinasGrupo(els, gap = 48) { const Rc = els.map(e => e.getBoundingCli
       if (solX && b.bottom <= a.top + 2 && a.top - b.bottom < gap) lado.t = 1; if (solX && b.top >= a.bottom - 2 && b.top - a.bottom < gap) lado.b = 1;
       if (solY && b.right <= a.left + 2 && a.left - b.right < gap) lado.l = 1; if (solY && b.left >= a.right - 2 && b.left - a.right < gap) lado.r = 1; });
     const corto = Math.min(a.width, a.height), rad = corto < 24 ? 'var(--r-micro)' : corto < 48 ? 'var(--r-chico)' : corto <= 64 ? 'var(--r-control)' : corto <= 200 ? 'var(--r-component)' : 'var(--r-card)', c = (p, q) => (lado[p] || lado[q]) ? rad : '0';
-    e.style.borderRadius = `${c('t', 'l')} ${c('t', 'r')} ${c('b', 'r')} ${c('b', 'l')}`; e.dataset.esq = '1'; }); }
+    const radios = `${c('t', 'l')} ${c('t', 'r')} ${c('b', 'r')} ${c('b', 'l')}`; e.style.borderRadius = radios; e.style.setProperty('--r26-corners',radios); e.dataset.esq = '1'; }); }
 // Grupos de cada pantalla: paneles (vecinos a menos de 48 px) y listas de casillas de ícono (vecinas a menos de 64 px)
-function esquinas() { const v = V.vista, vis = l => l.filter(e => e && e.offsetWidth), G = [], P = $('#portal'); convPag();
-  G.push([vis($('.vista:not([hidden]) .herr > .busca, .vista:not([hidden]) .herr > .filtros-w > .filtros-b')), 24]);
+function esquinas() { const v = V.vista, vis = l => Array.from(l instanceof Element ? [l] : l || []).filter(e => e && e.offsetWidth), G = [], P = $('#portal'); convPag();
+  G.push([vis($$('.vista:not([hidden]) .herr > .busca, .vista:not([hidden]) .herr > .filtros-w > .filtros-b')), 24]);
   if (P && !P.hidden) { G.push([vis($$('#portal .pt-top, #portal .pt-car, #portal .pt-card')), 48], [vis($$('#portal .pt-ini > .pt-p')), 48], [vis($$('#portal .at-ic')), 80], [vis($$('#portal .msj-l .msj-ic')), 120], [vis($$('#portal .am-c')), 32], [vis($$('#portal .ac-ctx--rej .ac-ctx-b')), 32], [vis($$('#portal .pg > .pg-rep, #portal .pg > .pg-res')), 48], [vis($$('#portal .pg-medio')), 48], [vis($$('#portal .sl2-tipo')), 32],
     [vis($$('#portal .cm-it-i')), 160], [vis($$('#portal .cv-g > li:not([hidden]) .cv-c')), 32],
     [vis($$('#portal .pt-form .campo, #portal .pt-form .pg-adj, #portal .pt-form .sel-w > .campo')), 48]); }
@@ -9334,10 +9362,10 @@ function esquinas() { const v = V.vista, vis = l => l.filter(e => e && e.offsetW
     if (v === 'resu') G.push([vis($$('#v-resu .resu-p')), 48]);
     if (v === 'ame') G.push([vis($$('#v-ame .am-card')), 48]);
     if (v === 'cuen') G.push([vis($$('#v-cuen .cp-id, #v-cuen .cp-cif > div, #v-cuen .cp-card')), 48]);
-    const vv = $('#v-' + v); if(vv && v!=='resu'){ const panels=vis([...vv.querySelectorAll('.adm-surface')]).filter(e=>!e.parentElement.closest('.adm-surface')); G.push([vis([...$('.mod-cab .tira'), ...panels]),48]); for(const grid of vv.querySelectorAll('.am-g,.cov-sites,.org-detail-grid,.tl-sec2,.pm-layout')) G.push([vis([...grid.children].filter(e=>e.matches('.adm-surface'))),48]); } if (vv) G.push([vis([...vv.querySelectorAll('.at-l .at-ic')]), 80], [vis([...vv.querySelectorAll('.como-d .at-ic')]), 640]);
+    const vv = $('#v-' + v); if(vv && v!=='resu'){ const panels=vis([...vv.querySelectorAll('.adm-surface')]).filter(e=>!e.parentElement.closest('.adm-surface')); G.push([vis([...$$('.mod-cab .tira'), ...panels]),48]); for(const grid of vv.querySelectorAll('.am-g,.cov-sites,.org-detail-grid,.tl-sec2,.pm-layout')) G.push([vis([...grid.children].filter(e=>e.matches('.adm-surface'))),48]); } if (vv) G.push([vis([...vv.querySelectorAll('.at-l .at-ic')]), 80], [vis([...vv.querySelectorAll('.como-d .at-ic')]), 640]);
   }
   const todos = G.flatMap(x => x[0]);
-  $$('[data-esq]').forEach(e => { if (!todos.includes(e)) { e.style.borderRadius = ''; delete e.dataset.esq; } });
+  $$('[data-esq]').forEach(e => { if (!todos.includes(e)) { e.style.borderRadius = ''; e.style.removeProperty('--r26-corners'); delete e.dataset.esq; } });
   G.forEach(([els, gap]) => { if (els.length) esquinasGrupo(els, gap); }); }
 let ESQ_P = 0; const esqLuego = () => { cancelAnimationFrame(ESQ_P); ESQ_P = requestAnimationFrame(esquinas); };
 new ResizeObserver(esqLuego).observe(document.body); addEventListener('resize', esqLuego); document.fonts.ready.then(esqLuego);
@@ -10795,7 +10823,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') { const m = 
 const DIAS7 = [...Array(7)].map((_, i) => masDias(HOYC, i));
 const aMin = h => +h.slice(0, 2) * 60 + +h.slice(3);
 const durH = (ini, fin) => { let d = aMin(fin) - aMin(ini); if (d <= 0) d += 1440; return d / 60; };
-const tramo = a => { const b = DIAS7.indexOf(a.fecha) * 1440 + aMin(a.ini); return [b, b + durH(a.ini, a.fin) * 60]; }; // minutos desde hoy 00:00; atraviesa la medianoche
+const tramo = a => { const b = Math.round((Date.parse(a.fecha)-Date.parse(HOYC))/86400000) * 1440 + aMin(a.ini); return [b, b + durH(a.ini, a.fin) * 60]; }; // minutos desde hoy 00:00; atraviesa la medianoche
 const choca = (x, y) => x[0] < y[1] && y[0] < x[1];
 const diaL = f => f === HOYC ? 'Hoy' : `${['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'][fD(f).getDay()]} ${+f.slice(8)}`;
 const puestoN = p => p.startsWith('caseta:') ? casetaN(p.slice(7)) : { mantenimiento: 'Mantenimiento', limpieza: 'Limpieza' }[p.slice(6)] || p;
@@ -10804,7 +10832,7 @@ const PLANTILLAS = [['06:00', '18:00', 'Diurno 12 h'], ['18:00', '06:00', 'Noctu
 const lenA = a => durH(a.ini, a.fin) * 60;
 const relM = (a, h, fin) => { let d = (aMin(h) - aMin(a.ini) + 1440) % 1440; if (fin && d === 0) d = lenA(a); return d; };
 const hM = (a, m) => { const t = (aMin(a.ini) + m) % 1440; return `${String(Math.floor(t / 60)).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`; };
-const hAbs = m => { const d = DIAS7[Math.floor(m / 1440)], t = ((m % 1440) + 1440) % 1440; return `${d ? diaL(d) : ''} ${String(Math.floor(t / 60)).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`.trim(); };
+const hAbs = m => { const d = masDias(HOYC,Math.floor(m / 1440)), t = ((m % 1440) + 1440) % 1440; return `${d ? diaL(d) : ''} ${String(Math.floor(t / 60)).padStart(2, '0')}:${String(t % 60).padStart(2, '0')}`.trim(); };
 // Equipos: agrupaciones configurables de personal; pueden incluir varias casetas («Turnos de su equipo»)
 const EQ_SEG = [
   { id: 'EQ-D', nom: 'Equipo diurno', casetas: ['norte', 'sur'], personas: ['E01', 'X01'] },
@@ -10867,7 +10895,7 @@ const segTx = (a, sg) => `<li><span class="cob-seg-h">${hM(a, sg.s)}–${hM(a, s
 // lo pendiente de confirmar (borde punteado y texto) y lo que queda sin cobertura (rayado y texto). El detalle y las acciones aparecen debajo.
 let TL = [];
 const TL_TIPO = { titular: 'Persona asignada', sust: 'Sustitución confirmada', pend: 'Sustitución por confirmar', hueco: 'Sin cobertura', cubre: 'Cubre una tarea de otro puesto', vacio: 'Sin turno programado' };
-function tlSegs(f) { const d0 = DIAS7.indexOf(f) * 1440, d1 = d0 + 1440, out = [];
+function tlSegs(f) { const d0 = Math.round((Date.parse(f)-Date.parse(HOYC))/86400000) * 1440, d1 = d0 + 1440, out = [];
   [masDias(f, -1), f].forEach(fd => cobertura(fd).forEach(c => { if (!c.a.puesto.startsWith('caseta:')) return; const cs = c.a.puesto.slice(7);
     if (c.tarea) { const t = tramo(c.tarea), s = Math.max(t[0], d0), e = Math.min(t[1], d1); if (e > s) out.push({ cs, s, e, tipo: c.hueco ? 'hueco' : 'cubre', quien: c.quien, c, tarea: c.tarea }); return; }
     const b = tramo(c.a)[0]; c.segs.forEach(sg => { const s = Math.max(b + sg.s, d0), e = Math.min(b + sg.e, d1); if (e <= s) return;
@@ -10894,13 +10922,13 @@ function tlDetH(f) { const x = TL[V.tur.tl]; if (!x) return `<p class="tl-ayuda"
     : x.tipo === 'sust' || x.tipo === 'pend' ? `Sustituye a ${opN(a.persona)}${x.tipo === 'sust' && x.sg && x.sg.t.conf ? ` · ${x.sg.t.conf.medio === 'Administración' ? 'confirmó Administración' : `confirmó ${x.sg.t.conf.quien.split(' · ')[0]}`}` : ''}`
     : x.tipo === 'cubre' ? `Mientras ${opN(a.persona).split(' ')[0]} está en ${puestoN(x.tarea.puesto)}` : `${puestoN(a.puesto)} · turno de ${a.ini} a ${a.fin}${x.desdeAyer ? ' (empezó ayer)' : ''}`;
   return tlFicha(x, x.tipo === 'hueco' ? '' : opN(x.quien), que, acc, a.fecha === HOYC && x.tipo === 'titular' && !x.desdeAyer ? `<small class="cob-reg">${reg ? `Registro operativo: inicio ${reg.ini} en el portal${reg.fin ? ` · cierre ${reg.fin}` : ''}` : 'Sin registro operativo en el portal'} · no es registro de asistencia</small>` : ''); }
-function coberturaH() { const f = V.tur.dia || HOYC; TL = tlTodos(f); const cuenta = t => TL.filter(x => x.tipo === t).length, huecos = cuenta('hueco'), pend = cuenta('pend'), vacios = cuenta('vacio');
+function coberturaH() { const f = V.tur.dia || HOYC, inicioSemana=V.tur.semana||HOYC, diasSemana=Array.from({length:7},(_,i)=>masDias(inicioSemana,i)); TL = tlTodos(f); const cuenta = t => TL.filter(x => x.tipo === t).length, huecos = cuenta('hueco'), pend = cuenta('pend'), vacios = cuenta('vacio');
   if (V.tur.tl == null || (V.tur.tl >= 0 && !TL[V.tur.tl]) || V.tur.tlDia !== f) { V.tur.tl = TL.findIndex(x => x.tipo === 'hueco'); if (V.tur.tl < 0) V.tur.tl = TL.findIndex(x => x.tipo === 'pend'); V.tur.tlDia = f; }
   const casetas = [...new Set(TL.map(x => x.cs))].sort((a, b) => a === 'norte' ? -1 : b === 'norte' ? 1 : 0);
   const nConf = SERV_REG.filter(n => n.estado === 'Cobertura confirmada').length, nPend = SERV_REG.length - nConf;
   const ref = (t, tx) => `<li><span class="tl-mk tl-mk--${t}" aria-hidden="true"></span>${tx}</li>`;
   const alertas = (huecos ? ref('hueco', plural(huecos, 'tramo sin cobertura', 'tramos sin cobertura')) : '') + (pend ? ref('pend', plural(pend, 'sustitución por confirmar', 'sustituciones por confirmar')) : '') + (vacios ? ref('vacio', plural(vacios, 'período sin turno programado', 'períodos sin turno programado')) : '');
-  return `<section id="cg-cob" aria-labelledby="cg-cob-t"><div class="tl-cab"><div><h2 class="tl-h" id="cg-cob-t">Cobertura de las casetas</h2><p class="tl-d">${cap(['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'][fD(f).getDay()])} ${+f.slice(8)} de ${MESL[+f.slice(5, 7) - 1]}. Los guardas ven el calendario publicado.</p></div><div class="pils" role="radiogroup" aria-label="Día">${DIAS7.map(d => `<button type="button" class="pil${d === f ? ' es-actual' : ''}" role="radio" aria-checked="${d === f}" data-cob-dia="${d}">${diaL(d)}</button>`).join('')}</div></div>
+  return `<section id="cg-cob" aria-labelledby="cg-cob-t"><div class="tl-cab"><div><h2 class="tl-h" id="cg-cob-t">Cobertura de las casetas</h2><p class="tl-d">${cap(['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'][fD(f).getDay()])} ${+f.slice(8)} de ${MESL[+f.slice(5, 7) - 1]}. Los guardas ven el calendario publicado.</p></div><div class="r26-week"><div class="r26-week-nav"><button type="button" class="ico-btn" data-cob-semana="-1" aria-label="Semana anterior">${k('flecha-derecha')}</button><span>${fechaL(inicioSemana)} – ${fechaL(masDias(inicioSemana,6))}</span><button type="button" class="ico-btn" data-cob-semana="1" aria-label="Semana siguiente">${k('flecha-derecha')}</button><button type="button" class="accion cal-hoy-b" data-cob-semana="hoy">Hoy</button></div><div class="pils" role="radiogroup" aria-label="Día">${diasSemana.map(d => `<button type="button" class="pil${d === f ? ' es-actual' : ''}" role="radio" aria-checked="${d === f}" data-cob-dia="${d}">${diaL(d)}</button>`).join('')}</div></div></div>${!DIAS7.includes(f)?'<p class="tl-d r26-no-plan">No hay calendario publicado para esta fecha en los datos del demo.</p>':''}
       ${alertas ? `<ul class="tl-ley tl-ley--al" aria-label="Por atender">${alertas}</ul>` : '<p class="tl-ok">Todas las horas tienen quien las cubra.</p>'}
       <ul class="tl-ley cov-legend" aria-label="Estados de los tramos">${['titular','sust','pend','hueco','vacio',...(TL.some(x=>x.tipo==='cubre')?['cubre']:[])].map(t=>ref(t,TL_TIPO[t])).join('')}</ul>
       <details class="cov-scale"><summary>Vista de prueba · cuatro casetas</summary><p class="tl-d">Dos casetas ilustrativas adicionales, sin asignaciones ni operaciones reales.</p><div class="cov-sample-grid"><section class="cov-site cov-example"><header class="cov-site-head"><div><h3>Caseta acceso este</h3><p>Ejemplo · sin turno programado</p></div></header><div class="cov-time"><div class="cov-hours"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div><div class="cov-bar"><span class="cov-seg tl-t--vacio" style="left:0;width:100%"></span></div></div></section><section class="cov-site cov-example"><header class="cov-site-head"><div><h3>Caseta acceso oeste</h3><p>Ejemplo · sin turno programado</p></div></header><div class="cov-time"><div class="cov-hours"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div><div class="cov-bar"><span class="cov-seg tl-t--vacio" style="left:0;width:100%"></span></div></div></section></div></details>
@@ -13727,6 +13755,7 @@ document.addEventListener('click', e => {
     abrir(m, x); return; }
   if ((x = g('[data-acc-ed-ok]'))) { const q = x.dataset.accEdOk, v2 = $('#acc-ed-v').dataset.valor, k2 = q === 'inact' ? 'inact' : 'visTurnos'; if (SEG_CFG[k2] !== v2) { SEG_CFG[k2] = v2; gdAnotar(`Seguridad y accesos · ${q === 'inact' ? 'Bloqueo por inactividad' : 'Turnos visibles para los guardas'}: ${$('#acc-ed-v span').textContent}`, 'acc-' + k2); } cerrar($('#m-conf2')); pintarConf(); enfocar($(`[data-acc-ed="${q}"]`)); return; }
   if ((x = g('[data-tur-sec]'))) { V.tur.sec = x.dataset.turSec; pintarTur(); enfocar($(`.nav-t [data-tur-sec="${V.tur.sec}"]`)); return; }
+  if ((x = g('[data-cob-semana]'))) { const paso=x.dataset.cobSemana; V.tur.semana=paso==='hoy'?HOYC:masDias(V.tur.semana||HOYC,Number(paso)*7); V.tur.dia=V.tur.semana; pintarTur(); enfocar($(`[data-cob-semana="${paso}"]`)); return; }
   if ((x = g('[data-cob-dia]'))) { V.tur.dia = x.dataset.cobDia; pintarTur(); enfocar($(`[data-cob-dia="${V.tur.dia}"]`)); return; }
   if ((x = g('[data-reemp]'))) { abrirReemp(x.dataset.reemp, x); return; }
   if (g('[data-reemp-ok]')) { confirmarReemp(); return; }
