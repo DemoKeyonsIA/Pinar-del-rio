@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Pinar del Río · demo v67.29 · revisión del 16 dic</title>
+<title>Pinar del Río · demo v67.30 · revisión del 18 dic</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -4860,7 +4860,8 @@ html.efectos-red .am-acc-p::before{-webkit-backdrop-filter:none;backdrop-filter:
 /* Calendario amplio: flechas iguales con su contorno; los estados se leen sin pasar el puntero */
 .rsp-mes{max-width:var(--rs-med);margin-bottom:var(--s4)}
 .rsp-mes .fk-mes{font-size:28px;font-weight:400;letter-spacing:-.01em}
-.rsp-mes .fk-nav .ico-btn{box-shadow:inset 0 0 0 1px var(--l-fina)}
+.rsp-mes .fk-nav .ico-btn{box-shadow:inset 0 0 0 1px var(--p0-border);border-radius:50%;color:var(--k-noche);transition:border-radius .15s,background-color .15s}
+@media (hover:hover){.rsp-mes .fk-nav .ico-btn:not(:disabled):not([aria-disabled="true"]):hover{border-radius:0;background:var(--p0-neutral)}}
 .rsp-mes .fk-nav [aria-disabled="true"]{opacity:.45}
 .rsp-cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));row-gap:var(--s2);max-width:var(--rs-med)}
 .rsp-cal .fk-sem{font-size:13px}
@@ -4904,7 +4905,8 @@ html.efectos-red .am-acc-p::before{-webkit-backdrop-filter:none;backdrop-filter:
 .inv-ff{flex:1;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s5)}
 /* v67.12 (27, 30) · Desde 600 px, dos por fila; desde 1200, una sola fila con el ancho de cada dato. En el teléfono, en vertical */
 .inv-ff > *{min-width:0}
-@media (min-width:600px){.inv-ff{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s5) var(--s4);align-items:start}.inv-ff--vis{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.rsp-inv-l .inv-ff--id{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}}
+@media (min-width:600px){.inv-ff{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s5) var(--s4);align-items:start}.inv-ff--vis,.vz-f>.ff-sola{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.vz-f>.ff-sola{display:grid;column-gap:var(--s4)}.rsp-inv-l .inv-ff--id{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}}
 @media (min-width:1024px){.rsp-inv-l .inv-ff{grid-template-columns:minmax(0,320px) minmax(0,200px);justify-content:start}.rsp-inv-l .inv-ff--id.inv-ff--pl{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,.7fr)}}
 @media (min-width:1200px){.inv-ff .campo-l{white-space:nowrap}}
 /* v67.13 (A05, A10) · Identificación: el tipo y el número, juntos */
@@ -6260,7 +6262,6 @@ html:has(.velo.abierta),html:has(.velo.abierta) body{overflow:hidden}
 @media (hover:hover){.ac-col--centro .fr-method-button:hover{color:var(--t-2);background:transparent;border-radius:0}
 }.fr-method-button:focus-visible{outline:2px solid var(--k-noche);outline-offset:3px}
 .fr-sky-lines{position:absolute;inset:9%;width:82%;height:82%;pointer-events:none;opacity:.8}
-.rsp-calc{box-shadow:0 0 0 1px rgba(16,18,42,.035),0 2px 6px rgba(16,18,42,.035),0 10px 22px -12px rgba(16,18,42,.12)}
 .iv .inv-pl>li{align-items:center}
 .fr-inv-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px}
 .fr-inv-actions .ico-btn{display:grid;place-items:center;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;color:var(--k-noche);box-shadow:none}
@@ -6465,10 +6466,11 @@ html:has(.velo.abierta),html:has(.velo.abierta) body{overflow:hidden}
 #portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-form>.rsp-s:first-child{margin-top:0}
 #portal .fr-preview-layout .fr-preview-side h3,#portal .fr-form-heading,#portal .fr-preview-layout[data-preview-type="rs"] .fr-preview-form>.rsp-s:first-child>.rs-paso{margin:0 0 16px;min-height:28px;line-height:28px;font-size:20px;font-weight:400;color:var(--k-noche)}
 .fr-preview-head h4{font-size:18px;font-weight:400;margin:0 0 8px;color:var(--k-noche)}
-.fr-preview-panel,.rsp-calc,#vz-nueva{border:1px solid var(--k-cielo-100);box-shadow:0 2px 6px rgba(16,18,42,.035),0 10px 22px -12px rgba(16,18,42,.12)}
-.rsp-inv.cd-panel{box-shadow:0 2px 6px rgba(16,18,42,.035),0 10px 22px -12px rgba(16,18,42,.12)}
+.fr-preview-panel,.rsp-calc,#vz-nueva,.rsp-inv.cd-panel{border:1px solid var(--k-cielo-100);box-shadow:none}
+.fr-preview-panel{box-shadow:0 2px 6px rgba(16,18,42,.035),0 10px 22px -12px rgba(16,18,42,.12)} /* solo la Vista previa (el resultado) se eleva */
 #portal .rsp-inv.cd-panel{max-width:none;padding:24px;margin-top:24px;background:var(--k-blanco)}
-#portal .rsp-inv .fr-host-field{margin-top:12px}
+#portal .rsp-inv .fr-host-field{margin-top:12px;width:calc((100% - 16px) / 2)}
+@media (max-width:767px){#portal .rsp-inv .fr-host-field{width:100%}}
 #portal .rsp-inv-l .inv-ff--vis{flex:1;min-width:0}
 #portal .dis-o.es-actual{background:transparent}
 #portal .dis-ok{background:var(--k-cielo);color:var(--k-noche)}
@@ -9500,13 +9502,22 @@ function fkPintar() { const { inp, mes } = FK, [y, m] = mes.split('-').map(Numbe
   FK.pop.innerHTML = `<div class="fk-cab"><p class="fk-mes" id="fk-mes" aria-live="polite">${cap(MESL[m - 1])} <span>${y}</span></p><span class="fk-nav"><button type="button" class="ico-btn" data-fk-m="-1" aria-label="Mes anterior"${antOk ? '' : ' aria-disabled="true"'}>${k('flecha-derecha')}</button><button type="button" class="ico-btn" data-fk-m="1" aria-label="Mes siguiente"${sigOk ? '' : ' aria-disabled="true"'}>${k('flecha-derecha')}</button></span></div>
     <div class="fk-g" role="group" aria-labelledby="fk-mes">${['L', 'M', 'M', 'J', 'V', 'S', 'D'].map((d, i) => `<span class="fk-sem" aria-hidden="true" title="${DSEM[i] || d}">${d}</span>`).join('')}${dias}</div>
     <div class="fk-pie"><button type="button" class="accion" data-fk-limpiar>Limpiar</button>${hoyOk ? '<button type="button" class="accion" data-fk-hoy>Hoy</button>' : ''}</div>`; }
+// v67.30 · Regla única de apertura: lo que abre un control (calendario, desplegable, menú «⋯») se abre debajo de él. Si no
+// cabe, el contenedor que desplaza la página sube lo justo, sin esconder el control bajo la barra fija; solo si ya no puede
+// subir más (el control está al final de todo) se abre hacia arriba. «fondo» es el borde inferior que necesita la ventana.
+let SITIO_T = 0;
+function hacerSitio(ancla, fondo) { const falta = Math.ceil(fondo + 8 - innerHeight); if (falta <= 0 || !ancla) return 0;
+  let s = ancla.parentElement; while (s && s !== document.body && s !== document.documentElement) { const o = getComputedStyle(s).overflowY; if ((o === 'auto' || o === 'scroll') && s.scrollHeight > s.clientHeight + 1) break; s = s.parentElement; }
+  if (!s || s === document.body || s === document.documentElement) s = document.scrollingElement;
+  const d = Math.max(0, Math.min(falta, Math.floor(ancla.getBoundingClientRect().top - 88), s.scrollHeight - s.clientHeight - s.scrollTop));
+  if (d > 0) { SITIO_T = performance.now(); s.scrollTo({ top: s.scrollTop + d, behavior: 'instant' }); } return d; }
 function fkAbrir(btn) { const inp = $('#' + btn.dataset.fkB); if (!inp) return; fkCerrar(false);
   const [min, max] = fkLim(inp), p = fkPar(inp); let f = inp.value || (p && p.value) || HOYC; if (min && f < min) f = min; if (max && f > max) f = max;
   const pop = document.createElement('div'); pop.className = 'fk-pop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Elegir la fecha'); document.body.appendChild(pop);
-  FK = { inp, btn, pop, mes: f.slice(0, 7), foco: f }; fkPintar(); btn.setAttribute('aria-expanded', 'true'); fkPos(); const d = pop.querySelector('[tabindex="0"]') || pop.querySelector('.fk-d:not([aria-disabled])'); if (d) d.focus({ preventScroll: true }); }
+  FK = { inp, btn, pop, mes: f.slice(0, 7), foco: f }; fkPintar(); btn.setAttribute('aria-expanded', 'true'); if (innerWidth >= 600) { const c = inp.closest('.campo'); hacerSitio(c, c.getBoundingClientRect().bottom + 6 + pop.offsetHeight); } fkPos(); const d = pop.querySelector('[tabindex="0"]') || pop.querySelector('.fk-d:not([aria-disabled])'); if (d) d.focus({ preventScroll: true }); }
 function fkPos() { if (!FK) return; const r = FK.inp.closest('.campo').getBoundingClientRect(), p = FK.pop, w = p.offsetWidth, h = p.offsetHeight;
   if (innerWidth < 600) { p.classList.add('fk-pop--hoja'); p.style.left = '0px'; p.style.top = (innerHeight - h) + 'px'; return; }
-  p.classList.remove('fk-pop--hoja'); p.style.left = Math.max(8, Math.min(r.left, innerWidth - w - 8)) + 'px'; p.style.top = (r.bottom + 6 + h > innerHeight ? Math.max(8, r.top - h - 6) : r.bottom + 6) + 'px'; }
+  p.classList.remove('fk-pop--hoja'); p.style.left = Math.max(8, Math.min(r.left, innerWidth - w - 8)) + 'px'; p.style.top = (r.bottom + 6 + h > innerHeight - 8 && r.top - h - 6 >= 8 ? r.top - h - 6 : r.bottom + 6) + 'px'; }
 function fkCerrar(volver) { if (!FK) return; const { btn, pop } = FK; pop.remove(); btn.setAttribute('aria-expanded', 'false'); FK = null; if (volver) btn.focus(); }
 function fkElegir(f) { const { inp } = FK; inp.value = f; ['input', 'change'].forEach(t => inp.dispatchEvent(new Event(t, { bubbles: true }))); fkCerrar(true); }
 document.addEventListener('click', e => { const t = e.target.closest ? e.target : null; if (!t) return; let x;
@@ -9524,7 +9535,7 @@ document.addEventListener('keydown', e => { if (!FK) return; if (e.key === 'Esca
   else if (e.key === 'PageUp' || e.key === 'PageDown') f = isoD(new Date(dt.getFullYear(), dt.getMonth() + (e.key === 'PageUp' ? -1 : 1), Math.min(dt.getDate(), 28)));
   else if (e.key === 'Home' || e.key === 'End') { const wd = (dt.getDay() + 6) % 7; f = isoD(new Date(dt.getFullYear(), dt.getMonth(), dt.getDate() + (e.key === 'Home' ? -wd : 6 - wd))); }
   if (!f) return; e.preventDefault(); FK.foco = f; FK.mes = f.slice(0, 7); fkPintar(); const n = FK.pop.querySelector(`[data-fk-d="${f}"]`); if (n) n.focus({ preventScroll: true }); }, true);
-addEventListener('resize', () => fkPos()); document.addEventListener('scroll', () => fkCerrar(false), true);
+addEventListener('resize', () => fkPos()); document.addEventListener('scroll', () => { if (performance.now() - SITIO_T < 200) fkPos(); else fkCerrar(false); }, true);
 const icEd = () => '<svg class="ic ic-ed" aria-hidden="true"><use href="#i-lapiz"/></svg>';
 // v63: acciones de la cabecera de un cajón: editar (lápiz, solo con permiso) y cerrar, en una posición estable
 const cjAcc = (puedeEd, nom, attr, cerrar) => `<span class="cj-acc">${puedeEd ? `<button type="button" class="ico-btn cj-ed" ${attr} aria-label="Editar ${nom}">${icEd()}</button>` : ''}<button type="button" class="ico-btn" data-cerrar-ficha aria-label="${cerrar}">${kX()}</button></span>`;
@@ -11641,10 +11652,10 @@ function selkPos(l) { const b = l.previousElementSibling, r = b.getBoundingClien
   Object.assign(l.style, { position: 'fixed', left: r.left + 'px', width: r.width + 'px', top: '0px', right: 'auto', bottom: 'auto', zIndex: 40 });
   const h = Math.min(l.scrollHeight, 320), abajo = innerHeight - r.bottom - 8, arriba = r.top - 8;
   if (innerWidth < 768 && abajo < h && arriba < h) { l.classList.add('hoja-inf'); Object.assign(l.style, { left: '0px', right: '0px', width: 'auto', top: 'auto', bottom: '0px', maxHeight: Math.round(Math.min(l.scrollHeight + 8, innerHeight * .6)) + 'px' }); return; }
-  if (abajo < h && arriba > abajo) { l.style.top = Math.max(8, r.top - h - 4) + 'px'; l.classList.add('arriba'); } else l.style.top = (r.bottom + 4) + 'px';
+  if (abajo < h && arriba >= h) { l.style.top = Math.max(8, r.top - h - 4) + 'px'; l.classList.add('arriba'); } else l.style.top = (r.bottom + 4) + 'px';
   l.style.maxHeight = Math.max(160, Math.min(320, (l.classList.contains('arriba') ? arriba : abajo) - 4)) + 'px'; }
 const _selkAbrirV57 = selkAbrir;
-selkAbrir = function (b) { _selkAbrirV57(b); const l = selkAbierto(); if (l) { selkPos(l); const o = l.querySelector('.combo-o.activa'); if (o) selkActiva(l, o); } };
+selkAbrir = function (b) { _selkAbrirV57(b); const l = selkAbierto(); if (l) { if (!(innerWidth < 768 && matchMedia('(pointer:coarse)').matches)) hacerSitio(b, b.getBoundingClientRect().bottom + 4 + Math.min(l.scrollHeight, 320)); selkPos(l); const o = l.querySelector('.combo-o.activa'); if (o) selkActiva(l, o); } };
 const _selkCerrarV57 = selkCerrar;
 selkCerrar = function (l) { _selkCerrarV57(l); if (l) ['position', 'left', 'width', 'top', 'right', 'bottom', 'zIndex', 'maxHeight'].forEach(p => { l.style[p] = ''; }); };
 // Si la página o la ventana se desplazan, la lista acompaña a su botón; se cierra solo si el botón sale de la vista
@@ -11678,7 +11689,7 @@ function condVisitas() { const V2 = POR.vis = POR.vis || { modo: 'una', tipo: 'u
   const campo = (k2, l, req, attrs = '') => `<div class="f-err${er[k2] ? ' con-error' : ''}"><label class="campo-l" for="vz-${k2}" id="vz-${k2}-l">${l}${req ? ' <i aria-hidden="true">*</i>' : ''}</label><span class="campo"><input class="campo-in" id="vz-${k2}" value="${esc(v[k2] || '')}" autocomplete="off"${er[k2] ? ` aria-invalid="true" aria-describedby="vz-${k2}-e"` : ''} ${attrs}></span><p class="campo-err" id="vz-${k2}-e">${MK}${er[k2] || ''}</p></div>`;
   const filas = vzFilas(), vig = filas.filter(x => x.t === 'aut' ? x.r.estado === 'vigente' : titViva(x.r) && x.r.fecha >= HOYC).length, sinV = per ? '' : ' inert', cfg = visCfg();
   const modo = `<div class="pils pils--sel vz-modo" role="radiogroup" aria-label="Qué autoriza">${[['una', 'Una visita'], ['ev', 'Lista de invitados']].map(([m, t]) => `<button type="button" class="pil${V2.modo === m ? ' es-actual' : ''}" role="radio" aria-checked="${V2.modo === m}" data-vz-modo="${m}">${t}</button>`).join('')}</div>`;
-  const una = `<div class="form-fil pt-form vz-f${per ? ' es-varios' : ''}" id="vz-f"><div class="ff-full">${campo('anfitrion','Nombre de quien invita (opcional)',false,`placeholder="${esc(yoCond().nom)}" maxlength="100"`)}</div>${invCamposH(cfg, { nom: 'vz-nom', tipo: 'vz-tipo', num: 'vz-num', placa: 'vz-placa' }, v, er, null, '', true)}
+  const una = `<div class="form-fil pt-form vz-f${per ? ' es-varios' : ''}" id="vz-f"><div class="ff-full ff-sola">${campo('anfitrion','Nombre de quien invita (opcional)',false,`placeholder="${esc(yoCond().nom)}" maxlength="100"`)}</div>${invCamposH(cfg, { nom: 'vz-nom', tipo: 'vz-tipo', num: 'vz-num', placa: 'vz-placa' }, v, er, null, '', true)}
         <div class="vz-sw-f"><label class="vz-sw"><input type="checkbox" role="switch" class="sw-k" id="vz-varios"${per ? ' checked' : ''} aria-controls="vz-hasta-w vz-mas"><span>Varios días</span></label></div>
         <div class="vz-fechas-w"><div class="vz-fechas">${campo('fecha', per ? 'Desde' : 'Fecha', true, `type="date" min="${HOYC}"`)}<div class="vz-hasta-w" id="vz-hasta-w"${sinV}>${campo('hasta', 'Hasta', true, `type="date" min="${HOYC}"`)}</div></div>
         <div class="vz-mas" id="vz-mas"${sinV}><div class="vz-mas-in"><p class="ayuda">Hasta ${SEG_CFG.tope} días. Puede cancelarla antes en cualquier momento.</p><div><span class="campo-l" id="vz-mot-t">Motivo</span>${selK('vz-mot', [['Personal doméstico', 'Personal doméstico'], ['Trabajos en la filial', 'Trabajos en la filial'], ['Visita frecuente', 'Visita frecuente']], v.mot || 'Personal doméstico')}</div></div></div></div>
@@ -11689,7 +11700,7 @@ function condVisitas() { const V2 = POR.vis = POR.vis || { modo: 'una', tipo: 'u
   const amH = v.lug !== 'amenidad' ? '' : `<div class="ff-full vz-am"><div><span class="campo-l" id="vz-am-t">Amenidad</span>${selK('vz-am', ams.map(a => [a.id, a.n]), am ? am.id : '')}</div>
         ${!v.efecha ? '<p class="rsp-ayuda">Elija la fecha para ver sus reservas de esa amenidad.</p>' : resA.length ? `<div role="radiogroup" aria-labelledby="vz-res-t" class="vz-res"><span class="campo-l" id="vz-res-t">Su reserva</span>${resA.map(r => `<button type="button" class="rs-tr${rSel && rSel.id === r.id ? ' es-actual' : ''}" role="radio" aria-checked="${!!(rSel && rSel.id === r.id)}" data-vz-res="${r.id}"><span>${r.hora}</span><small>${r.id} · ${RES_E[r.est][0]}${(r.invR || []).length ? ` · ${plural(r.invR.length, 'invitado', 'invitados')}` : ''}</small></button>`).join('')}</div>` : vzSinRes(am, v.efecha)}</div>`;
   const evAcc = `<button type="button" class="btn btn--solido" data-vz-ev="${v.lug === 'amenidad' ? (resA.length ? 'res' : 'nueva') : 'filial'}">${k('documento')}Subir lista</button>`;
-  const evento = `<div class="form-fil pt-form vz-f vz-evf" id="vz-evf"><div class="ff-full">${campo('anfitrion','Nombre de quien invita (opcional)',false,`placeholder="${esc(yoCond().nom)}" maxlength="100"`)}</div>${campo('efecha', 'Fecha del evento', true, `type="date" min="${HOYC}"`)}${lugar}${amH}
+  const evento = `<div class="form-fil pt-form vz-f vz-evf" id="vz-evf"><div class="ff-full ff-sola">${campo('anfitrion','Nombre de quien invita (opcional)',false,`placeholder="${esc(yoCond().nom)}" maxlength="100"`)}</div>${campo('efecha', 'Fecha del evento', true, `type="date" min="${HOYC}"`)}${lugar}${amH}
         
         <div class="cfg-acc pt-enviar ff-full">${evAcc}</div></div>`;
   const fila = x => { const r = x.r, aut = x.t === 'aut', e = aut ? r.estado : !titViva(r) ? 'cancelada' : r.fecha < HOYC ? 'vencida' : resPend(r) ? 'pendiente' : 'vigente', est = (aut ? AUT_EST[e] : PASE_E[e]) || ['Pendiente', 'pri-borr'];
@@ -13064,7 +13075,7 @@ function eliminarInc() { const n = ELIMI; INC.splice(INC.findIndex(i => i.id ===
 
 // ── Filiales y residentes (forma del demo: lista, detalle, crear, editar y eliminar; datos ficticios en memoria) ──
 const SECTORES = () => [...new Set(Object.keys(D.unidades).map(id => FICHAS[id].sector))].sort();
-function voltearMenus() { document.querySelectorAll('.ficha-menu.abierta').forEach(m => { m.classList.remove('arriba'); const b = m.getBoundingClientRect(), pa = m.parentElement.getBoundingClientRect(); if (b.bottom > innerHeight - 8 && pa.top > b.height + 8) m.classList.add('arriba'); }); }
+function voltearMenus() { document.querySelectorAll('.ficha-menu.abierta').forEach(m => { m.classList.remove('arriba'); hacerSitio(m.parentElement, m.getBoundingClientRect().bottom); const b = m.getBoundingClientRect(), pa = m.parentElement.getBoundingClientRect(); if (b.bottom > innerHeight - 8 && pa.top > b.height + 8) m.classList.add('arriba'); }); }
 function pintarFil() {
   const S = V.fil, todas = Object.keys(D.unidades).map(id => ({ id, u: U(id), fi: FICHAS[id] })), SEC = SECTORES();
   const personas = todas.reduce((s, x) => s + x.fi.personas.length, 0), conSaldo = todas.filter(x => x.u.saldo > 0), porCobrar = conSaldo.reduce((s, x) => s + x.u.saldo, 0);
